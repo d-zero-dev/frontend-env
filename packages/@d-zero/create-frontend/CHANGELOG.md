@@ -3,6 +3,47 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
+
+* feat(scaffold)!: move the scaffold from Pug to TSX on kamado v3 ([78390d1](https://github.com/d-zero-dev/frontend-env/commit/78390d1d153b101dba3640a78827856f46ddf432))
+
+### Bug Fixes
+
+* **deps:** update dependency ignore to v7.0.17 ([05a6914](https://github.com/d-zero-dev/frontend-env/commit/05a6914fd304fc076780ce86652321a2341d9a09))
+* **deps:** update dependency oxfmt to v0.80.0 ([5a09a36](https://github.com/d-zero-dev/frontend-env/commit/5a09a3654edd9670e1d1dce040a0fc19b71e9c11))
+* **scaffold:** build the title and breadcrumbs from the base path of the site ([f45b9b2](https://github.com/d-zero-dev/frontend-env/commit/f45b9b2faf1c957a56b3e4c153ee9359725e2dc4))
+
+### Features
+
+* **scaffold:** document the kamado site layout and add a skill to organize pages ([6622206](https://github.com/d-zero-dev/frontend-env/commit/662220628ffe9eaccc178ff2b79afea4bd6a04dd))
+
+### BREAKING CHANGES
+
+* the scaffold is built with kamado v3, and its pages, layouts and
+  components are TSX instead of Pug. kamado.config.ts becomes kamado.config.jsonc, and
+  ESLint, Prettier, pug-lint and PostCSS are replaced by oxlint, oxfmt and markuplint
+  with the JSX parser.
+
+  - Convert the Pug files with kamado's pug-to-tsx script and type their props in
+    __assets/_libs/types/kamado.ts instead of keeping the generated any types
+  - Read the BurgerEditor blocks from the data directory (data['bge-blocks']) and drop
+    blocks.js, because kamado v3 no longer loads JavaScript data files
+  - Write the baserCMS-only elements with html(), because the marker attribute cannot
+    be a JSX attribute
+  - Remove the image preload links that React 19 adds to the head with html.rules
+  - Use @d-zero/*-config 6.0.0-alpha.3, [@burger-editor](https://github.com/burger-editor) 4.0.0-alpha.77 and kamado
+    3.0.0-alpha.4
+  - Generate the projects with oxfmt in create-frontend, and escape the {{ of JSX
+    before plop renders the templates with Handlebars
+  - Edit kamado.config.jsonc, meta.tsx and 100_sub.tsx by string replacement for the
+    baserCMS types, and fail when the text to replace is gone
+  - Update the create-frontend snapshots and add tests for the generated files
+
+  Behavior change: the built HTML keeps the same elements, text and attributes. The
+  whitespace between inline elements, the order of head elements, and the title of
+  pages without a title (the directory name before, now the page's own title) differ.
+
+
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 
 ### Bug Fixes

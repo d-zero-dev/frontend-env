@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/postcss-config",
-	"version": "6.0.0-alpha.0",
+	"version": "6.0.0-alpha.1",
 	"description": "Configurations of PostCSS",
 	"license": "MIT",
 	"author": "D-ZERO Co., Ltd.",
