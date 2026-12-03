@@ -47,7 +47,7 @@
 		"vitest": "4.1.12"
 	},
 	"resolutions": {
-		"nx/undici": "7.30.2"
+		"nx/undici": "8.14.0"
 	},
 	"config": {
 		"commitizen": {
