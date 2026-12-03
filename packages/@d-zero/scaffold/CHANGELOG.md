@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
+
+### Bug Fixes
+
+* **scaffold:** align c-page-sub class names between layout and styles ([55fee9e](https://github.com/d-zero-dev/frontend-env/commit/55fee9efb8837bfdf24980be53b0e35758e2ccfc)), closes [#899](https://github.com/d-zero-dev/frontend-env/issues/899)
+* **scaffold:** remove general/all.css that fails stylelint ([8d916ed](https://github.com/d-zero-dev/frontend-env/commit/8d916edf318b0aa517ab494571719d44a4a5b423))
+* **scaffold:** unify page side padding to 2rem ([2afadda](https://github.com/d-zero-dev/frontend-env/commit/2afadda1160e4d72149ac95c1e3fd29e931ac660))
+
+### Features
+
+* **scaffold:** drop bundled BurgerEditor runtime and jQuery from baserCMS templates ([459f49a](https://github.com/d-zero-dev/frontend-env/commit/459f49ac6c956f215abd1a130a6221bd3d45c80d))
+
+
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 
 ### Bug Fixes
