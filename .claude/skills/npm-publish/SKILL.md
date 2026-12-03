@@ -11,7 +11,7 @@ disable-model-invocation: true
 - Release PR をマージすると `Publish` ワークフローが公開し、npm の版と dist-tag を確かめ、現行系列なら `main` を `dev` に反映する
 - このリポジトリのレビュー方式は共同開発。Approve と Full CI の後に自動でマージされる。必要な Approve は、`main` への Release PR（現行系列）が2件、`v6` への Release PR が1件
 - 系列：`dev`（現行系列 5.x。`main` から公開し、`latest`）、`v6`（次メジャー。`v6` から公開し、`alpha`）
-- 公開パッケージ：下の6パッケージ。fixed モードなので、リリースのたびに全パッケージが同じバージョンに上がる
+- 公開パッケージ：下の6パッケージ。Lerna の fixed モードなので、バージョンは `lerna.json` の1つ。安定版（`latest`）のリリースでは、前回のリリースから変更のあったパッケージだけが新しい版で公開され、変更のなかったパッケージは前の版のままになる（これは正しい。公開の確認で、新しい版が見つからなくても異常ではない）。プレリリース（`alpha` など）のリリースは、RA が `--force-publish` で実行するので、全パッケージが新しい版で公開される
 - **公開は取り消せない**。マージ・手動起動・再実行の前に、対象と内容を示してユーザーの確認を取る
 - タグの作成、`npm publish`、`main` や系列のブランチへの直接の push、`lerna version` の手動実行はしない。すべてワークフローが行う
 
@@ -83,8 +83,8 @@ gh run watch <run-id> --repo d-zero-dev/frontend-env
 npm view <package> dist-tags
 ```
 
-- `dev` の Release PR：6パッケージすべてが新しい版で、`latest` が動く。`alpha` は動かない
-- `v6` の Release PR：`alpha` が動く。`latest` は動かない
+- `dev` の Release PR（安定版）：Release PR が版を変えたパッケージ（Release PR の差分の `packages/@d-zero/*/package.json`）が、新しい版で公開され、`latest` が動く。`alpha` は動かない。版を変えなかったパッケージは、確認の対象にしない
+- `v6` の Release PR（プレリリース）：6パッケージすべてが新しい版で公開され、`alpha` が動く。`latest` は動かない
 - 公開の証明（provenance）：`npm view <package>@<version> dist.attestations.provenance.predicateType` が `https://slsa.dev/provenance/v1`
 - タグ `v<version>` が作られている（`gh api repos/d-zero-dev/frontend-env/git/ref/tags/v<version>`）
 - 現行系列では、`dev` に反映されたことも確かめる（`gh api repos/d-zero-dev/frontend-env/compare/dev...main --jq .ahead_by` が `0`）
