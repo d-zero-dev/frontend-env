@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
+
+### Features
+
+* **create-frontend:** use BurgerEditor v3.5 css/runtime and drop jQuery for baserCMS types ([e1ff616](https://github.com/d-zero-dev/frontend-env/commit/e1ff616c34d975eb0bc97f1bfd72c6ae1e11be8c))
+
+
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 
 ### Bug Fixes

@@ -1,0 +1,8 @@
+{
+	"lines": [
+		{ "branch": "dev", "role": "current" },
+		{ "branch": "v6", "role": "next" }
+	],
+	"supportMonths": 12,
+	"securityBatchMinutes": 60
+}
