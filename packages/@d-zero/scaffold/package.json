@@ -82,9 +82,9 @@
 		"kiso.css": "1.2.4",
 		"tslib": "2.9.1"
 	},
-	"packageManager": "yarn@4.18.1",
+	"packageManager": "yarn@4.19.0",
 	"volta": {
 		"node": "24.22.2",
-		"yarn": "4.18.1"
+		"yarn": "4.19.0"
 	}
 }
