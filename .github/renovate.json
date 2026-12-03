@@ -1,6 +1,7 @@
 {
 	"$schema": "https://docs.renovatebot.com/renovate-schema.json",
 	"configMigration": true,
+	"baseBranchPatterns": ["dev", "v6"],
 	"platformAutomerge": false,
 	"extends": [
 		"config:recommended",
