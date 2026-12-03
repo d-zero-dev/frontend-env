@@ -35,7 +35,7 @@
 		"update": "yarn upgrade-interactive"
 	},
 	"dependencies": {
-		"@burger-editor/css": "4.0.0-alpha.77",
+		"@burger-editor/css": "4.0.0-alpha.80",
 		"@d-zero/custom-components": "6.0.0-alpha.0",
 		"dialog-toggle-events-polyfill": "1.1.4",
 		"invokers-polyfill": "1.0.4",
