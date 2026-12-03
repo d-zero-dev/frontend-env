@@ -79,7 +79,7 @@
 		"@d-zero/custom-components": "5.5.0",
 		"dialog-toggle-events-polyfill": "1.1.4",
 		"invokers-polyfill": "1.0.4",
-		"kiso.css": "1.2.4",
+		"kiso.css": "1.2.5",
 		"tslib": "2.9.1"
 	},
 	"packageManager": "yarn@4.18.1",
