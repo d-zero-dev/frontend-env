@@ -7,7 +7,7 @@ disable-model-invocation: true
 # 手順
 
 1. 実装スコープ・アプローチ・トレードオフの合意が会話文脈で成立しているか確認する。未成立なら `/grill-me` を起動し、合意してから次へ
-2. **ブランチ確認**: 現在のブランチを確認し、`dev` / `main` 上にいる場合は `git checkout -b` でサブブランチを切ってから進む。git worktree かどうかの確認は行わない（エージェントは worktree 起動が前提のため、あえてチェックしない）
+2. **ブランチ確認**: 現在のブランチを確認し、`dev` / `main` / `v6` 上にいる場合は `git checkout -b` でサブブランチを切ってから進む。git worktree かどうかの確認は行わない（エージェントは worktree 起動が前提のため、あえてチェックしない）
 3. **索引確認**: ARCHITECTURE.md の索引（Reading paths / 不変条件・負の知識 / 境界と所有権）を確認し、該当する Reading path に従って対象コードを読んでから実装に入る（索引が無いリポジトリではこのステップをスキップ）
 4. 合意した計画の通りに実装する
 5. **`/code-review medium`（ユーザー実行が必須）**: `/code-review` は `disable-model-invocation` のため Claude からは起動できない。以下を提示してユーザーに実行を依頼し、**結果が返るまでここで待つ**。返ってきた指摘を fix all

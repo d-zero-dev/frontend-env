@@ -23,7 +23,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 - `yarn test` — Vitest でテスト（test-timeout 60000）
 - `yarn lint` — eslint/prettier/textlint/cspell を直列実行
 - `yarn storybook` — `@d-zero/custom-components`の Storybook を起動
-- `yarn release`/`yarn release:alpha`等 — `lerna version`（push なし）。リリース手順は`.claude/skills/npm-publish/SKILL.md`参照
+- リリースのコマンドはない。リリースは Release PR のマージで行う（`lerna version`・`npm publish`・タグの作成は手動で実行しない）。手順は`.claude/skills/npm-publish/SKILL.md`参照
 
 ### コマンド制約
 
@@ -31,7 +31,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 - **パッケージディレクトリに cd しない**: 常にリポジトリルートから実行
 - **ビルドは`yarn build`のみ**: `npx tsc`、`lerna run build --scope`の個別指定は禁止
 - **コマンドの連続実行禁止**: `&&`、`;`、改行によるコマンド連結をしない。1回の Bash 呼び出しで1コマンドのみ実行する。連結されたコマンドは settings.json の permissions allow/deny でパターンマッチできず、毎回ユーザーの手動承認が必要になり効率が大幅に低下する
-- **main / dev ブランチでの作業・コミット禁止**: 作業開始前に`git branch --show-current`で現ブランチを確認し、`main`/`master`/`dev`/`develop`にいる場合は`git switch -c <topic>`でトピックブランチを作ってから作業する。これらのブランチでの直接コミットはリポジトリのルールで禁止されている
+- **main / dev / v6 ブランチでの作業・コミット禁止**: 作業開始前に`git branch --show-current`で現ブランチを確認し、`main`/`master`/`dev`/`develop`/`v6`にいる場合は`git switch -c <topic>`でトピックブランチを作ってから作業する。これらのブランチでの直接コミットはリポジトリのルールで禁止されている
 
 ## ドキュメント原則
 
@@ -64,14 +64,15 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 
 タスクに応じて`.claude/skills/`配下のスキルを参照すること。
 
-| スキル          | パス                                      | 用途                                                                   |
-| --------------- | ----------------------------------------- | ---------------------------------------------------------------------- |
-| Product Manager | `.claude/skills/product-manager/SKILL.md` | リポジトリ分析、ドキュメント生成・レビュー、PR レビュー                |
-| QA Engineer     | `.claude/skills/qa-engineer/SKILL.md`     | コードレビュー、テスト品質チェック、カバレッジ改善                     |
-| Impl            | `.claude/skills/impl/SKILL.md`            | 合意済み計画の実装 → レビュー → コミット → PR 作成                     |
-| git             | `.claude/skills/git/SKILL.md`             | コミット作成ルール（粒度、メッセージ形式、コミット前チェック）         |
-| pr              | `.claude/skills/pr/SKILL.md`              | PR 作成（プリフライト、base 追従、CI 監視）                            |
-| grill-me        | `.claude/skills/grill-me/SKILL.md`        | 計画・設計の合意形成（実装前の徹底質問）                               |
-| npm publish     | `.claude/skills/npm-publish/SKILL.md`     | リリース（dev→main、バージョニング、tag push、publish 検証、dev 同期） |
+| スキル          | パス                                      | 用途                                                                      |
+| --------------- | ----------------------------------------- | ------------------------------------------------------------------------- |
+| Product Manager | `.claude/skills/product-manager/SKILL.md` | リポジトリ分析、ドキュメント生成・レビュー、PR レビュー                   |
+| QA Engineer     | `.claude/skills/qa-engineer/SKILL.md`     | コードレビュー、テスト品質チェック、カバレッジ改善                        |
+| Impl            | `.claude/skills/impl/SKILL.md`            | 合意済み計画の実装 → レビュー → コミット → PR 作成                        |
+| git             | `.claude/skills/git/SKILL.md`             | コミット作成ルール（粒度、メッセージ形式、コミット前チェック）            |
+| pr              | `.claude/skills/pr/SKILL.md`              | PR 作成（プリフライト、base 追従、CI 監視）                               |
+| grill-me        | `.claude/skills/grill-me/SKILL.md`        | 計画・設計の合意形成（実装前の徹底質問）                                  |
+| npm publish     | `.claude/skills/npm-publish/SKILL.md`     | リリース（Release PR の確認、昇格の指示、公開の監視と検証、失敗時の復旧） |
+| major-rotation  | `.claude/skills/major-rotation/SKILL.md`  | 系列の移行（次メジャーの開始・正式版化、旧系列の終了）                    |
 
 コミットは必ず`.claude/skills/git/SKILL.md`、PR 作成は`.claude/skills/pr/SKILL.md`、リリースは`.claude/skills/npm-publish/SKILL.md`の手順に従うこと。
