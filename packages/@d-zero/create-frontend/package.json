@@ -25,7 +25,7 @@
 		"ignore": "7.0.17",
 		"meow": "14.1.0",
 		"minimatch": "11.0.4",
-		"oxfmt": "0.62.0",
+		"oxfmt": "0.80.0",
 		"plop": "4.0.4"
 	},
 	"devDependencies": {
