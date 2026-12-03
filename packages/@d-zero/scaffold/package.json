@@ -53,7 +53,7 @@
 		"@d-zero/textlint-config": "6.0.0-alpha.3",
 		"@d-zero/tsconfig": "2.0.0",
 		"@markuplint/jsx-parser": "5.7.0",
-		"@markuplint/react-spec": "5.5.0",
+		"@markuplint/react-spec": "5.7.0",
 		"@types/node": "25.9.12",
 		"@types/react": "19.3.3",
 		"chrome-devtools-mcp": "1.12.0",
