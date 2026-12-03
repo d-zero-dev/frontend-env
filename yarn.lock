@@ -1497,7 +1497,7 @@ __metadata:
     meow: "npm:14.1.0"
     minimatch: "npm:11.0.8"
     plop: "npm:4.0.4"
-    prettier: "npm:3.9.10"
+    prettier: "npm:3.10.1"
   bin:
     create-dzero-frontend: ./index.js
   languageName: unknown
