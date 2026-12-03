@@ -1738,7 +1738,7 @@ __metadata:
     husky: "npm:9.1.7"
     invokers-polyfill: "npm:1.0.5"
     kamado: "npm:3.0.0-alpha.8"
-    kiso.css: "npm:1.2.4"
+    kiso.css: "npm:1.2.5"
     npm-run-all2: "npm:9.1.0"
     oxfmt: "npm:0.80.0"
     oxlint: "npm:1.95.0"
@@ -10981,10 +10981,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"kiso.css@npm:1.2.4":
-  version: 1.2.4
-  resolution: "kiso.css@npm:1.2.4"
-  checksum: 10c0/efcd8744f41e3c39e784401c84b8adfeb2dce16016fc7ae05f958e1fe0c1a1736146c0f7eb53b036e96aa2f4f9eb3de375a11cce0806c870754acab586da755e
+"kiso.css@npm:1.2.5":
+  version: 1.2.5
+  resolution: "kiso.css@npm:1.2.5"
+  checksum: 10c0/3aadf79fdd1166c5602020d0b28f56ff83872d24910d6880b30b59c6699849fac5ea9b2afcb6931c1b9da703f2e7207e6b6307dd40b2e7a78d42a8301d247fc1
   languageName: node
   linkType: hard
 
