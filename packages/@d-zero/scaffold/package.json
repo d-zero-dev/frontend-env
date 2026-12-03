@@ -43,7 +43,7 @@
 		"tslib": "2.9.1"
 	},
 	"devDependencies": {
-		"@burger-editor/local": "4.0.0-alpha.77",
+		"@burger-editor/local": "4.0.0-alpha.80",
 		"@d-zero/cspell-config": "6.0.0-alpha.3",
 		"@d-zero/lint-staged-config": "6.0.0-alpha.3",
 		"@d-zero/markuplint-config": "6.0.0-alpha.3",
