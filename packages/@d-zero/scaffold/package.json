@@ -59,7 +59,7 @@
 		"chrome-devtools-mcp": "1.14.0",
 		"dotenv": "18.0.9",
 		"husky": "9.1.7",
-		"kamado": "3.0.0-alpha.6",
+		"kamado": "3.0.0-alpha.8",
 		"npm-run-all2": "9.1.0",
 		"oxfmt": "0.62.0",
 		"oxlint": "1.77.0",

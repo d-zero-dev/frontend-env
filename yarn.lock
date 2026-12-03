@@ -1772,7 +1772,7 @@ __metadata:
     dotenv: "npm:18.0.9"
     husky: "npm:9.1.7"
     invokers-polyfill: "npm:1.0.4"
-    kamado: "npm:3.0.0-alpha.6"
+    kamado: "npm:3.0.0-alpha.8"
     kiso.css: "npm:1.2.4"
     npm-run-all2: "npm:9.1.0"
     oxfmt: "npm:0.62.0"
@@ -2419,21 +2419,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@hono/node-server@npm:2.1.11":
+  version: 2.1.11
+  resolution: "@hono/node-server@npm:2.1.11"
+  peerDependencies:
+    hono: ^4 || ^5.0.0-0
+  checksum: 10c0/a9c1f543eb2fefe071192114f1c5ba7deb40235a80524b4c4622c00cb862eefc3453af8e6609bdd18fd715ba594b2afb21b4c357edf238db014298b89922baf1
+  languageName: node
+  linkType: hard
+
 "@hono/node-server@npm:2.1.3":
   version: 2.1.3
   resolution: "@hono/node-server@npm:2.1.3"
   peerDependencies:
     hono: ^4
   checksum: 10c0/1b9996f41be620c301f73529928ccb056574fadf822a0979e4925c17cce209583e7f27376ae2308b4e87ab6c1c7501d6f282333c364ed79f21b99b45b47f7ffb
-  languageName: node
-  linkType: hard
-
-"@hono/node-server@npm:2.1.6":
-  version: 2.1.6
-  resolution: "@hono/node-server@npm:2.1.6"
-  peerDependencies:
-    hono: ^4 || ^5.0.0-0
-  checksum: 10c0/bb57a4e00f193b37f1e7c8a4b8206914ab3f6073d8e7da7ca4b005f0205d89ef9cd0bdb783a4b59869a4c9211f1567f3e0717f31e92704ed7b1801a33d3252d3
   languageName: node
   linkType: hard
 
@@ -9868,10 +9868,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hono@npm:4.13.16":
-  version: 4.13.16
-  resolution: "hono@npm:4.13.16"
-  checksum: 10c0/8a06f1d49bb98fd38a2bc4d5c1f5410b4c5a9fbe2dff85fbad2191a1b55fde93b64b63b2deba97d3e241630aedd800c57d1f4dc539e5f93ece81809fa63cbed9
+"hono@npm:4.13.19":
+  version: 4.13.19
+  resolution: "hono@npm:4.13.19"
+  checksum: 10c0/883ea5fb435bb568da205ae97cff85e732ac6856d3904d16403e555daf49141a340a50da6a6bd623bd4b016d57299360988d1b3e1ca28e61a632f21ebd42320a
   languageName: node
   linkType: hard
 
@@ -10965,18 +10965,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"kamado@npm:3.0.0-alpha.6":
-  version: 3.0.0-alpha.6
-  resolution: "kamado@npm:3.0.0-alpha.6"
+"kamado@npm:3.0.0-alpha.8":
+  version: 3.0.0-alpha.8
+  resolution: "kamado@npm:3.0.0-alpha.8"
   dependencies:
-    "@hono/node-server": "npm:2.1.6"
+    "@hono/node-server": "npm:2.1.11"
     esbuild: "npm:0.28.2"
-    hono: "npm:4.13.16"
+    hono: "npm:4.13.19"
   peerDependencies:
     "@types/react": 19.3.0
   bin:
     kamado: dist/cli.js
-  checksum: 10c0/cc1f867c06d6e2c284b6313e9b5e05e1fdbe3d237f089b59ade466611ca5f93fc5cb8a091760411a94ae02c4780a0e93167822cb634ecfcad8db87cbcd1a0a67
+  checksum: 10c0/ad1b0f8fdfac13f4f419cd44c7c84ceb067b39b88fc216cc31fbf3ba3e730619a4e2f39cbd88dab9b893240be4fa78a9f574a640c442c7a29d1e987a1b9cb8ab
   languageName: node
   linkType: hard
 
