@@ -1764,7 +1764,7 @@ __metadata:
     "@d-zero/textlint-config": "npm:6.0.0-alpha.3"
     "@d-zero/tsconfig": "npm:2.0.0"
     "@markuplint/jsx-parser": "npm:5.7.0"
-    "@markuplint/react-spec": "npm:5.5.0"
+    "@markuplint/react-spec": "npm:5.7.0"
     "@types/node": "npm:25.9.12"
     "@types/react": "npm:19.3.3"
     chrome-devtools-mcp: "npm:1.12.0"
@@ -3174,12 +3174,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@markuplint/react-spec@npm:5.5.0":
-  version: 5.5.0
-  resolution: "@markuplint/react-spec@npm:5.5.0"
+"@markuplint/react-spec@npm:5.7.0":
+  version: 5.7.0
+  resolution: "@markuplint/react-spec@npm:5.7.0"
   dependencies:
-    "@markuplint/ml-spec": "npm:5.5.0"
-  checksum: 10c0/5b548c4b5eda440eebafcb881b9b91b1a260c8f6f7ab17e68f223d050098f33a585a0771c6ec8d5b0dec1c4f96ca26875ec02e7c4cb925e07b5821556a4740b9
+    "@markuplint/ml-spec": "npm:5.7.0"
+  checksum: 10c0/cc157003747a3b5baacf8ac264890d3ec01e0ef1420ff8080dcb3a485ddb238c3a230bb53cec0636900287ead0fbb9ea02de94ab3353c5eeb71ad956800f9b2f
   languageName: node
   linkType: hard
 
