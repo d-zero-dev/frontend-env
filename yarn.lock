@@ -1588,13 +1588,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@d-zero/fs@npm:0.2.7":
-  version: 0.2.7
-  resolution: "@d-zero/fs@npm:0.2.7"
+"@d-zero/fs@npm:0.2.8":
+  version: 0.2.8
+  resolution: "@d-zero/fs@npm:0.2.8"
   dependencies:
     archiver: "npm:8.0.0"
     unzipper: "npm:0.12.5"
-  checksum: 10c0/f5c65eef834aaff069d48ad98c2f507aaf306fab1e96e1497349e52f7a2dd02c0d6fd011fb4ca8d8f79c60c056be16e18bb74dced08ef7ee8c41d2dacbb7145a
+  checksum: 10c0/e89aae296037a49fcb1cc33c54125330a51ff38f5c50e0e79102105a36b3b01d88d3b5b532768c97f50a6db07409f1dc2b868e0a1577b25115830d0b5ad3fd5c
   languageName: node
   linkType: hard
 
@@ -1788,7 +1788,7 @@ __metadata:
     "@d-zero/anatomist": "npm:0.3.8"
     "@d-zero/dealer": "npm:1.14.2"
     "@d-zero/shared": "npm:0.23.0"
-    "@nitpicker/query": "npm:0.25.0"
+    "@nitpicker/query": "npm:0.25.1"
     "@types/jsdom": "npm:30.0.0"
     "@types/node": "npm:25.9.12"
     js-yaml: "npm:5.5.0"
@@ -3355,59 +3355,59 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nitpicker/archive@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/archive@npm:0.25.0"
+"@nitpicker/archive@npm:0.25.1":
+  version: 0.25.1
+  resolution: "@nitpicker/archive@npm:0.25.1"
   dependencies:
-    "@d-zero/fs": "npm:0.2.7"
-    "@d-zero/shared": "npm:0.23.0"
-    "@nitpicker/core": "npm:0.25.0"
+    "@d-zero/fs": "npm:0.2.8"
+    "@d-zero/shared": "npm:0.23.2"
+    "@nitpicker/core": "npm:0.25.1"
     debug: "npm:4.4.3"
     fs-extra: "npm:11.4.1"
     knex: "npm:3.3.0"
     libsql: "npm:0.5.29"
     tar: "npm:7.5.22"
-  checksum: 10c0/b76eee525d8f32241380bd6654c095dca962365f6cb58587c8e7a89d3ec2579f2c87b6ffa12d58fee51e3e76b21c92faebefedb840c9f7d46067330bd8259163
+  checksum: 10c0/588421daa88524ed6d2ad3cf16a1f9063ab40d4a9b1e8777c2f3f7ce85c905003ef35521a97997b74afffd6145687664672551aa28852d32330d097477c31a07
   languageName: node
   linkType: hard
 
-"@nitpicker/core-darwin-arm64@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/core-darwin-arm64@npm:0.25.0"
+"@nitpicker/core-darwin-arm64@npm:0.25.1":
+  version: 0.25.1
+  resolution: "@nitpicker/core-darwin-arm64@npm:0.25.1"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@nitpicker/core-linux-x64-gnu@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/core-linux-x64-gnu@npm:0.25.0"
+"@nitpicker/core-linux-x64-gnu@npm:0.25.1":
+  version: 0.25.1
+  resolution: "@nitpicker/core-linux-x64-gnu@npm:0.25.1"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@nitpicker/core@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/core@npm:0.25.0"
+"@nitpicker/core@npm:0.25.1":
+  version: 0.25.1
+  resolution: "@nitpicker/core@npm:0.25.1"
   dependencies:
-    "@nitpicker/core-darwin-arm64": "npm:0.25.0"
-    "@nitpicker/core-linux-x64-gnu": "npm:0.25.0"
+    "@nitpicker/core-darwin-arm64": "npm:0.25.1"
+    "@nitpicker/core-linux-x64-gnu": "npm:0.25.1"
   dependenciesMeta:
     "@nitpicker/core-darwin-arm64":
       optional: true
     "@nitpicker/core-linux-x64-gnu":
       optional: true
-  checksum: 10c0/7dc589510540e745047d73b2529691e563f03d71fc2776d5c1457a45797c479df0090ab7a0de99df7736ca0d7e77f1e537945a8ea9da9a2798c5b7f5e684400d
+  checksum: 10c0/0d9fee51ad1bcabe12655311493210fcb5ab19b69ea5245b8761d91a6fb55b39c3ecffd1094c6e93f7da71099dd7cc5cb1989c1a603ecbe56572883c5afd89e8
   languageName: node
   linkType: hard
 
-"@nitpicker/query@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/query@npm:0.25.0"
+"@nitpicker/query@npm:0.25.1":
+  version: 0.25.1
+  resolution: "@nitpicker/query@npm:0.25.1"
   dependencies:
-    "@d-zero/shared": "npm:0.23.0"
-    "@nitpicker/archive": "npm:0.25.0"
+    "@d-zero/shared": "npm:0.23.2"
+    "@nitpicker/archive": "npm:0.25.1"
     css-what: "npm:8.0.0"
-  checksum: 10c0/e9d990ae88cebf501ea57a7ab54ac8c40ca5f794921f2de265d75e9b3568bd33c306e4b788404f998f2ecafb49ca0f31630b564cb142402e407e3b04adf87df0
+  checksum: 10c0/41fdee6726fb4aca556fbc34244aa648a982c326df787b2751f2bd11cf970a1a3c126bf8069174108cf0a148efccb9ff42f3818d3eacbda4f5b36196814e8ecb
   languageName: node
   linkType: hard
 
