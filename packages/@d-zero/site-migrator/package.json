@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/site-migrator",
-	"version": "5.4.2",
+	"version": "6.0.0-alpha.0",
 	"description": "Website migration toolkit driven by a .nitpicker archive",
 	"license": "MIT",
 	"author": "D-ZERO Co., Ltd.",

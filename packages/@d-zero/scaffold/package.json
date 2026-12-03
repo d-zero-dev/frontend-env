@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/scaffold",
-	"version": "5.4.2",
+	"version": "6.0.0-alpha.0",
 	"description": "Frontend scaffold files of D-ZERO Co., Ltd.",
 	"license": "MIT",
 	"author": "D-ZERO Co., Ltd.",
@@ -36,7 +36,7 @@
 	},
 	"dependencies": {
 		"@burger-editor/css": "4.0.0-alpha.77",
-		"@d-zero/custom-components": "5.4.2",
+		"@d-zero/custom-components": "6.0.0-alpha.0",
 		"dialog-toggle-events-polyfill": "1.1.4",
 		"invokers-polyfill": "1.0.4",
 		"kiso.css": "1.2.4",
