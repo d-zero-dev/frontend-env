@@ -38,7 +38,7 @@
 		"@burger-editor/css": "4.0.0-alpha.80",
 		"@d-zero/custom-components": "6.0.0-alpha.0",
 		"dialog-toggle-events-polyfill": "1.1.4",
-		"invokers-polyfill": "1.0.4",
+		"invokers-polyfill": "1.0.5",
 		"kiso.css": "1.2.4",
 		"tslib": "2.9.1"
 	},
