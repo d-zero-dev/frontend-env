@@ -39,7 +39,7 @@
 		"@d-zero/custom-components": "6.0.0-alpha.0",
 		"dialog-toggle-events-polyfill": "1.1.4",
 		"invokers-polyfill": "1.0.5",
-		"kiso.css": "1.2.4",
+		"kiso.css": "1.2.5",
 		"tslib": "2.9.1"
 	},
 	"devDependencies": {
