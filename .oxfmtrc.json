@@ -12,7 +12,8 @@
 	"useTabs": true,
 	"ignorePatterns": [
 		".claude/**",
-		"packages/@d-zero/scaffold/__assets/_libs/data/*.html"
+		"packages/@d-zero/scaffold/__assets/_libs/data/*.html",
+		"lerna.json"
 	],
 	"overrides": [
 		{
