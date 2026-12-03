@@ -37,7 +37,7 @@
 		"@burger-editor/blocks": "4.0.0-alpha.77",
 		"@burger-editor/core": "4.0.0-alpha.77",
 		"@d-zero/anatomist": "0.3.8",
-		"@d-zero/dealer": "1.14.0",
+		"@d-zero/dealer": "1.14.2",
 		"@d-zero/shared": "0.23.0",
 		"@nitpicker/query": "0.25.0",
 		"js-yaml": "5.5.0",
