@@ -75,7 +75,7 @@
 		"vitest": "4.1.12"
 	},
 	"dependencies": {
-		"@burger-editor/css": "4.0.0-alpha.77",
+		"@burger-editor/css": "4.0.0-alpha.80",
 		"@d-zero/custom-components": "5.5.0",
 		"dialog-toggle-events-polyfill": "1.1.4",
 		"invokers-polyfill": "1.0.4",
