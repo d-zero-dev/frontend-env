@@ -1588,6 +1588,7 @@ __metadata:
     "@d-zero/lint-staged-config": "npm:6.0.0-alpha.3"
     "@d-zero/oxlint-config": "npm:6.0.0-alpha.3"
     "@d-zero/oxlint-plugin": "npm:6.0.0-alpha.3"
+    "@d-zero/release-automation": "npm:0.1.2"
     "@d-zero/textlint-config": "npm:6.0.0-alpha.3"
     "@d-zero/tsconfig": "npm:2.0.0"
     husky: "npm:9.1.7"
@@ -1702,6 +1703,17 @@ __metadata:
   peerDependencies:
     puppeteer: 25.15.0
   checksum: 10c0/d32324c344147de4b471d1ac53713233dc9f964b1bdd78ee45b381991680dc65d4cdd1bd96446ac867396a36120728def637b9c760431522d39a41379cd5f799
+  languageName: node
+  linkType: hard
+
+"@d-zero/release-automation@npm:0.1.2":
+  version: 0.1.2
+  resolution: "@d-zero/release-automation@npm:0.1.2"
+  dependencies:
+    yaml: "npm:2.9.1"
+  bin:
+    release-automation: dist/cli.js
+  checksum: 10c0/9effc24532a8ce03b5344b3cd9099bc79854687923c6b44e9bc43f752fea7918dce2461d104786fd2ccca1141bcb6a079b6f214fabe60c31891d4fffb4d454bd
   languageName: node
   linkType: hard
 
@@ -17680,7 +17692,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"yaml@npm:^2.9.1":
+"yaml@npm:2.9.1, yaml@npm:^2.9.1":
   version: 2.9.1
   resolution: "yaml@npm:2.9.1"
   bin:
