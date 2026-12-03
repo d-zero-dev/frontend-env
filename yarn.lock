@@ -1726,7 +1726,7 @@ __metadata:
     dialog-toggle-events-polyfill: "npm:1.1.4"
     dotenv: "npm:18.0.10"
     husky: "npm:9.1.7"
-    invokers-polyfill: "npm:1.0.4"
+    invokers-polyfill: "npm:1.0.5"
     kamado: "npm:3.0.0-alpha.8"
     kiso.css: "npm:1.2.4"
     npm-run-all2: "npm:9.1.0"
@@ -10296,10 +10296,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"invokers-polyfill@npm:1.0.4":
-  version: 1.0.4
-  resolution: "invokers-polyfill@npm:1.0.4"
-  checksum: 10c0/4d764cb12d46101e4ee66ad575f50b22b27a21727ded5c551c82f484fdeb8ff150af74d5619e0972e9ae684998d0b433ed1927f8681883d17fba35e4ab44aa3e
+"invokers-polyfill@npm:1.0.5":
+  version: 1.0.5
+  resolution: "invokers-polyfill@npm:1.0.5"
+  checksum: 10c0/102da53ada3347887747b119d96028312b8d14fde9892e75c992dd7b2cbad33cf05c14d6c39cdc382004f00b7d9004d9c020384eaa21089101b44ee43728349a
   languageName: node
   linkType: hard
 
