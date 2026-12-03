@@ -72,7 +72,7 @@ jobs:
       - run: corepack enable
       - run: yarn install --immutable
       - id: lines
-        run: echo "branches=$(yarn --silent release-automation classify --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.stringify(JSON.parse(s).lines.map(l=>l.branch))))')" >> "$GITHUB_OUTPUT"
+        run: echo "branches=$(yarn release-automation classify --json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>console.log(JSON.stringify(JSON.parse(s).lines.map(l=>l.branch))))')" >> "$GITHUB_OUTPUT"
 
   audit:
     needs: lines
