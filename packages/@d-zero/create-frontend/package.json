@@ -22,7 +22,7 @@
 	"dependencies": {
 		"@d-zero/scaffold": "6.0.0-alpha.0",
 		"i18n-js": "4.5.4",
-		"ignore": "7.0.14",
+		"ignore": "7.0.17",
 		"meow": "14.1.0",
 		"minimatch": "11.0.4",
 		"oxfmt": "0.62.0",
