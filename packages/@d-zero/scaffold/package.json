@@ -64,7 +64,7 @@
 		"oxfmt": "0.62.0",
 		"oxlint": "1.77.0",
 		"skills": "1.7.6",
-		"typescript": "5.9.3",
+		"typescript": "7.0.2",
 		"vitest": "4.1.12"
 	},
 	"browserslist": [
