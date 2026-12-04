@@ -1595,7 +1595,7 @@ __metadata:
     "@burger-editor/runtime": "npm:3.5.0"
     "@d-zero/prettier-config": "npm:5.1.1"
     "@d-zero/scaffold": "npm:5.5.0"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:26.6.11"
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.14"
@@ -1875,7 +1875,7 @@ __metadata:
     "@kamado-io/script-compiler": "npm:1.3.1"
     "@kamado-io/style-compiler": "npm:1.3.1"
     "@prettier/plugin-pug": "npm:3.6.0"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:26.6.11"
     chrome-devtools-mcp: "npm:1.14.0"
     cross-env: "npm:10.1.0"
     dialog-toggle-events-polyfill: "npm:1.1.4"
@@ -1933,7 +1933,7 @@ __metadata:
     "@d-zero/shared": "npm:0.23.0"
     "@nitpicker/query": "npm:0.25.0"
     "@types/jsdom": "npm:30.0.0"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:26.6.11"
     js-yaml: "npm:5.5.0"
     jsdom: "npm:31.0.1"
     parse5: "npm:8.1.1"
@@ -6042,12 +6042,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:25.9.12":
-  version: 25.9.12
-  resolution: "@types/node@npm:25.9.12"
+"@types/node@npm:26.6.11":
+  version: 26.6.11
+  resolution: "@types/node@npm:26.6.11"
   dependencies:
-    undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10c0/ee2c1c00f70254af5a0e2d5dbf7f4a90b28fe21ee7c7b00d4d3f9c3d1634e41bcd4fd1b7819acf75ee3dbc9c5ca5c5d6784cd9dda8d992fc34f2a9d6a2cec71b
+    undici-types: "npm:~8.9.0"
+  checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
   languageName: node
   linkType: hard
 
@@ -18458,6 +18458,13 @@ __metadata:
   version: 8.10.0
   resolution: "undici-types@npm:8.10.0"
   checksum: 10c0/beed5d37590eb750245e25430400e0bbb30f7fc31bc405e3211826eac6f99c9d2c1b957fe56fd096292ed0253526f7cde2dd4cfb29fa31e8f0dafcb00f5c3091
+  languageName: node
+  linkType: hard
+
+"undici-types@npm:~8.9.0":
+  version: 8.9.0
+  resolution: "undici-types@npm:8.9.0"
+  checksum: 10c0/51c712c20c087368f62c6fc0f2bc49fa76bfe5dec28ff01584bb677ff29b0622569783c02d43e151143808c48c0503f804093bd2c491b10f2a830138034cb451
   languageName: node
   linkType: hard
 
