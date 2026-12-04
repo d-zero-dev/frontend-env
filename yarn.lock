@@ -505,17 +505,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@chromatic-com/storybook@npm:5.6.0":
-  version: 5.6.0
-  resolution: "@chromatic-com/storybook@npm:5.6.0"
+"@chromatic-com/storybook@npm:5.6.1":
+  version: 5.6.1
+  resolution: "@chromatic-com/storybook@npm:5.6.1"
   dependencies:
     "@neoconfetti/react": "npm:^1.0.0"
     chromatic: "npm:^18.12.1"
     jsonfile: "npm:^6.1.0"
     strip-ansi: "npm:^7.1.0"
   peerDependencies:
-    storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0
-  checksum: 10c0/abeb82b552aad64dba4cf915c3b3f2404e8e0246e14f74075193a35aa669e88fd96658fab39baca68d103952a3a6409e378986715a336a24f62084c75041b085
+    storybook: ^0.0.0-0 || ^10.1.0 || ^10.1.0-0 || ^10.2.0-0 || ^10.3.0-0 || ^10.4.0-0 || ^10.5.0-0 || ^10.6.0-0 || ^11.0.0-0 || ^11.1.0-0
+  checksum: 10c0/1a690b867f254fa0f436effb8c1756e49992ae8dc7c3bd6f4529679ab649a6a939e288a86e4714ed569ae6f5a6fd5f48fb1445f6c3dfc0c8c2534e56e6ecd411
   languageName: node
   linkType: hard
 
@@ -1631,7 +1631,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@d-zero/custom-components@workspace:packages/@d-zero/custom-components"
   dependencies:
-    "@chromatic-com/storybook": "npm:5.6.0"
+    "@chromatic-com/storybook": "npm:5.6.1"
     "@storybook/addon-docs": "npm:10.6.10"
     "@storybook/experimental-addon-test": "npm:8.6.19"
     "@storybook/test": "npm:8.6.15"
