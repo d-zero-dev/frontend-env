@@ -3,6 +3,17 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
+
+* refactor(check-frontend-env)!: look for Volta only where macOS and Linux put it ([c2bf648](https://github.com/d-zero-dev/frontend-env/commit/c2bf6488a91a39fd8edbd734af1fd3de27772b4b))
+
+### BREAKING CHANGES
+
+* Windows is no longer supported. On Windows, Volta is no longer
+  found in %LOCALAPPDATA% or with `where`, and is reported as not installed. Run
+  the check in WSL2 instead.
+
+
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 
 **Note:** Version bump only for package @d-zero/check-frontend-env

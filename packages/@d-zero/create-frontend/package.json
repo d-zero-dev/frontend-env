@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/create-frontend",
-	"version": "6.0.0-alpha.0",
+	"version": "6.0.0-alpha.1",
 	"description": "Create a new frontend project from a scaffolding template",
 	"license": "MIT",
 	"author": "D-ZERO Co., Ltd.",
@@ -20,7 +20,7 @@
 		"test:update": "npx vitest run --update --test-timeout 60000 index.spec.js"
 	},
 	"dependencies": {
-		"@d-zero/scaffold": "6.0.0-alpha.0",
+		"@d-zero/scaffold": "6.0.0-alpha.1",
 		"i18n-js": "4.5.4",
 		"ignore": "7.0.17",
 		"meow": "14.1.0",
