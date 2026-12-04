@@ -1946,7 +1946,7 @@ __metadata:
     js-yaml: "npm:5.5.0"
     jsdom: "npm:30.1.3"
     parse5: "npm:8.1.1"
-    parse5-html-rewriting-stream: "npm:8.1.0"
+    parse5-html-rewriting-stream: "npm:8.1.1"
     puppeteer: "npm:25.15.0"
   bin:
     dz-migrate: dist/cli.js
@@ -14569,23 +14569,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse5-html-rewriting-stream@npm:8.1.0":
-  version: 8.1.0
-  resolution: "parse5-html-rewriting-stream@npm:8.1.0"
+"parse5-html-rewriting-stream@npm:8.1.1":
+  version: 8.1.1
+  resolution: "parse5-html-rewriting-stream@npm:8.1.1"
   dependencies:
     entities: "npm:^9.0.0"
-    parse5: "npm:^8.0.0"
-    parse5-sax-parser: "npm:^8.0.0"
-  checksum: 10c0/26c0e61880e9d32fad650e43ecf05e23ca8c46bb6bf050172ef8122e7d1772572a2cab5e906729cb6c0ab9e557dd51a7c7c32e15d1874b778aa701ec93aabc7b
+    parse5: "npm:^8.1.1"
+    parse5-sax-parser: "npm:^8.0.1"
+  checksum: 10c0/ed6de4757669b37805b9108562d39123097918e8ec4c42654cd994b2000cf7f112f5ffd1a23b048e773de250c20f5cc7b8a2862f31bf4db9471e46e53d82e656
   languageName: node
   linkType: hard
 
-"parse5-sax-parser@npm:^8.0.0":
-  version: 8.0.0
-  resolution: "parse5-sax-parser@npm:8.0.0"
+"parse5-sax-parser@npm:^8.0.1":
+  version: 8.0.1
+  resolution: "parse5-sax-parser@npm:8.0.1"
   dependencies:
-    parse5: "npm:^8.0.0"
-  checksum: 10c0/beb228bbe2ce81ace711ed00f12afde779fbd93b1f381a7f68b6344ab07b98f1832cb1d90ef418cbf3e0a9f6f1ce8f75e016a966c727882c78151157305a44fe
+    parse5: "npm:^8.1.1"
+  checksum: 10c0/2c233d11d423d95a0403e3a75acb5460722147681942f21d9113380b4ed171a27829aeb981014412970ebb85297290c48d3ed51d47bb4a1209e61001445c170d
   languageName: node
   linkType: hard
 
@@ -14598,7 +14598,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"parse5@npm:8.1.1":
+"parse5@npm:8.1.1, parse5@npm:^8.1.1":
   version: 8.1.1
   resolution: "parse5@npm:8.1.1"
   dependencies:
