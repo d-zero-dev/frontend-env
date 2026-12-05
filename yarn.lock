@@ -1741,13 +1741,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/markuplint-config@npm:5.1.3":
-  version: 5.1.3
-  resolution: "@d-zero/markuplint-config@npm:5.1.3"
+"@d-zero/markuplint-config@npm:5.1.4":
+  version: 5.1.4
+  resolution: "@d-zero/markuplint-config@npm:5.1.4"
   dependencies:
     "@markuplint/pug-parser": "npm:4.18.4"
     markuplint: "npm:4.18.5"
-  checksum: 10c0/a875edc5d72b637383f00f59b8bac72c27889b66f3fd5c80696e005a1f9f1040813c30885b7879f3c5f24243dfa73a545bfe02881e15ed2a07fbd6351fde293c
+  checksum: 10c0/fd7ef22bf4ae648b1224f4f8cf7e3948871a2f4874e989c04c28ba569c4097c52d2f197f61d723a288e6afee50b27c884a80dc663d508ba9c4b3632a96a9392d
   languageName: node
   linkType: hard
 
@@ -1863,7 +1863,7 @@ __metadata:
     "@d-zero/custom-components": "npm:5.5.0"
     "@d-zero/eslint-config": "npm:5.1.3"
     "@d-zero/lint-staged-config": "npm:5.1.1"
-    "@d-zero/markuplint-config": "npm:5.1.3"
+    "@d-zero/markuplint-config": "npm:5.1.4"
     "@d-zero/postcss-config": "npm:5.4.2"
     "@d-zero/prettier-config": "npm:5.1.1"
     "@d-zero/pug-lint-config": "npm:5.1.1"
