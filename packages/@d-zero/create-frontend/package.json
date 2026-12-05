@@ -20,7 +20,7 @@
 		"create-dzero-frontend": "./index.js"
 	},
 	"dependencies": {
-		"@d-zero/prettier-config": "5.1.1",
+		"@d-zero/prettier-config": "5.1.4",
 		"@d-zero/scaffold": "5.5.0",
 		"i18n-js": "4.5.4",
 		"ignore": "7.0.14",
