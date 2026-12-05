@@ -77,9 +77,9 @@
 	],
 	"volta": {
 		"node": "24.22.2",
-		"yarn": "4.18.1"
+		"yarn": "4.19.0"
 	},
-	"packageManager": "yarn@4.18.1",
+	"packageManager": "yarn@4.19.0",
 	"production": {
 		"host": "https://example.com",
 		"siteName": "__サイト名__"
