@@ -1831,12 +1831,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/pug-lint-config@npm:5.1.1":
-  version: 5.1.1
-  resolution: "@d-zero/pug-lint-config@npm:5.1.1"
+"@d-zero/pug-lint-config@npm:5.1.4":
+  version: 5.1.4
+  resolution: "@d-zero/pug-lint-config@npm:5.1.4"
   dependencies:
     pug-lint: "npm:2.7.0"
-  checksum: 10c0/a44895e779ffff06f9a4d968d10bf6c1f835d8bc3d1da83ab5036a2a1510b874e4148c28682cf4be39229725cb4343be6d6f123ca1177cf31586f2bcbc14506b
+  checksum: 10c0/e70e0bc095309622014377c3191258c4fff5927016eabf48ba7326c7b9edc10e88d8da8bfcfda2703f357549bb0493f4fe31358ff55182f65bb72a3ba54aafe5
   languageName: node
   linkType: hard
 
@@ -1916,7 +1916,7 @@ __metadata:
     "@d-zero/markuplint-config": "npm:5.1.4"
     "@d-zero/postcss-config": "npm:5.4.2"
     "@d-zero/prettier-config": "npm:5.1.4"
-    "@d-zero/pug-lint-config": "npm:5.1.1"
+    "@d-zero/pug-lint-config": "npm:5.1.4"
     "@d-zero/stylelint-config": "npm:5.1.4"
     "@d-zero/textlint-config": "npm:5.1.2"
     "@d-zero/tsconfig": "npm:2.0.1"
