@@ -50,7 +50,7 @@
 		"@burger-editor/local": "4.0.0-alpha.80",
 		"@d-zero/cspell-config": "5.1.1",
 		"@d-zero/eslint-config": "5.1.4",
-		"@d-zero/lint-staged-config": "5.1.1",
+		"@d-zero/lint-staged-config": "5.1.4",
 		"@d-zero/markuplint-config": "5.1.4",
 		"@d-zero/postcss-config": "5.4.2",
 		"@d-zero/prettier-config": "5.1.4",
