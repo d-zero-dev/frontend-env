@@ -1959,7 +1959,7 @@ __metadata:
     "@burger-editor/core": "npm:4.0.0-alpha.77"
     "@d-zero/anatomist": "npm:0.3.8"
     "@d-zero/dealer": "npm:1.14.0"
-    "@d-zero/shared": "npm:0.23.0"
+    "@d-zero/shared": "npm:0.23.2"
     "@nitpicker/query": "npm:0.25.2"
     "@types/jsdom": "npm:30.0.0"
     "@types/node": "npm:25.9.12"
