@@ -1751,13 +1751,13 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@d-zero/fs@npm:0.2.7":
-  version: 0.2.7
-  resolution: "@d-zero/fs@npm:0.2.7"
+"@d-zero/fs@npm:0.2.8":
+  version: 0.2.8
+  resolution: "@d-zero/fs@npm:0.2.8"
   dependencies:
     archiver: "npm:8.0.0"
     unzipper: "npm:0.12.5"
-  checksum: 10c0/f5c65eef834aaff069d48ad98c2f507aaf306fab1e96e1497349e52f7a2dd02c0d6fd011fb4ca8d8f79c60c056be16e18bb74dced08ef7ee8c41d2dacbb7145a
+  checksum: 10c0/e89aae296037a49fcb1cc33c54125330a51ff38f5c50e0e79102105a36b3b01d88d3b5b532768c97f50a6db07409f1dc2b868e0a1577b25115830d0b5ad3fd5c
   languageName: node
   linkType: hard
 
@@ -1960,7 +1960,7 @@ __metadata:
     "@d-zero/anatomist": "npm:0.3.8"
     "@d-zero/dealer": "npm:1.14.0"
     "@d-zero/shared": "npm:0.23.0"
-    "@nitpicker/query": "npm:0.25.0"
+    "@nitpicker/query": "npm:0.25.2"
     "@types/jsdom": "npm:30.0.0"
     "@types/node": "npm:25.9.12"
     js-yaml: "npm:5.5.0"
@@ -3612,59 +3612,59 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@nitpicker/archive@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/archive@npm:0.25.0"
+"@nitpicker/archive@npm:0.25.2":
+  version: 0.25.2
+  resolution: "@nitpicker/archive@npm:0.25.2"
   dependencies:
-    "@d-zero/fs": "npm:0.2.7"
-    "@d-zero/shared": "npm:0.23.0"
-    "@nitpicker/core": "npm:0.25.0"
+    "@d-zero/fs": "npm:0.2.8"
+    "@d-zero/shared": "npm:0.23.2"
+    "@nitpicker/core": "npm:0.25.2"
     debug: "npm:4.4.3"
     fs-extra: "npm:11.4.1"
     knex: "npm:3.3.0"
     libsql: "npm:0.5.29"
-    tar: "npm:7.5.22"
-  checksum: 10c0/b76eee525d8f32241380bd6654c095dca962365f6cb58587c8e7a89d3ec2579f2c87b6ffa12d58fee51e3e76b21c92faebefedb840c9f7d46067330bd8259163
+    tar: "npm:7.5.24"
+  checksum: 10c0/e701e9f2ee69db7af47475ab199cc039bad3870f3363a9751a48cba0a4d5cc011c2e62b2c9e94eedd6bffe4bc9a6878bf1d19257501e0ddc8fca63488560ae84
   languageName: node
   linkType: hard
 
-"@nitpicker/core-darwin-arm64@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/core-darwin-arm64@npm:0.25.0"
+"@nitpicker/core-darwin-arm64@npm:0.25.2":
+  version: 0.25.2
+  resolution: "@nitpicker/core-darwin-arm64@npm:0.25.2"
   conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
-"@nitpicker/core-linux-x64-gnu@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/core-linux-x64-gnu@npm:0.25.0"
+"@nitpicker/core-linux-x64-gnu@npm:0.25.2":
+  version: 0.25.2
+  resolution: "@nitpicker/core-linux-x64-gnu@npm:0.25.2"
   conditions: os=linux & cpu=x64 & libc=glibc
   languageName: node
   linkType: hard
 
-"@nitpicker/core@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/core@npm:0.25.0"
+"@nitpicker/core@npm:0.25.2":
+  version: 0.25.2
+  resolution: "@nitpicker/core@npm:0.25.2"
   dependencies:
-    "@nitpicker/core-darwin-arm64": "npm:0.25.0"
-    "@nitpicker/core-linux-x64-gnu": "npm:0.25.0"
+    "@nitpicker/core-darwin-arm64": "npm:0.25.2"
+    "@nitpicker/core-linux-x64-gnu": "npm:0.25.2"
   dependenciesMeta:
     "@nitpicker/core-darwin-arm64":
       optional: true
     "@nitpicker/core-linux-x64-gnu":
       optional: true
-  checksum: 10c0/7dc589510540e745047d73b2529691e563f03d71fc2776d5c1457a45797c479df0090ab7a0de99df7736ca0d7e77f1e537945a8ea9da9a2798c5b7f5e684400d
+  checksum: 10c0/64f7f4a66bd645c638fe7c3c592683e1d6727247c7c6b31253683d834167cf4840ade728c8764b8e616bbc11bece81e78913b5ff8d2b902d7de310f7a41b4e3b
   languageName: node
   linkType: hard
 
-"@nitpicker/query@npm:0.25.0":
-  version: 0.25.0
-  resolution: "@nitpicker/query@npm:0.25.0"
+"@nitpicker/query@npm:0.25.2":
+  version: 0.25.2
+  resolution: "@nitpicker/query@npm:0.25.2"
   dependencies:
-    "@d-zero/shared": "npm:0.23.0"
-    "@nitpicker/archive": "npm:0.25.0"
+    "@d-zero/shared": "npm:0.23.2"
+    "@nitpicker/archive": "npm:0.25.2"
     css-what: "npm:8.0.0"
-  checksum: 10c0/e9d990ae88cebf501ea57a7ab54ac8c40ca5f794921f2de265d75e9b3568bd33c306e4b788404f998f2ecafb49ca0f31630b564cb142402e407e3b04adf87df0
+  checksum: 10c0/d78989fe62be256909394976d10bd50cadf957b1a73bd56ce251976e469f5f3407fb9eb83255aab7572a3ac1fc051500168d3075c94d431d8f7972bdca8d74f2
   languageName: node
   linkType: hard
 
@@ -17282,7 +17282,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tar@npm:^7.5.22":
+"tar@npm:7.5.24, tar@npm:^7.5.22":
   version: 7.5.24
   resolution: "tar@npm:7.5.24"
   dependencies:
