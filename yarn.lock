@@ -1507,12 +1507,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/csstree-scss-syntax@npm:6.0.0-alpha.3":
-  version: 6.0.0-alpha.3
-  resolution: "@d-zero/csstree-scss-syntax@npm:6.0.0-alpha.3"
+"@d-zero/csstree-scss-syntax@npm:6.0.0-alpha.4":
+  version: 6.0.0-alpha.4
+  resolution: "@d-zero/csstree-scss-syntax@npm:6.0.0-alpha.4"
   dependencies:
     css-tree: "npm:3.2.1"
-  checksum: 10c0/61edc20e033dcb72c41b5c49938ed9ed1209a3911eda424ededf9bf8f499ea04e239b5385dd11e13f640fe4e00b28a3e0d09c6b134896d8823f7d7c9ef067cc8
+  checksum: 10c0/e23fd17e3f36f7390527860b722f067b5b8bc7a92796be797389fb1a153428ac8d034ebbd909da33c80fa1126e74e7aeec6cb7d54e16ba4a90c18cdb3788153e
   languageName: node
   linkType: hard
 
@@ -1720,7 +1720,7 @@ __metadata:
     "@d-zero/markuplint-config": "npm:6.0.0-alpha.4"
     "@d-zero/oxlint-config": "npm:6.0.0-alpha.3"
     "@d-zero/oxlint-plugin": "npm:6.0.0-alpha.3"
-    "@d-zero/stylelint-config": "npm:6.0.0-alpha.3"
+    "@d-zero/stylelint-config": "npm:6.0.0-alpha.4"
     "@d-zero/textlint-config": "npm:6.0.0-alpha.3"
     "@d-zero/tsconfig": "npm:2.0.1"
     "@markuplint/jsx-parser": "npm:5.8.0"
@@ -1796,32 +1796,32 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@d-zero/stylelint-config@npm:6.0.0-alpha.3":
-  version: 6.0.0-alpha.3
-  resolution: "@d-zero/stylelint-config@npm:6.0.0-alpha.3"
+"@d-zero/stylelint-config@npm:6.0.0-alpha.4":
+  version: 6.0.0-alpha.4
+  resolution: "@d-zero/stylelint-config@npm:6.0.0-alpha.4"
   dependencies:
-    "@d-zero/stylelint-rules": "npm:6.0.0-alpha.3"
+    "@d-zero/stylelint-rules": "npm:6.0.0-alpha.4"
     postcss-scss: "npm:4.0.9"
     stylelint: "npm:17.16.0"
-    stylelint-config-recess-order: "npm:7.10.0"
+    stylelint-config-recess-order: "npm:7.10.2"
     stylelint-config-standard: "npm:40.0.0"
-    stylelint-order: "npm:8.1.2"
-    stylelint-scss: "npm:7.4.0"
-    stylelint-use-logical: "npm:2.1.3"
-  checksum: 10c0/78cd4dc0a0e00f0b474aebde99629cadac9be4e25a35d83a50624a9f6e38b76c7656804efa4c84ed3362a22a0c9894a05c990401476f382fb79bc19387ae0536
+    stylelint-order: "npm:9.0.0"
+    stylelint-scss: "npm:7.5.0"
+    stylelint-use-logical: "npm:3.0.0"
+  checksum: 10c0/e1078cb151f51eab543b52aa7778f0892ee26fc8075f6ec588253382a4d69347bf49ace7dba089b18c805bebce39a0072093a02d5f37dff6709ae5eb17e15955
   languageName: node
   linkType: hard
 
-"@d-zero/stylelint-rules@npm:6.0.0-alpha.3":
-  version: 6.0.0-alpha.3
-  resolution: "@d-zero/stylelint-rules@npm:6.0.0-alpha.3"
+"@d-zero/stylelint-rules@npm:6.0.0-alpha.4":
+  version: 6.0.0-alpha.4
+  resolution: "@d-zero/stylelint-rules@npm:6.0.0-alpha.4"
   dependencies:
-    "@d-zero/csstree-scss-syntax": "npm:6.0.0-alpha.3"
+    "@d-zero/csstree-scss-syntax": "npm:6.0.0-alpha.4"
     css-tree: "npm:3.2.1"
-    postcss-selector-parser: "npm:7.1.7"
+    postcss-selector-parser: "npm:7.2.1"
     postcss-value-parser: "npm:4.2.0"
     stylelint: "npm:17.16.0"
-  checksum: 10c0/f59d6347662527180df9770a6a5defb1e8a73808409d400eca719c11636c5444b78f2188d0f086408a9296b85f39f54845e33aa3b28b73b7cf99e1bed3fb98d6
+  checksum: 10c0/325f284755e3d9c3ad86abfa277c2897592b935b24ad84658f17608f70a5425bafd11e595a8b19fb66cbbc966d9f63075fa02575c9760353952865809af691f9
   languageName: node
   linkType: hard
 
@@ -13950,13 +13950,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-selector-parser@npm:7.1.7":
-  version: 7.1.7
-  resolution: "postcss-selector-parser@npm:7.1.7"
+"postcss-selector-parser@npm:7.2.1, postcss-selector-parser@npm:^7.2.1":
+  version: 7.2.1
+  resolution: "postcss-selector-parser@npm:7.2.1"
   dependencies:
-    cssesc: "npm:^3.0.0"
     util-deprecate: "npm:^1.0.2"
-  checksum: 10c0/94db1cfb838957729dd632a229f86cc631cee98f0418026a8460ba3d24feb47da0a28f295a2ae4be37b548ffa6e61eff0f74fbc2ae309c48a6dd3fe1cb25e396
+  checksum: 10c0/bb82454497a6d2c8ec302cb53fbdc5c4ca36b8874c5c1b61acc6f9a0d6699135b7de6b1852d8d57c0d3404500e14fa9995595cd5d73b3fcdf48d717c2264784c
   languageName: node
   linkType: hard
 
@@ -13989,21 +13988,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-selector-parser@npm:^7.2.1":
-  version: 7.2.1
-  resolution: "postcss-selector-parser@npm:7.2.1"
-  dependencies:
-    util-deprecate: "npm:^1.0.2"
-  checksum: 10c0/bb82454497a6d2c8ec302cb53fbdc5c4ca36b8874c5c1b61acc6f9a0d6699135b7de6b1852d8d57c0d3404500e14fa9995595cd5d73b3fcdf48d717c2264784c
-  languageName: node
-  linkType: hard
-
-"postcss-sorting@npm:^10.0.0":
-  version: 10.0.0
-  resolution: "postcss-sorting@npm:10.0.0"
+"postcss-sorting@npm:^11.0.0":
+  version: 11.0.0
+  resolution: "postcss-sorting@npm:11.0.0"
   peerDependencies:
     postcss: ^8.4.20
-  checksum: 10c0/2e53560ccfaefb6ccfaa44cd258735f815de7a06ff6c79e6fb0fe789422f10242266044902c716e2eec9680879d7e0872b4ecd5d89e9bd8670f6d9f6c3ce5adc
+  checksum: 10c0/74b7039312f0a7b9e30ae93a347f01306fe0eed705c13281a981253f8b4a4a679ef6552b4bcca61c1c95fb83dc52df8d93c7a9bbb66f7485d33bd575f0e7fad6
   languageName: node
   linkType: hard
 
@@ -14014,7 +14004,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss@npm:8.5.32, postcss@npm:^8.5.26, postcss@npm:^8.5.28":
+"postcss@npm:8.5.32, postcss@npm:^8.5.26":
   version: 8.5.32
   resolution: "postcss@npm:8.5.32"
   dependencies:
@@ -14045,6 +14035,17 @@ __metadata:
     picocolors: "npm:^1.1.1"
     source-map-js: "npm:^1.2.1"
   checksum: 10c0/7f2e63ae22fbe43aace1bf652bd99da4e90737c64194d49e51ddc9cd0f9e51ff2861a7d734379b494deffa03a880a5c65eec70bc29ee9ebaa7136dde3eee8f31
+  languageName: node
+  linkType: hard
+
+"postcss@npm:^8.5.33":
+  version: 8.5.34
+  resolution: "postcss@npm:8.5.34"
+  dependencies:
+    nanoid: "npm:^3.3.20"
+    picocolors: "npm:^1.1.1"
+    source-map-js: "npm:^1.2.4"
+  checksum: 10c0/8345019777ceeda8c4a9b8c3155840b591ebb63e1b659762f9ea88f897b3d29dd1d0915fca9359704a515b6d49c3a0761ec77a13d469090979c3b405699960d0
   languageName: node
   linkType: hard
 
@@ -15321,6 +15322,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"source-map-js@npm:^1.2.4":
+  version: 1.3.0
+  resolution: "source-map-js@npm:1.3.0"
+  checksum: 10c0/c74634dba914a96d6da21a7adb0a9830f5c42d23e9f63ab7d07d13c1668ea152544ae5ea84de0b111e8c7f1830beb6293587c5649c7e896cb06743b23aba4545
+  languageName: node
+  linkType: hard
+
 "source-map@npm:^0.5.6":
   version: 0.5.7
   resolution: "source-map@npm:0.5.7"
@@ -15689,13 +15697,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-config-recess-order@npm:7.10.0":
-  version: 7.10.0
-  resolution: "stylelint-config-recess-order@npm:7.10.0"
+"stylelint-config-recess-order@npm:7.10.2":
+  version: 7.10.2
+  resolution: "stylelint-config-recess-order@npm:7.10.2"
   peerDependencies:
-    stylelint: ^16.18.0 || ^17.0.0
-    stylelint-order: ^7.0.0 || ^8.0.0
-  checksum: 10c0/9c31aed5a04553ff95c39ece9c30c8d3500a5eb602973eccfda9820c1143cae549f4891f7e72f3b1eb96643a438e0f677e099108068a48d4b64a836494ee73c7
+    stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
+    stylelint-order: ^7.0.0 || ^8.0.0 || ^9.0.0
+  checksum: 10c0/2df90f96432cc9af588ee2a60b3b68d09beeb0a8d254c7856cafdd684ffbd47c7d5a56abda31357980b547764f117d215950e75dfb325c14bc35ccf80b891013
   languageName: node
   linkType: hard
 
@@ -15719,21 +15727,21 @@ __metadata:
   languageName: node
   linkType: hard
 
-"stylelint-order@npm:8.1.2":
-  version: 8.1.2
-  resolution: "stylelint-order@npm:8.1.2"
+"stylelint-order@npm:9.0.0":
+  version: 9.0.0
+  resolution: "stylelint-order@npm:9.0.0"
   dependencies:
-    postcss: "npm:^8.5.28"
-    postcss-sorting: "npm:^10.0.0"
+    postcss: "npm:^8.5.33"
+    postcss-sorting: "npm:^11.0.0"
   peerDependencies:
-    stylelint: ^16.18.0 || ^17.0.0
-  checksum: 10c0/f0a4cd0f811086798ed0cddeccebd88342b06122cf8e6e0836b01fb125c701016769eda7ed037976b37ea7124d72bc43110b438c0d589d648211920df59d4c0b
+    stylelint: ^16.18.0 || ^17.0.0 || ^18.0.0
+  checksum: 10c0/470ae49dfd34162633ca186b39ce26ee29ad048bbf14203cc3a8e8e3faa16ff200b049f9f034b4898deedb61779acaa975b686959a824e86341d345e7c109e9a
   languageName: node
   linkType: hard
 
-"stylelint-scss@npm:7.4.0":
-  version: 7.4.0
-  resolution: "stylelint-scss@npm:7.4.0"
+"stylelint-scss@npm:7.5.0":
+  version: 7.5.0
+  resolution: "stylelint-scss@npm:7.5.0"
   dependencies:
     "@csstools/css-calc": "npm:^3.4.3"
     "@csstools/css-parser-algorithms": "npm:^4.0.0"
@@ -15747,17 +15755,17 @@ __metadata:
     postcss-selector-parser: "npm:^7.1.6"
     postcss-value-parser: "npm:^4.2.0"
   peerDependencies:
-    stylelint: ^16.8.2 || ^17.0.0
-  checksum: 10c0/eb1885618f621f6964dc2eb16cc9a2cb04575b359b29c18759761feb57aafcae1e0321608b0d683dc065daba89e004daa74f2e06b1d18ea2111cdac313ad69f0
+    stylelint: ^16.8.2 || ^17.0.0 || ^18.0.0
+  checksum: 10c0/ce56b98eb353e2497a5ecd2798ca99690cd75695b787c892a0ad630c686a50acb5d029849cd56f913e8e8bfd95b2424d86f0637628fe618b6d27ee694f1bb2fd
   languageName: node
   linkType: hard
 
-"stylelint-use-logical@npm:2.1.3":
-  version: 2.1.3
-  resolution: "stylelint-use-logical@npm:2.1.3"
+"stylelint-use-logical@npm:3.0.0":
+  version: 3.0.0
+  resolution: "stylelint-use-logical@npm:3.0.0"
   peerDependencies:
-    stylelint: ">= 11 < 18"
-  checksum: 10c0/29742314895cf6888dafaf9cf380fe5e0c6dd49ca24ea732e241cc4e3db8d1652b1c50325743c2536f1f20b91654b47ce33a70c371f9c9fd231df136d3831880
+    stylelint: "> 18"
+  checksum: 10c0/a9eef4d8e45951b5f008e18eadedc009048de88509c253564551f77b3fd31014616411b83d1e5d88825a58b1df3367f7862cc63fcb077e73139d6ffbb1694a28
   languageName: node
   linkType: hard
 
