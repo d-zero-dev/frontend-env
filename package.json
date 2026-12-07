@@ -30,7 +30,7 @@
 		"update": "yarn upgrade-interactive"
 	},
 	"devDependencies": {
-		"@d-zero/commitlint-config": "6.0.0-alpha.3",
+		"@d-zero/commitlint-config": "6.0.0-alpha.4",
 		"@d-zero/cspell-config": "6.0.0-alpha.4",
 		"@d-zero/lint-staged-config": "6.0.0-alpha.4",
 		"@d-zero/oxlint-config": "6.0.0-alpha.3",
