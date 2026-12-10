@@ -54,7 +54,7 @@
 		"@d-zero/tsconfig": "2.0.1",
 		"@markuplint/jsx-parser": "5.9.0",
 		"@markuplint/react-spec": "5.9.0",
-		"@types/node": "25.9.12",
+		"@types/node": "26.6.11",
 		"@types/react": "19.3.3",
 		"chrome-devtools-mcp": "1.15.0",
 		"dotenv": "18.0.10",
@@ -76,7 +76,7 @@
 		"last 2 ios_saf version"
 	],
 	"volta": {
-		"node": "24.24.0",
+		"node": "26.15.0",
 		"yarn": "4.19.0"
 	},
 	"packageManager": "yarn@4.19.0",
