@@ -1421,7 +1421,7 @@ __metadata:
   resolution: "@d-zero/create-frontend@workspace:packages/@d-zero/create-frontend"
   dependencies:
     "@d-zero/scaffold": "npm:6.0.0-alpha.1"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:26.6.11"
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.17"
@@ -1661,7 +1661,7 @@ __metadata:
     "@d-zero/tsconfig": "npm:2.0.1"
     "@markuplint/jsx-parser": "npm:5.9.0"
     "@markuplint/react-spec": "npm:5.9.0"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:26.6.11"
     "@types/react": "npm:19.3.3"
     chrome-devtools-mcp: "npm:1.15.0"
     dialog-toggle-events-polyfill: "npm:1.1.4"
@@ -1721,7 +1721,7 @@ __metadata:
     "@d-zero/shared": "npm:0.23.2"
     "@nitpicker/query": "npm:0.25.2"
     "@types/jsdom": "npm:30.0.0"
-    "@types/node": "npm:25.9.12"
+    "@types/node": "npm:26.6.11"
     js-yaml: "npm:5.5.1"
     jsdom: "npm:31.0.1"
     parse5: "npm:8.1.1"
@@ -5658,21 +5658,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*, @types/node@npm:>=20.0.0":
+"@types/node@npm:*, @types/node@npm:26.6.11, @types/node@npm:>=20.0.0":
   version: 26.6.11
   resolution: "@types/node@npm:26.6.11"
   dependencies:
     undici-types: "npm:~8.9.0"
   checksum: 10c0/9771f1140557ee98f65de05fdc50a4da8d0e602bbbedf206b41f679f95fb52c9a39d854ad813dc3e4f1fb9a4c22f1b4d324607eb299670c515d3ab093701e815
-  languageName: node
-  linkType: hard
-
-"@types/node@npm:25.9.12":
-  version: 25.9.12
-  resolution: "@types/node@npm:25.9.12"
-  dependencies:
-    undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10c0/ee2c1c00f70254af5a0e2d5dbf7f4a90b28fe21ee7c7b00d4d3f9c3d1634e41bcd4fd1b7819acf75ee3dbc9c5ca5c5d6784cd9dda8d992fc34f2a9d6a2cec71b
   languageName: node
   linkType: hard
 
@@ -15403,13 +15394,6 @@ __metadata:
   version: 0.1.2
   resolution: "unc-path-regex@npm:0.1.2"
   checksum: 10c0/bf9c781c4e2f38e6613ea17a51072e4b416840fbe6eeb244597ce9b028fac2fb6cfd3dde1f14111b02c245e665dc461aab8168ecc30b14364d02caa37f812996
-  languageName: node
-  linkType: hard
-
-"undici-types@npm:>=7.24.0 <7.24.7":
-  version: 7.24.6
-  resolution: "undici-types@npm:7.24.6"
-  checksum: 10c0/d9cd8befb643ac904615c280a095ba4240531f6bb4a5e75a22a7483630ca8d3f1016d2ab6ace6ceda1f63b3a2db2fe037fafe121d6917a0187573aa548ff78ca
   languageName: node
   linkType: hard
 
