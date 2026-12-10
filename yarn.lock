@@ -1901,7 +1901,7 @@ __metadata:
     "@d-zero/tsconfig": "npm:2.0.1"
     "@kamado-io/page-compiler": "npm:1.3.2"
     "@kamado-io/pug-compiler": "npm:1.3.1"
-    "@kamado-io/script-compiler": "npm:1.3.1"
+    "@kamado-io/script-compiler": "npm:1.3.2"
     "@kamado-io/style-compiler": "npm:1.3.1"
     "@prettier/plugin-pug": "npm:3.6.0"
     "@types/node": "npm:25.9.12"
@@ -3125,13 +3125,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@kamado-io/script-compiler@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@kamado-io/script-compiler@npm:1.3.1"
+"@kamado-io/script-compiler@npm:1.3.2":
+  version: 1.3.2
+  resolution: "@kamado-io/script-compiler@npm:1.3.2"
   dependencies:
     esbuild: "npm:0.28.2"
-    kamado: "npm:1.3.1"
-  checksum: 10c0/02960b5770a1c5c427f941f909df55f400c3f14787245aa9f94640ebebd58431307e8096e3e73e857f7c36904645b8fc25329a88ffb1862df66008ac3515004a
+    kamado: "npm:1.3.2"
+  checksum: 10c0/f9f72dc5a4950a40e3ba1bb139efdc0d9be3c6bb98b34ddf5680872a8d6d2fa8206d5a497084017aad16c72a39fe9891010cb34bfb953988c9887a2081112856
   languageName: node
   linkType: hard
 
