@@ -1902,7 +1902,7 @@ __metadata:
     "@kamado-io/page-compiler": "npm:1.3.2"
     "@kamado-io/pug-compiler": "npm:1.3.1"
     "@kamado-io/script-compiler": "npm:1.3.2"
-    "@kamado-io/style-compiler": "npm:1.3.1"
+    "@kamado-io/style-compiler": "npm:1.3.2"
     "@prettier/plugin-pug": "npm:3.6.0"
     "@types/node": "npm:25.9.12"
     chrome-devtools-mcp: "npm:1.15.0"
@@ -2659,15 +2659,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@hono/node-server@npm:1.19.19":
-  version: 1.19.19
-  resolution: "@hono/node-server@npm:1.19.19"
-  peerDependencies:
-    hono: ^4
-  checksum: 10c0/a021ebe7b9bb228dee84d71dd3caa0973787d3f8d11fe3b3bbb293f2e8af18c32150abac50dbe5cca1f413034e854517163b934f769487b32222809b58560112
-  languageName: node
-  linkType: hard
-
 "@hono/node-server@npm:2.1.6":
   version: 2.1.6
   resolution: "@hono/node-server@npm:2.1.6"
@@ -3135,16 +3126,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@kamado-io/style-compiler@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@kamado-io/style-compiler@npm:1.3.1"
+"@kamado-io/style-compiler@npm:1.3.2":
+  version: 1.3.2
+  resolution: "@kamado-io/style-compiler@npm:1.3.2"
   dependencies:
     cssnano: "npm:8.0.10"
-    kamado: "npm:1.3.1"
+    kamado: "npm:1.3.2"
     postcss: "npm:8.5.33"
     postcss-import: "npm:17.0.1"
     postcss-load-config: "npm:6.0.1"
-  checksum: 10c0/a41f730b6479c50b60f9118cd4058a5add6f25ea9b9ead6de6eec688c292cde25e0696832fd6ac3936a9d5c60cdab6bb79fb5ae562f67f7552c1db4d07223565
+  checksum: 10c0/397d0663aa8503bd3867d65f867206810f1008605b9627438c9386614d8462be46e71bed7392f75024f2b84b404d4cf5920c2507e2ce537e8649a22bc2abb834
   languageName: node
   linkType: hard
 
@@ -12178,31 +12169,6 @@ __metadata:
   version: 6.0.2
   resolution: "just-diff@npm:6.0.2"
   checksum: 10c0/1931ca1f0cea4cc480172165c189a84889033ad7a60bee302268ba8ca9f222b43773fd5f272a23ee618d43d85d3048411f06b635571a198159e9a85bb2495f5c
-  languageName: node
-  linkType: hard
-
-"kamado@npm:1.3.1":
-  version: 1.3.1
-  resolution: "kamado@npm:1.3.1"
-  dependencies:
-    "@d-zero/dealer": "npm:1.14.2"
-    "@d-zero/roar": "npm:0.2.0"
-    "@d-zero/shared": "npm:0.23.2"
-    "@hono/node-server": "npm:1.19.19"
-    ansi-colors: "npm:4.1.3"
-    character-entities: "npm:2.0.2"
-    cosmiconfig: "npm:10.0.1"
-    dayjs: "npm:1.11.23"
-    fast-glob: "npm:3.3.3"
-    gray-matter: "npm:4.0.3"
-    hono: "npm:4.13.19"
-    jsdom: "npm:29.1.1"
-    open: "npm:11.0.4"
-    picomatch: "npm:4.0.7"
-    yaml: "npm:2.9.1"
-  bin:
-    kamado: dist/index.js
-  checksum: 10c0/3dddadab2abd5f9e717208e3b061cbbd935a60157c3ce5482d3caeb9a094ae98620485f2e581d4063307a0c5babfaca9175922db4f96884d679e29f8968e6627
   languageName: node
   linkType: hard
 
