@@ -1660,7 +1660,7 @@ __metadata:
     "@d-zero/textlint-config": "npm:6.0.0-alpha.4"
     "@d-zero/tsconfig": "npm:2.0.1"
     "@markuplint/jsx-parser": "npm:5.9.0"
-    "@markuplint/react-spec": "npm:5.8.0"
+    "@markuplint/react-spec": "npm:5.9.0"
     "@types/node": "npm:25.9.12"
     "@types/react": "npm:19.3.3"
     chrome-devtools-mcp: "npm:1.15.0"
@@ -2758,19 +2758,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@markuplint/ml-spec@npm:5.8.0":
-  version: 5.8.0
-  resolution: "@markuplint/ml-spec@npm:5.8.0"
-  dependencies:
-    "@markuplint/ml-ast": "npm:5.7.0"
-    "@markuplint/shared": "npm:5.7.0"
-    "@markuplint/types": "npm:5.7.0"
-    is-plain-object: "npm:^5.1.0"
-    type-fest: "npm:^6.0.3"
-  checksum: 10c0/5f549e4af6e4f60bbc8a0fc35d15af3faaea7f103eb506fa8014769ef09dca868fb782c93a36eb1b9d9b3eebcd529aa45335d88466065ea879fc7fa4c15d4dd3
-  languageName: node
-  linkType: hard
-
 "@markuplint/ml-spec@npm:5.9.0":
   version: 5.9.0
   resolution: "@markuplint/ml-spec@npm:5.9.0"
@@ -2814,12 +2801,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@markuplint/react-spec@npm:5.8.0":
-  version: 5.8.0
-  resolution: "@markuplint/react-spec@npm:5.8.0"
+"@markuplint/react-spec@npm:5.9.0":
+  version: 5.9.0
+  resolution: "@markuplint/react-spec@npm:5.9.0"
   dependencies:
-    "@markuplint/ml-spec": "npm:5.8.0"
-  checksum: 10c0/624e8f3e963116722ac3b0b206e3150ba67ac5d2b837f1da364f794e9c649baa863e6769235c00dd35b19e99c3842875df24b87233d76847864de8337f7fc224
+    "@markuplint/ml-spec": "npm:5.9.0"
+  checksum: 10c0/e5533dce759a2eb0719a82a9a665bb83df196f5874f347a2d118472373dcf26c3c383291bf7dc6bd57c8267bb858971154f861739d41d1dbb20376cfde539fb3
   languageName: node
   linkType: hard
 
