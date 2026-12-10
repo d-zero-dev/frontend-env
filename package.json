@@ -35,7 +35,7 @@
 		"@d-zero/lint-staged-config": "6.0.0-alpha.4",
 		"@d-zero/oxlint-config": "6.0.0-alpha.3",
 		"@d-zero/oxlint-plugin": "6.0.0-alpha.3",
-		"@d-zero/release-automation": "0.1.3",
+		"@d-zero/release-automation": "0.1.4",
 		"@d-zero/textlint-config": "6.0.0-alpha.4",
 		"@d-zero/tsconfig": "2.0.1",
 		"husky": "9.1.7",
