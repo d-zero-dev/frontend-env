@@ -36,7 +36,7 @@
 	"dependencies": {
 		"@burger-editor/blocks": "4.0.0-alpha.77",
 		"@burger-editor/core": "4.0.0-alpha.77",
-		"@d-zero/anatomist": "0.3.8",
+		"@d-zero/anatomist": "0.3.11",
 		"@d-zero/dealer": "1.14.2",
 		"@d-zero/shared": "0.23.2",
 		"@nitpicker/query": "0.25.2",
@@ -44,7 +44,7 @@
 		"jsdom": "31.0.1",
 		"parse5": "8.1.1",
 		"parse5-html-rewriting-stream": "8.1.1",
-		"puppeteer": "25.15.0"
+		"puppeteer": "25.19.0"
 	},
 	"devDependencies": {
 		"@types/jsdom": "30.0.0",
