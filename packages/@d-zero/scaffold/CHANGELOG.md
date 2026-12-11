@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.80 ([469d93f](https://github.com/d-zero-dev/frontend-env/commit/469d93f29f6c36415e9ab1190dac1b70bd31216c))
+* **deps:** update dependency @d-zero/prettier-config to v5.1.4 ([806bab7](https://github.com/d-zero-dev/frontend-env/commit/806bab75d673c21e83a38b23f8578dcdd34b8c8d))
+* **deps:** update dependency invokers-polyfill to v1.0.5 ([5e61534](https://github.com/d-zero-dev/frontend-env/commit/5e61534d74ba385a6bd1b49b1aee2ebfb7acdd8f))
+* **deps:** update dependency kiso.css to v1.2.5 ([3036d3d](https://github.com/d-zero-dev/frontend-env/commit/3036d3d0ec425057b04652545835fe4724e70d28))
+
+
 # [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
 
 ### Bug Fixes

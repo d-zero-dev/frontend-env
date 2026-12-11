@@ -3,6 +3,33 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.80 ([469d93f](https://github.com/d-zero-dev/frontend-env/commit/469d93f29f6c36415e9ab1190dac1b70bd31216c))
+* **deps:** update dependency @d-zero/dealer to v1.14.2 ([1e34108](https://github.com/d-zero-dev/frontend-env/commit/1e34108556298f583919c0b7454817b4304f658a))
+* **deps:** update dependency @d-zero/prettier-config to v5.1.4 ([806bab7](https://github.com/d-zero-dev/frontend-env/commit/806bab75d673c21e83a38b23f8578dcdd34b8c8d))
+* **deps:** update dependency @d-zero/shared to v0.23.2 ([4d854fa](https://github.com/d-zero-dev/frontend-env/commit/4d854fa325f9c3ef43549260de43b7416b5cf395))
+* **deps:** update dependency @nitpicker/query to v0.25.2 ([ed9cb97](https://github.com/d-zero-dev/frontend-env/commit/ed9cb9797bdfa637afad6a9efcadf55e10f7f872))
+* **deps:** update dependency autoprefixer to v10.7.1 ([be817da](https://github.com/d-zero-dev/frontend-env/commit/be817da98dfab689db4a1b92c71f47a42d40d8e6))
+* **deps:** update dependency ignore to v7.0.17 ([24e5cb7](https://github.com/d-zero-dev/frontend-env/commit/24e5cb781253b7f2ad5e6b663fee995add608853))
+* **deps:** update dependency invokers-polyfill to v1.0.5 ([5e61534](https://github.com/d-zero-dev/frontend-env/commit/5e61534d74ba385a6bd1b49b1aee2ebfb7acdd8f))
+* **deps:** update dependency js-yaml to v5.5.1 ([34bf570](https://github.com/d-zero-dev/frontend-env/commit/34bf57044ba37334a6cd3ac935a22b95bbbed649))
+* **deps:** update dependency jsdom to v31 ([f9c4ebf](https://github.com/d-zero-dev/frontend-env/commit/f9c4ebf0a9e2b568cdb529a3ccfd4965d4c8a18d))
+* **deps:** update dependency kiso.css to v1.2.5 ([3036d3d](https://github.com/d-zero-dev/frontend-env/commit/3036d3d0ec425057b04652545835fe4724e70d28))
+* **deps:** update dependency minimatch to v11.0.10 ([762c986](https://github.com/d-zero-dev/frontend-env/commit/762c9868a04d81f37921350bd97ba08a98cadade))
+* **deps:** update dependency minimatch to v11.0.11 ([0d9e56f](https://github.com/d-zero-dev/frontend-env/commit/0d9e56fbd204b1102abfbc5992348659f7e46f58))
+* **deps:** update dependency parse5 to v8.1.1 ([a485e19](https://github.com/d-zero-dev/frontend-env/commit/a485e19a670068c1657709c8aad5eb77ba149a4e))
+* **deps:** update dependency parse5-html-rewriting-stream to v8.1.1 ([2141ac9](https://github.com/d-zero-dev/frontend-env/commit/2141ac9faf5db170838e03b20f28ff6d57652fb6))
+* **deps:** update dependency postcss to v8.5.34 ([d9c2337](https://github.com/d-zero-dev/frontend-env/commit/d9c23378acac3ab40a55743194c5522c81cd3856))
+* **deps:** update dependency postcss-calc to v11.3.0 ([a163070](https://github.com/d-zero-dev/frontend-env/commit/a1630708444a410f4b2b3a161aaa355d81546d08))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([f4cdcab](https://github.com/d-zero-dev/frontend-env/commit/f4cdcab2abec2912e99599cccee9bb6bfecce151))
+* **deps:** update dependency prettier to v3.10.2 ([5db1e1c](https://github.com/d-zero-dev/frontend-env/commit/5db1e1c4b436ee2762ab2125989a1496613d2762))
+* **github:** make full-ci-ok read the result of every job of the run ([f12278f](https://github.com/d-zero-dev/frontend-env/commit/f12278f60aa8d0fa0578d739ebed68e9fefbe338))
+* **github:** run the lines step of the Nightly without the Yarn 1 option ([bb9d43d](https://github.com/d-zero-dev/frontend-env/commit/bb9d43d44978fd4109fa3d747a716a0ac39fd22d))
+
+
 # [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
 
 ### Bug Fixes

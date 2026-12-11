@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency autoprefixer to v10.7.1 ([be817da](https://github.com/d-zero-dev/frontend-env/commit/be817da98dfab689db4a1b92c71f47a42d40d8e6))
+* **deps:** update dependency postcss to v8.5.34 ([d9c2337](https://github.com/d-zero-dev/frontend-env/commit/d9c23378acac3ab40a55743194c5522c81cd3856))
+* **deps:** update dependency postcss-calc to v11.3.0 ([a163070](https://github.com/d-zero-dev/frontend-env/commit/a1630708444a410f4b2b3a161aaa355d81546d08))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([f4cdcab](https://github.com/d-zero-dev/frontend-env/commit/f4cdcab2abec2912e99599cccee9bb6bfecce151))
+
+
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 
 **Note:** Version bump only for package @d-zero/postcss-config

@@ -3,7 +3,7 @@ name: pr
 description: プルリクエストの作成とプッシュ（プリフライトチェック、base 追従、コンフリクト検知含む）
 ---
 
-1. `dev` や `main` ではないトピックブランチにいることを確認する。
+1. `dev`・`main`・`v6` ではないトピックブランチにいることを確認する。
 2. **base 追従（コンフリクト予防）**: `git fetch origin <base>` を実行し、`git log HEAD..origin/<base> --oneline` で base が進んでいないか確認する。進んでいれば push 前に `git rebase origin/<base>` する。ドキュメント系のコンフリクトは機械的に解決せず、base 側で追加された内容を方針（索引・JSDoc 配置）に沿って取り込むこと。
 3. **プリフライトチェック（必須 — 省略不可）:**
    - `yarn lint`、`yarn build`、`yarn test` がこのセッション内でまだ実行・成功していない場合、続行する前に**今すぐ実行**する。rebase を行った場合は rebase 後に再実行する。
