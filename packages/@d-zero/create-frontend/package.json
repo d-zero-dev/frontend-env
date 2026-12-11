@@ -33,7 +33,7 @@
 	"devDependencies": {
 		"@burger-editor/css": "3.5.0",
 		"@burger-editor/runtime": "3.5.0",
-		"@types/node": "25.9.12",
+		"@types/node": "26.6.11",
 		"execa": "10.2.1"
 	}
 }
