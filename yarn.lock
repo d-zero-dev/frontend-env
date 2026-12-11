@@ -1726,7 +1726,7 @@ __metadata:
     jsdom: "npm:31.0.1"
     parse5: "npm:8.1.1"
     parse5-html-rewriting-stream: "npm:8.1.1"
-    puppeteer: "npm:25.15.0"
+    puppeteer: "npm:26.0.0"
   bin:
     dz-migrate: dist/cli.js
   languageName: unknown
@@ -4078,6 +4078,26 @@ __metadata:
   bin:
     browsers: lib/main-cli.js
   checksum: 10c0/c9d5ebc9a37821a611bfedbcd2c0ae45495f35294889ae76645d24ac180bbbafb8cb06d2498199b75a93292fde1f629308b8923f29807f5a44f23798ce7a54cf
+  languageName: node
+  linkType: hard
+
+"@puppeteer/browsers@npm:3.3.1":
+  version: 3.3.1
+  resolution: "@puppeteer/browsers@npm:3.3.1"
+  dependencies:
+    modern-tar: "npm:^0.8.6"
+    yargs: "npm:^18.0.0"
+  peerDependencies:
+    proxy-agent: ">=8.0.1"
+    yauzl: ^2.10.0 || ^3.4.0
+  peerDependenciesMeta:
+    proxy-agent:
+      optional: true
+    yauzl:
+      optional: true
+  bin:
+    browsers: lib/main-cli.js
+  checksum: 10c0/f7f850f0f36d6c490967e10632ffbbea7a239069afbade7d223b1cdccb88fc3b33ad50e0e74defd12ac25576152322c8e0a043f2a76bdae5bb61ffbc692882c8
   languageName: node
   linkType: hard
 
@@ -8026,6 +8046,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"devtools-protocol@npm:0.0.1724436":
+  version: 0.0.1724436
+  resolution: "devtools-protocol@npm:0.0.1724436"
+  checksum: 10c0/9624cff6cafd097e903cfca016d3fb4b6eaa60b0af4d7f43893a8acafe20f0871dfc952db4cf57af5708e2233c9e942ff06f7de52b080809bd5a936fd3f06584
+  languageName: node
+  linkType: hard
+
 "dialog-toggle-events-polyfill@npm:1.1.4":
   version: 1.1.4
   resolution: "dialog-toggle-events-polyfill@npm:1.1.4"
@@ -10782,7 +10809,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lilconfig@npm:^3.1.3":
+"lilconfig@npm:^3.1.3, lilconfig@npm:^3.1.5":
   version: 3.1.5
   resolution: "lilconfig@npm:3.1.5"
   checksum: 10c0/9e5790297b6be79f674c216781ba283f692df321c3818964aa22f85f342a66f40858c68056f4ced197a586e8880d35c997f0a2ee1a263baaa81359981d75047d
@@ -11328,7 +11355,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"modern-tar@npm:^0.8.5":
+"modern-tar@npm:^0.8.5, modern-tar@npm:^0.8.6":
   version: 0.8.7
   resolution: "modern-tar@npm:0.8.7"
   checksum: 10c0/9650417cebf05c9b570a1e493f50ed0de38dd08b14feb8e671527fc8e2957318416db163bb21fe11837316f7f15655df62feb16bb2dc29b292409ae3bc93d8c1
@@ -13170,6 +13197,20 @@ __metadata:
   languageName: node
   linkType: hard
 
+"puppeteer-core@npm:26.0.0":
+  version: 26.0.0
+  resolution: "puppeteer-core@npm:26.0.0"
+  dependencies:
+    "@puppeteer/browsers": "npm:3.3.1"
+    chromium-bidi: "npm:157.0.8090-0"
+    devtools-protocol: "npm:0.0.1724436"
+    typed-query-selector: "npm:^2.12.4"
+    webdriver-bidi-protocol: "npm:1.0.2"
+    ws: "npm:^8.23.0"
+  checksum: 10c0/7bc5a09cb1e56539d40745ebcf6bff99e6d07965787763ee96263590730ad69a795f9ab95fce843991f89e8f0caa2e3d9ba976db43a25edf466c92225c9ecd3c
+  languageName: node
+  linkType: hard
+
 "puppeteer@npm:25.15.0":
   version: 25.15.0
   resolution: "puppeteer@npm:25.15.0"
@@ -13183,6 +13224,22 @@ __metadata:
   bin:
     puppeteer: lib/puppeteer/node/cli.js
   checksum: 10c0/268ded115936aec124b4c322c05a7f8fe36cad21f9573f9423243d3fecbd79329070e63638a3fb25ecb22c2c59d937aae513a8c3b44dbd78c2e33f67a20d3b23
+  languageName: node
+  linkType: hard
+
+"puppeteer@npm:26.0.0":
+  version: 26.0.0
+  resolution: "puppeteer@npm:26.0.0"
+  dependencies:
+    "@puppeteer/browsers": "npm:3.3.1"
+    chromium-bidi: "npm:157.0.8090-0"
+    devtools-protocol: "npm:0.0.1724436"
+    lilconfig: "npm:^3.1.5"
+    puppeteer-core: "npm:26.0.0"
+    typed-query-selector: "npm:^2.12.4"
+  bin:
+    puppeteer: lib/puppeteer/node/cli.js
+  checksum: 10c0/d5b72cf60f7750cc1df579851a2b71f205bdab534f6fc6d798e5b969563d2006a86a58204ef5ca61c792a7f66ff2456653521d601d41bd86f9365e2942c131a0
   languageName: node
   linkType: hard
 
@@ -15242,7 +15299,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typed-query-selector@npm:^2.12.3":
+"typed-query-selector@npm:^2.12.3, typed-query-selector@npm:^2.12.4":
   version: 2.12.4
   resolution: "typed-query-selector@npm:2.12.4"
   checksum: 10c0/abd5987b25140fc39a28bd4ad1f20f42c40933c74c7b430d576d95f805c24674d551e646ddb8e510e083bd6d20cf2e87c8d318dc50b49b27bdbc7b3fb6670b82
@@ -15879,6 +15936,13 @@ __metadata:
   version: 1.0.1
   resolution: "webdriver-bidi-protocol@npm:1.0.1"
   checksum: 10c0/0243dc8223617c92071c69c4e07b09f68fb2766500aa978ffd52e95a453351fbaed639e5394dd5ab4c5d080d38525848c27a5681cb430e19181eeecdbb2ffda4
+  languageName: node
+  linkType: hard
+
+"webdriver-bidi-protocol@npm:1.0.2":
+  version: 1.0.2
+  resolution: "webdriver-bidi-protocol@npm:1.0.2"
+  checksum: 10c0/9ceeba031f6323217e1ff7bd6fb5527e1df2c7f27f98141ce623667227b19817150d64cc1cd1125644eb57d0808376239cc9548e68e5040f5733ea59f0cfcb42
   languageName: node
   linkType: hard
 
