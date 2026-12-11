@@ -3,6 +3,22 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency @nitpicker/query to v0.25.2 ([8e0b409](https://github.com/d-zero-dev/frontend-env/commit/8e0b4092e9530a3d7901eabc72bc913db5303e4f))
+* **deps:** update dependency autoprefixer to v10.7.1 ([8104841](https://github.com/d-zero-dev/frontend-env/commit/8104841696c75b3b81c676e0ffd466b90e72a5c7))
+* **deps:** update dependency js-yaml to v5.5.1 ([19d4a6d](https://github.com/d-zero-dev/frontend-env/commit/19d4a6d8c13f8eb5ffb51402283daa00d38a1852))
+* **deps:** update dependency minimatch to v11.0.10 [security] ([4cce5bb](https://github.com/d-zero-dev/frontend-env/commit/4cce5bbf8458ac7d683ab2a1f5296851e3f55919))
+* **deps:** update dependency minimatch to v11.0.11 ([e71c91e](https://github.com/d-zero-dev/frontend-env/commit/e71c91e2fe1439dcbc5d1d6ae39200057b2932c6))
+* **deps:** update dependency oxfmt to v0.82.0 ([9b02af5](https://github.com/d-zero-dev/frontend-env/commit/9b02af575551bbbc4f588829efc716b0ecaf15cd))
+* **deps:** update dependency postcss to v8.5.34 ([6d06037](https://github.com/d-zero-dev/frontend-env/commit/6d0603743defc0aee57b42c2c1565bcdad534d9a))
+* **deps:** update dependency postcss-calc to v11.3.0 ([b432b89](https://github.com/d-zero-dev/frontend-env/commit/b432b89208c79c52343d95abcb32f4a38271619d))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([3aa9a26](https://github.com/d-zero-dev/frontend-env/commit/3aa9a26c01fdaef24770b3ef3bf47777a12f42be))
+* **github:** make full-ci-ok read the result of every job of the run ([feae535](https://github.com/d-zero-dev/frontend-env/commit/feae535ca4fa15eb4135dd3c039764d9e6b19e86))
+
+
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
 * refactor(check-frontend-env)!: look for Volta only where macOS and Linux put it ([c2bf648](https://github.com/d-zero-dev/frontend-env/commit/c2bf6488a91a39fd8edbd734af1fd3de27772b4b))
