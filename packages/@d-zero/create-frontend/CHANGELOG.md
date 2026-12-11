@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency minimatch to v11.0.10 [security] ([4cce5bb](https://github.com/d-zero-dev/frontend-env/commit/4cce5bbf8458ac7d683ab2a1f5296851e3f55919))
+* **deps:** update dependency minimatch to v11.0.11 ([e71c91e](https://github.com/d-zero-dev/frontend-env/commit/e71c91e2fe1439dcbc5d1d6ae39200057b2932c6))
+* **deps:** update dependency oxfmt to v0.82.0 ([9b02af5](https://github.com/d-zero-dev/frontend-env/commit/9b02af575551bbbc4f588829efc716b0ecaf15cd))
+
+
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
 * feat(scaffold)!: move the scaffold from Pug to TSX on kamado v3 ([78390d1](https://github.com/d-zero-dev/frontend-env/commit/78390d1d153b101dba3640a78827856f46ddf432))
