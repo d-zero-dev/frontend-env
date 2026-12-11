@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/create-frontend",
-	"version": "5.5.0",
+	"version": "5.5.1",
 	"description": "Create a new frontend project from a scaffolding template",
 	"repository": {
 		"type": "git",
@@ -21,7 +21,7 @@
 	},
 	"dependencies": {
 		"@d-zero/prettier-config": "5.1.4",
-		"@d-zero/scaffold": "5.5.0",
+		"@d-zero/scaffold": "5.5.1",
 		"i18n-js": "4.5.4",
 		"ignore": "7.0.17",
 		"magicast": "0.5.5",

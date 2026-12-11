@@ -3,6 +3,19 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-11)
+
+### Bug Fixes
+
+* **deps:** update dependency @d-zero/dealer to v1.14.2 ([1e34108](https://github.com/d-zero-dev/frontend-env/commit/1e34108556298f583919c0b7454817b4304f658a))
+* **deps:** update dependency @d-zero/shared to v0.23.2 ([4d854fa](https://github.com/d-zero-dev/frontend-env/commit/4d854fa325f9c3ef43549260de43b7416b5cf395))
+* **deps:** update dependency @nitpicker/query to v0.25.2 ([ed9cb97](https://github.com/d-zero-dev/frontend-env/commit/ed9cb9797bdfa637afad6a9efcadf55e10f7f872))
+* **deps:** update dependency js-yaml to v5.5.1 ([34bf570](https://github.com/d-zero-dev/frontend-env/commit/34bf57044ba37334a6cd3ac935a22b95bbbed649))
+* **deps:** update dependency jsdom to v31 ([f9c4ebf](https://github.com/d-zero-dev/frontend-env/commit/f9c4ebf0a9e2b568cdb529a3ccfd4965d4c8a18d))
+* **deps:** update dependency parse5 to v8.1.1 ([a485e19](https://github.com/d-zero-dev/frontend-env/commit/a485e19a670068c1657709c8aad5eb77ba149a4e))
+* **deps:** update dependency parse5-html-rewriting-stream to v8.1.1 ([2141ac9](https://github.com/d-zero-dev/frontend-env/commit/2141ac9faf5db170838e03b20f28ff6d57652fb6))
+
+
 # [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
 
 **Note:** Version bump only for package @d-zero/site-migrator
