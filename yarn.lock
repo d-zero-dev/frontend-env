@@ -7090,8 +7090,8 @@ __metadata:
   linkType: hard
 
 "chromatic@npm:^18.12.1":
-  version: 18.18.1
-  resolution: "chromatic@npm:18.18.1"
+  version: 18.19.0
+  resolution: "chromatic@npm:18.19.0"
   dependencies:
     semver: "npm:^7.3.5"
   peerDependencies:
@@ -7114,7 +7114,7 @@ __metadata:
     chroma: dist/bin.cjs
     chromatic: dist/bin.cjs
     chromatic-cli: dist/bin.cjs
-  checksum: 10c0/7bc118887940e3646738c1ab3a37668aa80cc4bcd652f389caec66dc776206be2b15f5b6d4bff8941c973390fb4d1ad0637963c2af86517e28f76446b126432c
+  checksum: 10c0/1fecb1778197413829c1e972d868f8680c1b5e6359b17fd62892be1e03932f5551de799f6907624312d1e66b5614f5711090b1b2b29c206bb25359bad04115fd
   languageName: node
   linkType: hard
 
