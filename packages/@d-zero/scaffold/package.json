@@ -54,7 +54,7 @@
 		"@d-zero/tsconfig": "2.0.1",
 		"@markuplint/jsx-parser": "5.9.0",
 		"@markuplint/react-spec": "5.9.0",
-		"@types/node": "25.9.12",
+		"@types/node": "25.9.13",
 		"@types/react": "19.3.3",
 		"chrome-devtools-mcp": "1.16.0",
 		"dotenv": "18.0.10",
