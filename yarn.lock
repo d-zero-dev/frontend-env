@@ -1663,7 +1663,7 @@ __metadata:
     "@markuplint/react-spec": "npm:5.9.0"
     "@types/node": "npm:25.9.12"
     "@types/react": "npm:19.3.3"
-    chrome-devtools-mcp: "npm:1.15.0"
+    chrome-devtools-mcp: "npm:1.16.0"
     dialog-toggle-events-polyfill: "npm:1.1.4"
     dotenv: "npm:18.0.10"
     husky: "npm:9.1.7"
@@ -7083,9 +7083,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chrome-devtools-mcp@npm:1.15.0":
-  version: 1.15.0
-  resolution: "chrome-devtools-mcp@npm:1.15.0"
+"chrome-devtools-mcp@npm:1.16.0":
+  version: 1.16.0
+  resolution: "chrome-devtools-mcp@npm:1.16.0"
   peerDependencies:
     "@blackwell-systems/gcf": ^2.2.2
     "@toon-format/toon": ^4.1.0
@@ -7097,7 +7097,7 @@ __metadata:
   bin:
     chrome-devtools: out/Default/gen/src/bin/chrome-devtools.js
     chrome-devtools-mcp: out/Default/gen/src/bin/chrome-devtools-mcp.js
-  checksum: 10c0/267e2a32dbf59b214c7ee4fa2bbf9f965b4ee9f50a3801e083a7ceea6fc1c5d8332cdda1a5e545258451fc2e278f51dc28bef5f9d9ff3e1b7d353f46207050db
+  checksum: 10c0/d43c196621f94f4f82c080336f4d9e199840afa4c12cb170ae4ec5c9ca2b91994c25f917fade7eb85888396421742361629e1f9108b112011d822b79054ea58d
   languageName: node
   linkType: hard
 
