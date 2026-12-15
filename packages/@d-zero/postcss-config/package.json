@@ -16,7 +16,7 @@
 	},
 	"dependencies": {
 		"autoprefixer": "10.7.1",
-		"postcss": "8.5.34",
+		"postcss": "8.5.35",
 		"postcss-base64": "0.7.1",
 		"postcss-calc": "11.3.0",
 		"postcss-clip-path-polyfill": "1.1.0",
