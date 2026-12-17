@@ -28,7 +28,7 @@
 		"meow": "14.1.0",
 		"minimatch": "11.0.13",
 		"plop": "4.0.4",
-		"prettier": "3.10.2"
+		"prettier": "3.10.3"
 	},
 	"devDependencies": {
 		"@burger-editor/css": "3.5.0",
