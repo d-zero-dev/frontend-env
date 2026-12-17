@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## 概要
 
-D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-zero/frontend-env`）。Lerna + Yarn Workspaces のモノレポ構成で、ビルダー、フロントエンド環境チェッカー、共通カスタム要素、PostCSS 設定、スキャフォールドツールなどを`@d-zero/`スコープで提供する（fixed バージョンモード）。
+D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-zero/frontend-env`）。Lerna + Yarn Workspaces のモノレポ構成で、フロントエンド環境チェッカー、プロジェクトの作成ツール、共通カスタム要素、PostCSS 設定、スキャフォールド、サイト移行ツール（`.nitpicker`アーカイブから移行先のファイルを作る）を`@d-zero/`スコープで提供する（fixed バージョンモード）。
 
 ## プロジェクト構成
 
@@ -18,7 +18,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 
 ## コマンド
 
-- `yarn build` — `@d-zero/builder`、`@d-zero/check-frontend-env`、`@d-zero/custom-components`のみビルド（lerna run build --scope）
+- `yarn build` — `@d-zero/check-frontend-env`、`@d-zero/custom-components`、`@d-zero/site-migrator`のみビルド（lerna run build --scope）
 - `yarn dev` — `lerna run dev`
 - `yarn test` — Vitest でテスト（test-timeout 60000）
 - `yarn lint` — eslint/prettier/textlint/cspell を直列実行
