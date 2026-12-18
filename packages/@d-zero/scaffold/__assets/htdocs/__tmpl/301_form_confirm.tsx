@@ -1,3 +1,5 @@
+export const meta = { layout: 'l-sub', title: 'メールフォーム確認ページ' };
+
 export default function Page301FormConfirm() {
 	return (
 		<div className="p-form">

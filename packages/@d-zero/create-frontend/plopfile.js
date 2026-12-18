@@ -276,7 +276,7 @@ export default async function (plop) {
 			if (config.type === 'static') {
 				ignoredFiles.push('**/__tmpl/**/*');
 			} else {
-				ignoredFiles.push('__assets/htdocs/index.tsx', '__assets/htdocs/index.json');
+				ignoredFiles.push('__assets/htdocs/index.tsx');
 			}
 
 			const filteredFiles = scaffoldFiles.filter(
