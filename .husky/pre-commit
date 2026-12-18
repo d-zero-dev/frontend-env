@@ -1,1 +1,4 @@
+# The line branches are those of .github/release-lines.json; `release-automation guard`
+# refuses a commit made directly on one of them.
+yarn release-automation guard
 lint-staged

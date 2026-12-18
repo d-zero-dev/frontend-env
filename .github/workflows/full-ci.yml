@@ -1,0 +1,94 @@
+name: Full CI
+
+# The Full CI (rule 32): on Release PRs (the release label), on the merge queue
+# when it holds a Release PR, and on the Nightly (workflow_dispatch). Other pull
+# requests and queue entries skip the job, and full-ci-ok passes.
+# Required check: full-ci-ok.
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main, v6]
+    types: [opened, synchronize, reopened, labeled]
+  merge_group:
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: read
+
+jobs:
+  scope:
+    runs-on: ubuntu-latest
+    outputs:
+      full: ${{ steps.scope.outputs.full }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: github.event_name == 'merge_group'
+        with:
+          fetch-depth: 0
+      # A queue entry builds a merge commit per pull request ("Merge pull request #N from ..."):
+      # the Full CI runs when one of them carries the release label.
+      - id: scope
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENT: ${{ github.event_name }}
+          RELEASE_LABELED: ${{ contains(github.event.pull_request.labels.*.name, 'release') }}
+          BASE_SHA: ${{ github.event.merge_group.base_sha }}
+          HEAD_SHA: ${{ github.event.merge_group.head_sha }}
+        run: |
+          full=false
+          if [ "$EVENT" = workflow_dispatch ]; then
+            full=true
+          elif [ "$EVENT" = pull_request ]; then
+            if [ "$RELEASE_LABELED" = true ]; then
+              full=true
+            fi
+          elif [ "$EVENT" = merge_group ]; then
+            for number in $(git log --merges --format=%s "$BASE_SHA..$HEAD_SHA" | grep -oE '^Merge pull request #[0-9]+' | grep -oE '[0-9]+'); do
+              if gh pr view "$number" --json labels --jq '.labels[].name' | grep -qx release; then
+                full=true
+              fi
+            done
+          fi
+          echo "full=$full" >> "$GITHUB_OUTPUT"
+
+  full:
+    needs: [scope]
+    if: needs.scope.outputs.full == 'true'
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, macOS-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: package.json
+      - run: npm install --global corepack@0.37.0
+      - run: corepack enable
+      - run: yarn install --immutable
+      - run: yarn build
+      - run: yarn lint
+      - run: yarn test
+
+  full-ci-ok:
+    if: always()
+    needs: [scope, full]
+    runs-on: ubuntu-latest
+    steps:
+      # `needs.*.result` of a matrix job misses a leg that was cancelled because no runner
+      # could be acquired ("The job was not acquired by Runner"), so the conclusion of every
+      # job of this run is read as well: all of them must be success or skipped.
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          NEEDS_FAILED: ${{ contains(needs.*.result, 'failure') || contains(needs.*.result, 'cancelled') }}
+        run: |
+          test "$NEEDS_FAILED" = false
+          unfinished=$(gh api --paginate "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs" --jq '.jobs[] | select(.name != env.GITHUB_JOB) | select(.conclusion != "success" and .conclusion != "skipped") | "\(.name): \(.conclusion)"')
+          if [ -n "$unfinished" ]; then
+            echo "$unfinished"
+            exit 1
+          fi
