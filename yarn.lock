@@ -1715,7 +1715,7 @@ __metadata:
   resolution: "@d-zero/site-migrator@workspace:packages/@d-zero/site-migrator"
   dependencies:
     "@burger-editor/blocks": "npm:4.0.0-alpha.77"
-    "@burger-editor/core": "npm:4.0.0-alpha.77"
+    "@burger-editor/core": "npm:4.0.0-alpha.81"
     "@d-zero/anatomist": "npm:0.3.8"
     "@d-zero/dealer": "npm:1.14.2"
     "@d-zero/shared": "npm:0.23.2"
