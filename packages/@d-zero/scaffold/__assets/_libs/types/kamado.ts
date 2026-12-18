@@ -12,6 +12,12 @@
 // （無いと、`kamado/jsx`を置き換える別の宣言になる）。
 import 'kamado/jsx';
 
+/** `select`の`option`1つ分 */
+interface SelectOption {
+	readonly value: string;
+	readonly label: string;
+}
+
 declare module 'kamado/jsx' {
 	/**
 	 * ページのメタ。`pages.overrides`、同名の JSON（sidecar）、ページ内の`meta`を
@@ -42,5 +48,12 @@ declare module 'kamado/jsx' {
 		readonly 'bge-blocks': string;
 		/** BurgerEditor v2（baserCMS）のブロック（HTML） */
 		readonly 'bge-blocks-v2': string;
+		/** `data.yml`。メールフォームの選択肢 */
+		readonly data: {
+			/** 都道府県 */
+			readonly prefectureOptions: readonly SelectOption[];
+			/** 生まれ年 */
+			readonly birthYearOptions: readonly SelectOption[];
+		};
 	}
 }
