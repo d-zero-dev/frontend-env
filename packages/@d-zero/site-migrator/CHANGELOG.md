@@ -3,6 +3,18 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency @nitpicker/query to v0.25.2 ([8e0b409](https://github.com/d-zero-dev/frontend-env/commit/8e0b4092e9530a3d7901eabc72bc913db5303e4f))
+* **deps:** update dependency js-yaml to v5.5.1 ([19d4a6d](https://github.com/d-zero-dev/frontend-env/commit/19d4a6d8c13f8eb5ffb51402283daa00d38a1852))
+* **deps:** update dependency js-yaml to v5.6.0 ([138a7d6](https://github.com/d-zero-dev/frontend-env/commit/138a7d696817cf03c2dff2fee90c795cdfb56132))
+* **deps:** update dependency jsdom to v31.1.0 ([0bd3461](https://github.com/d-zero-dev/frontend-env/commit/0bd34613020b7e93414b8caf276c9c86bc878fa6))
+* **deps:** update dependency jsdom to v31.2.0 ([bbca7be](https://github.com/d-zero-dev/frontend-env/commit/bbca7be7b8dec663564c729fd202edcf010fe915))
+* **deps:** update dependency jsdom to v31.3.0 ([31148a8](https://github.com/d-zero-dev/frontend-env/commit/31148a8823ccd238e8ca92c7279f8d0e672d4490))
+
+
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
 ### Bug Fixes

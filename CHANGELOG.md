@@ -3,6 +3,32 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.81 ([36e7f1b](https://github.com/d-zero-dev/frontend-env/commit/36e7f1b7b5a2a2c6bfd9cee78371bd960921bf40))
+* **deps:** update dependency @nitpicker/query to v0.25.2 ([8e0b409](https://github.com/d-zero-dev/frontend-env/commit/8e0b4092e9530a3d7901eabc72bc913db5303e4f))
+* **deps:** update dependency autoprefixer to v10.7.1 ([8104841](https://github.com/d-zero-dev/frontend-env/commit/8104841696c75b3b81c676e0ffd466b90e72a5c7))
+* **deps:** update dependency ignore to v7.0.18 ([9a7ec2c](https://github.com/d-zero-dev/frontend-env/commit/9a7ec2c2b10313bedaffac358c3aec91daa829b1))
+* **deps:** update dependency js-yaml to v5.5.1 ([19d4a6d](https://github.com/d-zero-dev/frontend-env/commit/19d4a6d8c13f8eb5ffb51402283daa00d38a1852))
+* **deps:** update dependency js-yaml to v5.6.0 ([138a7d6](https://github.com/d-zero-dev/frontend-env/commit/138a7d696817cf03c2dff2fee90c795cdfb56132))
+* **deps:** update dependency jsdom to v31.1.0 ([0bd3461](https://github.com/d-zero-dev/frontend-env/commit/0bd34613020b7e93414b8caf276c9c86bc878fa6))
+* **deps:** update dependency jsdom to v31.2.0 ([bbca7be](https://github.com/d-zero-dev/frontend-env/commit/bbca7be7b8dec663564c729fd202edcf010fe915))
+* **deps:** update dependency jsdom to v31.3.0 ([31148a8](https://github.com/d-zero-dev/frontend-env/commit/31148a8823ccd238e8ca92c7279f8d0e672d4490))
+* **deps:** update dependency minimatch to v11.0.10 [security] ([4cce5bb](https://github.com/d-zero-dev/frontend-env/commit/4cce5bbf8458ac7d683ab2a1f5296851e3f55919))
+* **deps:** update dependency minimatch to v11.0.11 ([e71c91e](https://github.com/d-zero-dev/frontend-env/commit/e71c91e2fe1439dcbc5d1d6ae39200057b2932c6))
+* **deps:** update dependency minimatch to v11.0.12 ([8116051](https://github.com/d-zero-dev/frontend-env/commit/8116051724b9dce8c1152c7c6ae6947157d23204))
+* **deps:** update dependency minimatch to v11.0.13 ([68490ff](https://github.com/d-zero-dev/frontend-env/commit/68490ff9d3559a02a28448ceb942205923a080c4))
+* **deps:** update dependency oxfmt to v0.82.0 ([9b02af5](https://github.com/d-zero-dev/frontend-env/commit/9b02af575551bbbc4f588829efc716b0ecaf15cd))
+* **deps:** update dependency oxfmt to v0.83.0 ([31ae900](https://github.com/d-zero-dev/frontend-env/commit/31ae90014df83a2010555f9ca22b31fdf85cf4ff))
+* **deps:** update dependency postcss to v8.5.34 ([6d06037](https://github.com/d-zero-dev/frontend-env/commit/6d0603743defc0aee57b42c2c1565bcdad534d9a))
+* **deps:** update dependency postcss to v8.5.35 ([8bca8c1](https://github.com/d-zero-dev/frontend-env/commit/8bca8c162d14d47d3a50344b0e89f1867246bc35))
+* **deps:** update dependency postcss-calc to v11.3.0 ([b432b89](https://github.com/d-zero-dev/frontend-env/commit/b432b89208c79c52343d95abcb32f4a38271619d))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([3aa9a26](https://github.com/d-zero-dev/frontend-env/commit/3aa9a26c01fdaef24770b3ef3bf47777a12f42be))
+* **github:** make full-ci-ok read the result of every job of the run ([feae535](https://github.com/d-zero-dev/frontend-env/commit/feae535ca4fa15eb4135dd3c039764d9e6b19e86))
+
+
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
 * refactor(check-frontend-env)!: look for Volta only where macOS and Linux put it ([c2bf648](https://github.com/d-zero-dev/frontend-env/commit/c2bf6488a91a39fd8edbd734af1fd3de27772b4b))
