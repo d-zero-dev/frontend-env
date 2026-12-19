@@ -65,7 +65,7 @@
 		"oxlint": "1.98.0",
 		"skills": "1.11.0",
 		"typescript": "7.0.2",
-		"vitest": "4.1.12"
+		"vitest": "5.1.2"
 	},
 	"browserslist": [
 		"last 1 chrome version",
