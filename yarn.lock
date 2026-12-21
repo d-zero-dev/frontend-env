@@ -1774,7 +1774,7 @@ __metadata:
     "@kamado-io/style-compiler": "npm:1.3.2"
     "@prettier/plugin-pug": "npm:3.6.0"
     "@types/node": "npm:25.9.13"
-    chrome-devtools-mcp: "npm:1.16.0"
+    chrome-devtools-mcp: "npm:1.17.0"
     cross-env: "npm:10.1.0"
     dialog-toggle-events-polyfill: "npm:1.1.4"
     dotenv: "npm:18.0.10"
@@ -7527,9 +7527,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chrome-devtools-mcp@npm:1.16.0":
-  version: 1.16.0
-  resolution: "chrome-devtools-mcp@npm:1.16.0"
+"chrome-devtools-mcp@npm:1.17.0":
+  version: 1.17.0
+  resolution: "chrome-devtools-mcp@npm:1.17.0"
   peerDependencies:
     "@blackwell-systems/gcf": ^2.2.2
     "@toon-format/toon": ^4.1.0
@@ -7541,7 +7541,7 @@ __metadata:
   bin:
     chrome-devtools: out/Default/gen/src/bin/chrome-devtools.js
     chrome-devtools-mcp: out/Default/gen/src/bin/chrome-devtools-mcp.js
-  checksum: 10c0/d43c196621f94f4f82c080336f4d9e199840afa4c12cb170ae4ec5c9ca2b91994c25f917fade7eb85888396421742361629e1f9108b112011d822b79054ea58d
+  checksum: 10c0/978d86e45a0be37b9890a9e08de46d657f8a829c6b12555c4a85bc77e502158681baee548463c40c12fd5e44a2551632764a2fbcffc2c4adc557e31a18495ca0
   languageName: node
   linkType: hard
 
