@@ -1382,7 +1382,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@csstools/css-tokenizer@npm:^4.0.0, @csstools/css-tokenizer@npm:^4.0.2, @csstools/css-tokenizer@npm:^4.0.3":
+"@csstools/css-tokenizer@npm:^4.0.0, @csstools/css-tokenizer@npm:^4.0.3":
   version: 4.0.3
   resolution: "@csstools/css-tokenizer@npm:4.0.3"
   checksum: 10c0/c9c6522aac182a306caae7974c602d7158e21594adc8521f6684f688e15021ff63c586c84ca465b97584ca4c88167f13a0733305a32f6ed5399d2c2fba04e9fc
@@ -1656,7 +1656,7 @@ __metadata:
     autoprefixer: "npm:10.7.1"
     postcss: "npm:8.5.35"
     postcss-base64: "npm:0.7.1"
-    postcss-calc: "npm:11.3.0"
+    postcss-calc: "npm:11.3.1"
     postcss-clip-path-polyfill: "npm:1.1.0"
     postcss-color-mod-function: "npm:4.1.1"
     postcss-custom-media: "npm:12.0.4"
@@ -14036,14 +14036,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"postcss-calc@npm:11.3.0":
-  version: 11.3.0
-  resolution: "postcss-calc@npm:11.3.0"
+"postcss-calc@npm:11.3.1":
+  version: 11.3.1
+  resolution: "postcss-calc@npm:11.3.1"
   dependencies:
-    "@csstools/css-tokenizer": "npm:^4.0.2"
+    "@csstools/css-tokenizer": "npm:^4.0.3"
   peerDependencies:
-    postcss: ^8.5.30
-  checksum: 10c0/9f7cae0ff4311134277101514f2b5c828130f058b48b77fe07cf81abcf4eb0ae01fa657c7c232bedba44062efd0f8b8ff29a0f7aa3556c402ab1945c82d3a132
+    postcss: ^8.5.35
+  checksum: 10c0/3798fb84260a465ab41214c2f204bab5ccf7592487d34290a28ccfbf3a9f174c2f46d4b9b958b547e1bddd6a4611c8f1e0c81e598f99d9417bbc40213858b0e7
   languageName: node
   linkType: hard
 
