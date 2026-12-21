@@ -56,7 +56,7 @@
 		"@markuplint/react-spec": "5.10.0",
 		"@types/node": "25.9.13",
 		"@types/react": "19.3.4",
-		"chrome-devtools-mcp": "1.16.0",
+		"chrome-devtools-mcp": "1.17.0",
 		"dotenv": "18.0.10",
 		"husky": "9.1.7",
 		"kamado": "3.0.0-alpha.8",
