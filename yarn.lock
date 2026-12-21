@@ -425,10 +425,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@burger-editor/runtime@npm:3.5.1":
-  version: 3.5.1
-  resolution: "@burger-editor/runtime@npm:3.5.1"
-  checksum: 10c0/18b33703d2c3504570fa1ea47b2cd082e964f7efa15a52dee0a22a8449bfacb0d788e2baaa9f17ce41c42fe88f4ed196d3126d3edef939f5d4d63e6bd4329a4c
+"@burger-editor/runtime@npm:3.6.0":
+  version: 3.6.0
+  resolution: "@burger-editor/runtime@npm:3.6.0"
+  checksum: 10c0/387dc347a17b96048f91aeb31ec9b5187053f641f74d06c08bf396114bda0f70462cacfab210eb6e9e2fc23248249bb5200cbe177490a80fea1edf031682baf6
   languageName: node
   linkType: hard
 
@@ -1490,7 +1490,7 @@ __metadata:
   resolution: "@d-zero/create-frontend@workspace:packages/@d-zero/create-frontend"
   dependencies:
     "@burger-editor/css": "npm:3.6.0"
-    "@burger-editor/runtime": "npm:3.5.1"
+    "@burger-editor/runtime": "npm:3.6.0"
     "@d-zero/prettier-config": "npm:5.1.4"
     "@d-zero/scaffold": "npm:5.5.0"
     "@types/node": "npm:25.9.13"
