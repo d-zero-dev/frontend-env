@@ -1,6 +1,17 @@
 {
 	"import": ["@d-zero/cspell-config"],
-	"ignorePaths": ["./.claude", "./htdocs", "./CHANGELOG.md", "./flake.lock"],
+	"ignorePaths": [
+		"./.claude",
+		"./.cursor",
+		"./.dzenv",
+		"./.github/copilot-instructions.md",
+		"./.mcp.json",
+		"./AGENTS.md",
+		"./CHANGELOG.md",
+		"./CLAUDE.md",
+		"./flake.lock",
+		"./htdocs"
+	],
 	"words": [
 		// Libraries
 		"splide",
