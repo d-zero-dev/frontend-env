@@ -9,7 +9,7 @@ disable-model-invocation: true
 
 - 利用者に影響する変更が3日たつと、`Release PR` ワークフローが系列ごとに Release PR を作る。手動起動なら待たずに作れる
 - Release PR をマージすると `Publish` ワークフローが公開し、npm の版と dist-tag を確かめ、現行系列なら `main` を `dev` に反映する
-- このリポジトリのレビュー方式は共同開発。Approve と Full CI の後に自動でマージされる。必要な Approve は、`main` への Release PR（現行系列）が2件、`v6` への Release PR が1件
+- Release PR のマージには、人間の Approve が2件要る（コードオーナーが3人以上のため）。`main` への Release PR（現行系列）でも `v6` への Release PR でも、2件そろうと、Full CI の後に自動でマージされる。`v6` では、GitHub の設定上は1件でも手動でマージできるが、2件そろうまでマージしない
 - 系列：`dev`（現行系列 5.x。`main` から公開し、`latest`）、`v6`（次メジャー。`v6` から公開し、`alpha`）
 - 公開パッケージ：下の6パッケージ。Lerna の fixed モードなので、バージョンは `lerna.json` の1つ。安定版（`latest`）のリリースでは、前回のリリースから変更のあったパッケージだけが新しい版で公開され、変更のなかったパッケージは前の版のままになる（これは正しい。公開の確認で、新しい版が見つからなくても異常ではない）。プレリリース（`alpha` など）のリリースは、RA が `--force-publish` で実行するので、全パッケージが新しい版で公開される
 - **公開は取り消せない**。マージ・手動起動・再実行の前に、対象と内容を示してユーザーの確認を取る
@@ -61,14 +61,14 @@ gh pr checks <number> --repo d-zero-dev/frontend-env
 ユーザーに示すもの：バージョン、変更履歴、利用者に影響する変更の一覧、`full-ci-ok` と `release-pr-verified` の結果。
 
 - Release PR には push しない
-- 利用者に届く変更（`feat`・`fix`、公開パッケージの `dependencies` の変更）が変われば、未承認の Release PR は自動で作り直される。CI の設定や lint の設定など、利用者に届かない変更だけでは作り直されない（判断は `up-to-date`）。作り直したいときは、その Release PR を閉じて、手動起動する
+- 利用者に届く変更（`feat`・`fix`、公開パッケージの `dependencies` の変更）か、`@d-zero/release-automation` の版が変われば、未承認の Release PR は自動で作り直される。CI の設定や lint の設定など、利用者に届かない変更だけでは作り直されない（判断は `up-to-date`）。作り直したいときは、その Release PR を閉じて、手動起動する
 - 承認済み（1件でも Approve がある）Release PR は凍結されている。後続の変更は次の Release PR に入る
 - `lerna.json` と `CHANGELOG.md` は、Release PR が生成する。整形の検査（`dev` は `.prettierignore`、`v6` は oxfmt の設定と `lint:oxfmt` の glob）の対象外にしてある
 
 # 4. マージ
 
-- 人間が Approve すれば、Full CI の後に自動でマージされる。エージェントは Approve もマージもしない
-- `main` への Release PR は2人の Approve が必要。1人目の Approve で凍結される
+- 2人が Approve すると、Full CI の後に自動でマージされる。1人目の Approve で凍結される
+- エージェントは Approve もマージもしない
 
 # 5. 公開の監視と検証
 
