@@ -3,6 +3,26 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update dependency @d-zero/prettier-config to v5.1.4 ([806bab7](https://github.com/d-zero-dev/frontend-env/commit/806bab75d673c21e83a38b23f8578dcdd34b8c8d))
+* **deps:** update dependency ignore to v7.0.17 ([24e5cb7](https://github.com/d-zero-dev/frontend-env/commit/24e5cb781253b7f2ad5e6b663fee995add608853))
+* **deps:** update dependency ignore to v7.0.18 ([f9cc64a](https://github.com/d-zero-dev/frontend-env/commit/f9cc64aef4ee37a3c51077ace2336aae6d2f81bf))
+* **deps:** update dependency minimatch to v11.0.10 ([762c986](https://github.com/d-zero-dev/frontend-env/commit/762c9868a04d81f37921350bd97ba08a98cadade))
+* **deps:** update dependency minimatch to v11.0.11 ([0d9e56f](https://github.com/d-zero-dev/frontend-env/commit/0d9e56fbd204b1102abfbc5992348659f7e46f58))
+* **deps:** update dependency minimatch to v11.0.12 ([3740c05](https://github.com/d-zero-dev/frontend-env/commit/3740c055eaa9f08b2fbcade60ceabc23331acd0e))
+* **deps:** update dependency minimatch to v11.0.13 ([0f1d7bf](https://github.com/d-zero-dev/frontend-env/commit/0f1d7bf2ffb5f88431267f6336c02a1795a4b0bd))
+* **deps:** update dependency minimatch to v11.0.17 ([67eacce](https://github.com/d-zero-dev/frontend-env/commit/67eacce546f92011178ac755e11dd06ef5525240))
+* **deps:** update dependency minimatch to v11.0.18 ([4046d9d](https://github.com/d-zero-dev/frontend-env/commit/4046d9deae5df4b983ffe454683a4ae568ee673f))
+* **deps:** update dependency minimatch to v11.0.19 ([abee8d5](https://github.com/d-zero-dev/frontend-env/commit/abee8d5a969da0f5f079901a2859e322bafc34b3))
+* **deps:** update dependency minimatch to v11.0.20 ([3605663](https://github.com/d-zero-dev/frontend-env/commit/3605663d3b2e3be2bf04bb5d1cd216830ce98807))
+* **deps:** update dependency prettier to v3.10.2 ([5db1e1c](https://github.com/d-zero-dev/frontend-env/commit/5db1e1c4b436ee2762ab2125989a1496613d2762))
+* **deps:** update dependency prettier to v3.10.3 ([f203f57](https://github.com/d-zero-dev/frontend-env/commit/f203f572b7b4583d3b5d7e047b715aca4402394d))
+* **deps:** update the d-zero linter configs to v5.1.5 ([9f8ff1d](https://github.com/d-zero-dev/frontend-env/commit/9f8ff1d1821e32d2ef33645ea32813ae9744ab8b))
+
+
 # [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
 
 ### Features
