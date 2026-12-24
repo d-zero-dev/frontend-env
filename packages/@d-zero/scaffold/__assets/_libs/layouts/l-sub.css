@@ -25,23 +25,18 @@
 	grid-area: footer;
 }
 
-.l-sub__content {
-	padding-inline: 2em;
+.l-sub__article {
+	padding-inline: 2rem;
 }
 
 .l-sub__title-page {
-	max-inline-size: var(--wide-layout-width);
-	margin-block-end: 1em;
-	margin-inline: auto;
+	margin-block-end: 1rem;
 }
 
 .l-sub__nav-breadcrumb {
-	max-inline-size: var(--wide-layout-width);
-	margin-block-end: 2em;
-	margin-inline: auto;
+	margin-block-end: 2rem;
 }
 
-.l-sub__content-main {
-	max-inline-size: var(--content-width);
-	margin-inline: auto;
-}
+/* .l-sub__content {} */
+
+/* .l-sub__pagination {} */

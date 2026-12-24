@@ -16,7 +16,12 @@ export default function LHome({ content, page, meta, site, breadcrumbs }: Layout
 						<CHeader isHome />
 					</div>
 					<div className="l-home__main">
-						<main dangerouslySetInnerHTML={{ __html: content }} />
+						<main>
+							<div
+								className="l-home__content"
+								dangerouslySetInnerHTML={{ __html: content }}
+							/>
+						</main>
 					</div>
 					<div className="l-home__footer">
 						<CFooter />

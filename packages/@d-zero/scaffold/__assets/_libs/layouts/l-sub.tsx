@@ -20,7 +20,7 @@ export default function LSub({ content, page, meta, site, breadcrumbs }: LayoutP
 					</div>
 					<div className="l-sub__main">
 						<main>
-							<article className="l-sub__content">
+							<article className="l-sub__article">
 								<div className="l-sub__title-page">
 									<CTitlePage title={meta.title} />
 								</div>
@@ -28,7 +28,7 @@ export default function LSub({ content, page, meta, site, breadcrumbs }: LayoutP
 									<CNavBreadcrumb breadcrumbs={breadcrumbs} site={site} />
 								</div>
 								<div
-									className="l-sub__content-body"
+									className="l-sub__content"
 									dangerouslySetInnerHTML={{ __html: content }}
 								/>
 								{meta.hasPagination && (

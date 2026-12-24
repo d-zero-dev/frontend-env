@@ -5,26 +5,26 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
-* feat(scaffold)!: move the scaffold from Pug to TSX on kamado v3 ([78390d1](https://github.com/d-zero-dev/frontend-env/commit/78390d1d153b101dba3640a78827856f46ddf432))
+- feat(scaffold)!: move the scaffold from Pug to TSX on kamado v3 ([78390d1](https://github.com/d-zero-dev/frontend-env/commit/78390d1d153b101dba3640a78827856f46ddf432))
 
 ### Bug Fixes
 
-* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.80 ([5703157](https://github.com/d-zero-dev/frontend-env/commit/5703157c1199094a131fff9e4df9f720ef6fbbaf))
-* **deps:** update dependency invokers-polyfill to v1.0.5 ([6b64138](https://github.com/d-zero-dev/frontend-env/commit/6b64138194003089aba611d06199f7ebfd37fddb))
-* **deps:** update dependency kiso.css to v1.2.5 ([03c499f](https://github.com/d-zero-dev/frontend-env/commit/03c499f8f132c954f4cbc30efd471dacf63c5bf9))
-* **deps:** update dependency oxfmt to v0.80.0 ([5a09a36](https://github.com/d-zero-dev/frontend-env/commit/5a09a3654edd9670e1d1dce040a0fc19b71e9c11))
-* **scaffold:** build the title and breadcrumbs from the base path of the site ([f45b9b2](https://github.com/d-zero-dev/frontend-env/commit/f45b9b2faf1c957a56b3e4c153ee9359725e2dc4))
-* **scaffold:** keep tags and comments out of the links diff-pages reports ([68f4f0d](https://github.com/d-zero-dev/frontend-env/commit/68f4f0d251e3ae538af699a3d92f82e457b18347))
-* **scaffold:** match the kamado prop types to what kamado passes ([5bb26f9](https://github.com/d-zero-dev/frontend-env/commit/5bb26f9a96935479ad4a025118b0a1665afcec67))
-* **scaffold:** resolve links in diff-pages and correct the kamado guides ([32a6867](https://github.com/d-zero-dev/frontend-env/commit/32a686754484a39bb93e9f0562a9b5a99e0bc219))
+- **deps:** update dependency @burger-editor/css to v4.0.0-alpha.80 ([5703157](https://github.com/d-zero-dev/frontend-env/commit/5703157c1199094a131fff9e4df9f720ef6fbbaf))
+- **deps:** update dependency invokers-polyfill to v1.0.5 ([6b64138](https://github.com/d-zero-dev/frontend-env/commit/6b64138194003089aba611d06199f7ebfd37fddb))
+- **deps:** update dependency kiso.css to v1.2.5 ([03c499f](https://github.com/d-zero-dev/frontend-env/commit/03c499f8f132c954f4cbc30efd471dacf63c5bf9))
+- **deps:** update dependency oxfmt to v0.80.0 ([5a09a36](https://github.com/d-zero-dev/frontend-env/commit/5a09a3654edd9670e1d1dce040a0fc19b71e9c11))
+- **scaffold:** build the title and breadcrumbs from the base path of the site ([f45b9b2](https://github.com/d-zero-dev/frontend-env/commit/f45b9b2faf1c957a56b3e4c153ee9359725e2dc4))
+- **scaffold:** keep tags and comments out of the links diff-pages reports ([68f4f0d](https://github.com/d-zero-dev/frontend-env/commit/68f4f0d251e3ae538af699a3d92f82e457b18347))
+- **scaffold:** match the kamado prop types to what kamado passes ([5bb26f9](https://github.com/d-zero-dev/frontend-env/commit/5bb26f9a96935479ad4a025118b0a1665afcec67))
+- **scaffold:** resolve links in diff-pages and correct the kamado guides ([32a6867](https://github.com/d-zero-dev/frontend-env/commit/32a686754484a39bb93e9f0562a9b5a99e0bc219))
 
 ### Features
 
-* **scaffold:** document the kamado site layout and add a skill to organize pages ([6622206](https://github.com/d-zero-dev/frontend-env/commit/662220628ffe9eaccc178ff2b79afea4bd6a04dd))
+- **scaffold:** document the kamado site layout and add a skill to organize pages ([6622206](https://github.com/d-zero-dev/frontend-env/commit/662220628ffe9eaccc178ff2b79afea4bd6a04dd))
 
 ### BREAKING CHANGES
 
-* the scaffold is built with kamado v3, and its pages, layouts and
+- the scaffold is built with kamado v3, and its pages, layouts and
   components are TSX instead of Pug. kamado.config.ts becomes kamado.config.jsonc, and
   ESLint, Prettier, pug-lint and PostCSS are replaced by oxlint, oxfmt and markuplint
   with the JSX parser.
@@ -48,6 +48,17 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
   whitespace between inline elements, the order of head elements, and the title of
   pages without a title (the directory name before, now the page's own title) differ.
 
+# [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
+
+### Bug Fixes
+
+- **scaffold:** align c-page-sub class names between layout and styles ([55fee9e](https://github.com/d-zero-dev/frontend-env/commit/55fee9efb8837bfdf24980be53b0e35758e2ccfc)), closes [#899](https://github.com/d-zero-dev/frontend-env/issues/899)
+- **scaffold:** remove general/all.css that fails stylelint ([8d916ed](https://github.com/d-zero-dev/frontend-env/commit/8d916edf318b0aa517ab494571719d44a4a5b423))
+- **scaffold:** unify page side padding to 2rem ([2afadda](https://github.com/d-zero-dev/frontend-env/commit/2afadda1160e4d72149ac95c1e3fd29e931ac660))
+
+### Features
+
+- **scaffold:** drop bundled BurgerEditor runtime and jQuery from baserCMS templates ([459f49a](https://github.com/d-zero-dev/frontend-env/commit/459f49ac6c956f215abd1a130a6221bd3d45c80d))
 
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 

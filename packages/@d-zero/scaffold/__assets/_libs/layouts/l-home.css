@@ -20,12 +20,10 @@
 
 .l-home__main {
 	grid-area: main;
+}
 
-	> * {
-		inline-size: var(--content-width);
-		padding-inline: 1rem;
-		margin-inline: auto;
-	}
+.l-home__content {
+	padding-inline: 2rem;
 }
 
 .l-home__footer {

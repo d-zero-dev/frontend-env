@@ -29,6 +29,8 @@
 		"plop": "4.0.4"
 	},
 	"devDependencies": {
+		"@burger-editor/css": "3.6.0",
+		"@burger-editor/runtime": "3.6.0",
 		"@types/node": "25.9.13",
 		"execa": "10.2.1"
 	}
