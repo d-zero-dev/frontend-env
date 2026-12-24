@@ -75,6 +75,7 @@ Issue に書かれた公開結果と lock file maintenance の停止を確かめ
 - CLAUDE.md と、スキル（`git`・`impl`・`pr`・`merged`・`npm-publish`）に書いたブランチ名
 - 系列のブランチの `lerna.json` と各 `package.json` の版
 - GitHub の Ruleset（ブランチごとのものと、`approvals` の対象）と Environment の Deployment branches
+- GitHub の Issue のラベル `v<番号>`（次メジャーの開始で作り、系列の状態が変わるたびに説明と色を直す。終了した系列のラベルは消さない。`/repo-setup` の references/labels.md）
 
 `release-automation lines-check` は、最初の4つを、そのブランチにあるファイルで検査する。系列のブランチが2つ以上あれば、それぞれのブランチのファイルを直す。`branches:` に足りない系列を見つけるのは `test.yml` だけなので、ほかのワークフローと残りの場所は目で確かめる。
 
