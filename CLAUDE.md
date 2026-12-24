@@ -91,7 +91,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 | Impl            | `.claude/skills/impl/SKILL.md`            | 合意済み計画の実装 → レビュー → コミット → PR 作成                                                                                                                           |
 | plan-review     | `.claude/skills/plan-review/SKILL.md`     | plan モードの計画（impl のフェーズ A）を別コンテキストのサブエージェントがレビューし、判定が「書き直す」なら計画の全体を書き直して再レビューする（`/plan-review`でだけ起動） |
 | git             | `.claude/skills/git/SKILL.md`             | コミット作成ルール（粒度、メッセージ形式、コミット前チェック）                                                                                                               |
-| pr              | `.claude/skills/pr/SKILL.md`              | PR 作成（プリフライト、base 追従、本文の節構成、CI 監視）                                                                                                                    |
+| pr              | `.claude/skills/pr/SKILL.md`              | PR 作成（プリフライト、base 追従、本文の節構成、CI 監視、マージの検知）                                                                                                      |
 | merged          | `.claude/skills/merged/SKILL.md`          | マージ後の手順（外部作者への完了コメント、issue への報告）                                                                                                                   |
 | analyze-issue   | `.claude/skills/analyze-issue/SKILL.md`   | Issue の種別・重大度・領域のラベルを決める（Issue の分類が話題になると、自動で読み込まれる）                                                                                 |
 | create-issue    | `.claude/skills/create-issue/SKILL.md`    | 原因まで調べて Issue を起票する（持ち越しの引き継ぎ先）                                                                                                                      |
