@@ -280,4 +280,20 @@ describe('CLI', () => {
 			expect(fs.existsSync(path.join(dir, 'flake.lock'))).toBe(true);
 		});
 	});
+
+	describe('.yarnrc.yml', () => {
+		// 固定した版をプロジェクト側の年齢制限が拒否すると、作った直後の`yarn install`が失敗する
+		test('固定した版を拒否しない年齢制限になっている', async ({ tmpDir, task }) => {
+			const dir = path.join(tmpDir, getName(task));
+			await interactiveTest(dir, 'static');
+			const ageGate = /^npmMinimalAgeGate: .+$/m;
+			const generated = fs.readFileSync(path.join(dir, '.yarnrc.yml'), 'utf8');
+			const repository = fs.readFileSync(
+				path.resolve(import.meta.dirname, '../../../.yarnrc.yml'),
+				'utf8',
+			);
+			expect(generated.match(ageGate)?.[0]).toBe(repository.match(ageGate)?.[0]);
+			expect(generated).toMatch(/^npmPreapprovedPackages:\n {2}- '@d-zero\/\*'$/m);
+		});
+	});
 });
