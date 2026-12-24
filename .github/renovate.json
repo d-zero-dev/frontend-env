@@ -19,7 +19,7 @@
 	"osvVulnerabilityAlerts": true,
 	"vulnerabilityAlerts": {
 		"enabled": true,
-		"minimumReleaseAge": null,
+		"minimumReleaseAge": "3 days",
 		"labels": ["security"]
 	},
 	"labels": ["Dependencies", "Renovate"],
@@ -58,9 +58,14 @@
 			"addLabels": ["Dependencies: Production"]
 		},
 		{
-			"description": "Rule 1: every update automerges once the required CI passes, 0.x, majors and replacements included",
+			"description": "Rule 1: every update automerges once it is approved and the required CI passes, 0.x, majors and replacements included. The Approve App approves an update without the manual-review label",
 			"matchUpdateTypes": ["major", "minor", "patch", "pin", "digest", "replacement"],
 			"automerge": true
+		},
+		{
+			"description": "Rule 1: a person approves a major update and a replacement",
+			"matchUpdateTypes": ["major", "replacement"],
+			"addLabels": ["manual-review"]
 		},
 		{
 			"description": "Rule 11: pinGitHubActionDigestsToSemver raises each release as a version update; the digest update of the same commit carries no release date and never passes minimumReleaseAge",
@@ -111,13 +116,7 @@
 			"groupName": "site-migrator puppeteer stack"
 		},
 		{
-			"description": "Rule 57: the release automation changes how this repository publishes; a person reviews every update",
-			"matchPackageNames": ["@d-zero/release-automation"],
-			"automerge": false,
-			"addLabels": ["manual-review"]
-		},
-		{
-			"description": "Rule 57: @d-zero/postcss-config applies these plugins to the CSS of its users, and no test or build loads .postcssrc.js (packages/@d-zero/postcss-config/.postcssrc.js); a person reviews a major update",
+			"description": "Rule 57: @d-zero/postcss-config applies these plugins to the CSS of its users, and no test or build loads .postcssrc.js (packages/@d-zero/postcss-config/.postcssrc.js); the pull request of a major update says so",
 			"matchFileNames": ["packages/@d-zero/postcss-config/package.json"],
 			"matchPackageNames": [
 				"autoprefixer",
@@ -131,11 +130,12 @@
 				"postcss-math"
 			],
 			"matchUpdateTypes": ["major"],
-			"automerge": false,
-			"addLabels": ["manual-review"]
+			"prBodyNotes": [
+				"**CI が確かめていない更新です。** `@d-zero/postcss-config` は、これらのプラグインを利用者の CSS に適用します。`.postcssrc.js` を読み込むテストもビルドもありません。承認する前に、手元で動かして確かめてください。"
+			]
 		},
 		{
-			"description": "Rule 57: @d-zero/scaffold puts these CSS and JS dependencies into the projects it generates (__assets/htdocs/css/style.css, bge_style.css, js/script.ts), and no test or build loads them; a person reviews a major update",
+			"description": "Rule 57: @d-zero/scaffold puts these CSS and JS dependencies into the projects it generates (__assets/htdocs/css/style.css, bge_style.css, js/script.ts), and no test or build loads them; the pull request of a major update says so",
 			"matchFileNames": ["packages/@d-zero/scaffold/package.json"],
 			"matchPackageNames": [
 				"kiso.css",
@@ -144,16 +144,18 @@
 				"invokers-polyfill"
 			],
 			"matchUpdateTypes": ["major"],
-			"automerge": false,
-			"addLabels": ["manual-review"]
+			"prBodyNotes": [
+				"**CI が確かめていない更新です。** `@d-zero/scaffold` が生成する案件に入る CSS と JS です。これらを読み込むテストもビルドもありません。承認する前に、手元で動かして確かめてください。"
+			]
 		},
 		{
-			"description": "Rule 57: the tests of @d-zero/site-migrator mock the archive reads (@nitpicker/query), the browser launch (puppeteer) and the layout analysis (@d-zero/anatomist), so no test runs their real API; a person reviews a major update",
+			"description": "Rule 57: the tests of @d-zero/site-migrator mock the archive reads (@nitpicker/query), the browser launch (puppeteer) and the layout analysis (@d-zero/anatomist), so no test runs their real API; the pull request of a major update says so",
 			"matchFileNames": ["packages/@d-zero/site-migrator/package.json"],
 			"matchPackageNames": ["@nitpicker/query", "puppeteer", "@d-zero/anatomist"],
 			"matchUpdateTypes": ["major"],
-			"automerge": false,
-			"addLabels": ["manual-review"]
+			"prBodyNotes": [
+				"**CI が確かめていない更新です。** `@d-zero/site-migrator` のテストは、アーカイブの読み取り・ブラウザの起動・レイアウトの解析をモックに置き換えていて、実物の API を動かしません。承認する前に、手元で動かして確かめてください。"
+			]
 		}
 	]
 }
