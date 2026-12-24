@@ -48,7 +48,6 @@ gh workflow run release-pr.yml --repo d-zero-dev/frontend-env -f line=<branch> -
 - `<branch>` は `dev`（現行系列）か `v6`（次メジャー）
 - 昇格（alpha→beta、beta→rc、rc→正式版）は `promote` に `beta`・`rc`・`stable` を指定する。ユーザーが明示したときだけ。途中の段階を飛ばせる（alpha→正式版など）。戻ることと、同じ段階への昇格はできない
 - 次のメジャーの正式版は、`major-rotation` スキルで `v6` を `dev` に入れた後に、`dev` の Release PR を `promote=stable` で作る
-- `v6` の最初の Release PR の前に、`v6` の `lerna.json` と各 `package.json` の版を `6.0.0-alpha.0` にする PR が要る（`v6` の版は、5.4.2 のまま）
 
 # 3. Release PR の確認
 
