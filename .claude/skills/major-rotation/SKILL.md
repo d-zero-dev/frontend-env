@@ -29,7 +29,7 @@ disable-model-invocation: true
 1. `dev` の先頭から `v<次>` ブランチを作る
 2. 系列定義に `{ "branch": "v<次>", "role": "next" }` を足す
 3. 手順3の一覧を直す
-4. `v<次>` に Ruleset を作る（`/repo-setup` の references/rulesets.md の「次メジャー系列・旧系列のブランチ」）
+4. `v<次>` に Ruleset を作り、承認を求める Ruleset `approvals` の対象に `v<次>` を足す（`/repo-setup` の references/rulesets.md の「次メジャー系列・旧系列のブランチ」）。`approvals` の対象にないブランチは、Approve なしでマージできてしまう
 5. 最初の Release PR は `v<次>` の `package.json`／`lerna.json` を `<次>.0.0-alpha.0` にした PR の後、手動起動で作る
 
 ## B. 次メジャーの正式版化
@@ -39,7 +39,7 @@ disable-model-invocation: true
 1. 現行の最新の正式版タグから `v<現行>` ブランチを作る：`git push origin v<現行の最新タグ>^{commit}:refs/heads/v<現行>`
 2. 系列定義を変える：`dev` は現行のまま、`v<現行>` を `previous` で足し、`v<次>` を外す
 3. `v<次>` を `dev` にマージする PR を作る（`dev` のバージョンが `<次>.0.0-rc.n` になる）。系列定義の変更も同じ PR に入れる
-4. 手順3の一覧を直す
+4. 手順3の一覧を直す。`v<現行>` には、旧系列に要るファイルをそろえる PR を別に出す（base は `v<現行>`。`/repo-setup` の references/workflows.md の「系列のブランチに置くもの」）
 5. マージ後、`Release PR` を `promote=stable` で手動起動する（`npm-publish` スキル）。この Release PR は、正式版になる旧系列の定期 lock file maintenance を止める Renovate のルールを含む
 6. `v<次>` ブランチをロックする（消さない）
 
@@ -73,7 +73,7 @@ Issue に書かれた公開結果と lock file maintenance の停止を確かめ
 - `SECURITY.md`
 - CLAUDE.md と `.claude/skills/{git,pr,impl,npm-publish}/SKILL.md` のブランチの記述
 - 系列のブランチの `lerna.json` と各 `package.json` の版
-- GitHub の Ruleset と Environment の Deployment branches
+- GitHub の Ruleset（ブランチごとのものと、`approvals` の対象）と Environment の Deployment branches
 
 `release-automation lines-check` で最初の4つを検査できる。残りは目で確かめる。
 
