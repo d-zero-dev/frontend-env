@@ -29,17 +29,17 @@ disable-model-invocation: true
 1. `dev` の先頭から `v<次>` ブランチを作る
 2. 系列定義に `{ "branch": "v<次>", "role": "next" }` を足す
 3. 手順3の一覧を直す
-4. `v<次>` に Ruleset を作る（`/repo-setup` の references/rulesets.md の「次メジャー系列・旧系列のブランチ」）
+4. `v<次>` に Ruleset を作り、承認を求める Ruleset `approvals` の対象に `v<次>` を足す（`/repo-setup` の references/rulesets.md の「次メジャー系列のブランチ」）。`approvals` の対象にないブランチは、Approve なしでマージできてしまう
 5. 最初の Release PR は `v<次>` の `package.json`／`lerna.json` を `<次>.0.0-alpha.0` にした PR の後、手動起動で作る
 
 ## B. 次メジャーの正式版化
 
 前提：`v<次>` が rc まで進んでいる。
 
-1. 現行の最新の正式版タグから `v<現行>` ブランチを作る：`git push origin v<現行の最新タグ>^{commit}:refs/heads/v<現行>`
+1. 現行の最新の正式版タグから `v<現行>` ブランチを作る：`git push origin v<現行の最新タグ>^{commit}:refs/heads/v<現行>`。Ruleset も作り、`approvals` の対象に足す（`/repo-setup` の references/rulesets.md の「旧系列のブランチ」）
 2. 系列定義を変える：`dev` は現行のまま、`v<現行>` を `previous` で足し、`v<次>` を外す
 3. `v<次>` を `dev` にマージする PR を作る（`dev` のバージョンが `<次>.0.0-rc.n` になる）。系列定義の変更も同じ PR に入れる
-4. 手順3の一覧を直す
+4. 手順3の一覧を直す。`v<現行>` には、旧系列に要るファイルをそろえる PR を別に出す（base は `v<現行>`。`/repo-setup` の references/workflows.md の「系列のブランチに置くもの」）
 5. マージ後、`Release PR` を `promote=stable` で手動起動する（`npm-publish` スキル）。この Release PR は、正式版になる旧系列の定期 lock file maintenance を止める Renovate のルールを含む
 6. `v<次>` ブランチをロックする（消さない）
 
@@ -62,20 +62,21 @@ Issue に書かれた公開結果と lock file maintenance の停止を確かめ
 2. Renovate の `baseBranchPatterns` と旧系列のルールから外す
 3. ワークフローの `branches:` から外す
 4. `SECURITY.md` の行を「End of life」にする
-5. ブランチをロックする（消さない。タグも残す）
-6. その系列の `release-blocker`・audit Issue を、終了したことを書いて Close する
+5. ブランチをロックする（消さない。タグも残す。`/repo-setup` の references/rulesets.md の「系列でないブランチのロック」）
+6. Ruleset `approvals` の対象と、Environment `release` の Deployment branches から外す
+7. その系列の `release-blocker` の Issue と、脆弱性の監査の Issue（`Vulnerable dependencies on v<旧>`）を、終了したことを書いて Close する
 
 # 3. 系列名を書いている場所
 
 - `.github/release-lines.json`
 - `.github/renovate.json`（`baseBranchPatterns`、旧系列のルール）
-- `.github/workflows/*.yml` の `branches:`
+- `.github/workflows/*.yml` の `branches:`（`test.yml`・`full-ci.yml`・`verify-release-pr.yml`・`publish.yml`）
 - `SECURITY.md`
-- CLAUDE.md と `.claude/skills/{git,pr,impl,npm-publish}/SKILL.md` のブランチの記述
+- CLAUDE.md と、スキル（`git`・`impl`・`pr`・`merged`・`npm-publish`）に書いたブランチ名
 - 系列のブランチの `lerna.json` と各 `package.json` の版
-- GitHub の Ruleset と Environment の Deployment branches
+- GitHub の Ruleset（ブランチごとのものと、`approvals` の対象）と Environment の Deployment branches
 
-`release-automation lines-check` で最初の4つを検査できる。残りは目で確かめる。
+`release-automation lines-check` は、最初の4つを、そのブランチにあるファイルで検査する。系列のブランチが2つ以上あれば、それぞれのブランチのファイルを直す。`branches:` に足りない系列を見つけるのは `test.yml` だけなので、ほかのワークフローと残りの場所は目で確かめる。
 
 # 4. 検証
 
