@@ -1,6 +1,6 @@
 ---
 name: analyze-issue
-argument-hint: '[Issue の番号]'
+argument-hint: '[Issue の番号か種類]'
 description: GitHub Issue の種別（bug、enhancement など）・重大度（severity）・領域のラベルを、決まった基準で判断する。「この bug の重大度は？」「scaffold の Issue を挙げて」「Issue を分類して」のように、Issue の分類・優先度・種類での絞り込みが話題になったときに使う。create-issue と impl からは必ず呼ぶ。`/analyze-issue` だけなら、ラベルが足りない未解決の Issue をまとめて分類する
 ---
 
@@ -20,6 +20,8 @@ description: GitHub Issue の種別（bug、enhancement など）・重大度（
 - **質問**（「この bug の重大度は？」「scaffold の Issue を挙げて」）: 下の基準で答える。ラベルを直したほうがよければ、そう提案する
 - **`create-issue`から**: 下書きの種別・重大度・領域と、重大度の根拠を決めて戻る。ラベルは、`create-issue`が Issue の作成と同時に付ける
 - **`impl`から**: 依頼の言葉を種別・重大度・領域の条件に直し、当てはまる未解決の Issue を集めて戻る。ラベルがそろっている Issue は、そのラベルで選ぶ。ラベルが足りない Issue と、ラベルで表せない条件は、題名と本文を読んで判断する。足りないラベルと、基準に合わないと分かったラベルは、`impl`が計画に書き、計画が承認されてから直す
+
+`create-issue`と`impl`から呼ばれたときは、下の手順のうち 1 だけを行う。`impl`に渡す Issue は、`gh issue list --state open --limit 200 --json number,title,labels,author`の全件から選ぶ。
 
 # 種別（必ず 1 つ）
 
@@ -41,7 +43,7 @@ description: GitHub Issue の種別（bug、enhancement など）・重大度（
    - `severity: medium`: 気づいて避けられる
    - `severity: low`: 見た目や文言だけで、実害が無い
 
-起きやすさの根拠は、実案件で起きた記録か、普通の制作物や手順に出てくること。どちらも示せなければ「ほぼ起きない」とする。使う側に避けた跡（回避の設定やコメント）が無いかも検索する。
+起きやすさの根拠は、実案件で起きた記録か、普通の制作物や手順に出てくること。どちらも示せなければ「ほぼ起きない」とする。避けた跡（回避の設定やコメント）が無いかも、手元にある使う側のリポジトリと`gh search code`で調べる。
 
 CI とテストの bug も同じ順で決める。毎回落ちて PR が止まるなら`severity: high`、回避策が入って止まらなくなったら`severity: medium`、負荷が高いときだけ落ちるなら`severity: low`。
 
