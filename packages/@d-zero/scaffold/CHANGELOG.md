@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.2](https://github.com/d-zero-dev/frontend-env/compare/v5.5.1...v5.5.2) (2026-12-24)
+
+### Bug Fixes
+
+* **scaffold:** let a new project install the versions it pins ([4812012](https://github.com/d-zero-dev/frontend-env/commit/4812012c1867f0d15c9a083249fe87f2b7d4ce6c))
+* **scaffold:** split lint:format glob so it does not scan every root folder ([d5e3a6c](https://github.com/d-zero-dev/frontend-env/commit/d5e3a6cabcba7511c52e1e8313cedbbcdcacda3f))
+
+
 ## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-24)
 
 ### Bug Fixes
