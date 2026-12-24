@@ -232,6 +232,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@burger-editor/css@npm:3.6.0":
+  version: 3.6.0
+  resolution: "@burger-editor/css@npm:3.6.0"
+  checksum: 10c0/354babadf8a165d1763db02f010a73743b784242e88debe1aa4e26b3db2051fc068c858c4230dc9d1c2b9edd0582936efe0df22f1cada73e056b0ab961304835
+  languageName: node
+  linkType: hard
+
 "@burger-editor/css@npm:4.0.0-alpha.81":
   version: 4.0.0-alpha.81
   resolution: "@burger-editor/css@npm:4.0.0-alpha.81"
@@ -374,6 +381,13 @@ __metadata:
     "@burger-editor/legacy": "npm:4.0.0-alpha.81"
     "@burger-editor/utils": "npm:4.0.0-alpha.81"
   checksum: 10c0/0b9d8ac9cdba9548f065b679689df489b9358915093beef2535ecb64aa02860c206c43575789dc751d5dabc3a34aa3015700ffc4337a2d5832099c1b3655ed29
+  languageName: node
+  linkType: hard
+
+"@burger-editor/runtime@npm:3.6.0":
+  version: 3.6.0
+  resolution: "@burger-editor/runtime@npm:3.6.0"
+  checksum: 10c0/387dc347a17b96048f91aeb31ec9b5187053f641f74d06c08bf396114bda0f70462cacfab210eb6e9e2fc23248249bb5200cbe177490a80fea1edf031682baf6
   languageName: node
   linkType: hard
 
@@ -1420,6 +1434,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@d-zero/create-frontend@workspace:packages/@d-zero/create-frontend"
   dependencies:
+    "@burger-editor/css": "npm:3.6.0"
+    "@burger-editor/runtime": "npm:3.6.0"
     "@d-zero/scaffold": "npm:6.0.0-alpha.1"
     "@types/node": "npm:25.9.13"
     execa: "npm:10.2.1"

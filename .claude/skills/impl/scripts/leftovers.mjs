@@ -2,9 +2,7 @@
 
 /**
  * The carry-over ledger of a pull request: the `## 対象外` section of its
- * body (`## Not covered here` in a repository whose PR bodies are in
- * English; both headings are read, so the same file serves every repository
- * that the ai-setup skill manages).
+ * body (the pr skill writes PR bodies in Japanese, so the heading is Japanese).
  *
  * Usage:
  *   node .claude/skills/impl/scripts/leftovers.mjs status <pr-number-or-url>
@@ -46,33 +44,46 @@
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import path from 'node:path';
 
-const SECTION_HEADING = /^## (?:Not covered here|対象外)\s*$/;
-const SECTION_END = /^(## |🤖)/;
+const SECTION_HEADING = /^## 対象外\s*$/;
+const SECTION_END = /^(?:## |🤖)/;
 const BULLET = /^(?:[-*+]|\d+\.) /;
 const CONTINUATION = /^\s+\S/;
-const FENCE = /^\s*(```|~~~)/;
-const MARKED_LAST_LINE = /(?:—\s*)?(?:Filed as #\d+|Not filed: .*?)\.?\s*$/;
-const MARKER = /^(Filed as #\d+|Not filed: \S.*)$/;
+const FENCE = /^\s*(?:```|~~~)/;
+// 行末の空白を除いてから照合する（空白を正規表現で読み飛ばすと、手前の .+ と取り合って遅くなる）
+const MARKED_LAST_LINE = /(?:Filed as #\d+\.?|Not filed: .+)$/;
+const MARKER = /^(?:Filed as #\d+|Not filed: \S.*)$/;
 const NONE = /^(?:None\.?|なし。?)$/;
+
+/**
+ * Print one line to stdout. The output is the interface of this script, so it
+ * does not go through console.
+ * @param {string} line
+ */
+function print(line) {
+	process.stdout.write(`${line}\n`);
+}
 
 const args = process.argv.slice(2);
 const [command] = args;
 
 try {
 	if (command === 'status' && args.length === 2) {
-		console.log(status(fetchPr(args[1])));
-	} else if (command === 'mark' && (args.length === 4 || (args.length === 5 && args[4] === '--dry-run'))) {
-		console.log(mark(args[1], args[2], args[3], args.length === 5));
+		print(status(fetchPr(args[1])));
+	} else if (
+		command === 'mark' &&
+		(args.length === 4 || (args.length === 5 && args[4] === '--dry-run'))
+	) {
+		print(mark(args[1], args[2], args[3], args.length === 5));
 	} else {
-		console.log(
-			'error: usage: leftovers.mjs status <pr-number> | mark <pr-number> <index> "<marker>" [--dry-run] (no other arguments are accepted)',
+		print(
+			'error: usage: leftovers.mjs status <pr-number-or-url> | mark <pr-number-or-url> <index> "<marker>" [--dry-run] (no other arguments are accepted)',
 		);
 		process.exitCode = 1;
 	}
 } catch (error) {
-	console.log(`error: ${error instanceof Error ? error.message : String(error)}`);
+	print(`error: ${error instanceof Error ? error.message : String(error)}`);
 	process.exitCode = 1;
 }
 
@@ -81,13 +92,26 @@ try {
  */
 function prNumberOf(prArg) {
 	if (prArg === undefined || prArg.trim() === '') {
-		throw new Error('no PR number given (usage: leftovers.mjs status <pr-number>)');
+		throw new Error(
+			'no PR number given (usage: leftovers.mjs status <pr-number-or-url>)',
+		);
 	}
-	const match = prArg.trim().match(/^(?:https:\/\/github\.com\/[^/\s]+\/[^/\s]+\/pull\/)?(\d+)\/?$/);
+	const match = prArg
+		.trim()
+		.match(/^(?:https:\/\/github\.com\/([^/\s]+\/[^/\s]+)\/pull\/)?(\d+)\/?$/);
 	if (!match) {
 		throw new Error(`"${prArg}" is not a PR number or a PR URL`);
 	}
-	return match[1];
+	// URL の PR が別のリポジトリなら止める。以降の gh は今のリポジトリに対して動き、同じ番号の別の PR を扱ってしまう
+	if (match[1] !== undefined) {
+		const current = JSON.parse(
+			gh(['repo', 'view', '--json', 'nameWithOwner']),
+		).nameWithOwner;
+		if (match[1].toLowerCase() !== String(current).toLowerCase()) {
+			throw new Error(`"${prArg}" is a PR of ${match[1]}, not of ${current}`);
+		}
+	}
+	return match[2];
 }
 
 /**
@@ -95,7 +119,13 @@ function prNumberOf(prArg) {
  */
 function fetchPr(prArg) {
 	const prNumber = prNumberOf(prArg);
-	const json = gh(['pr', 'view', prNumber, '--json', 'number,state,mergedAt,baseRefName,author,body']);
+	const json = gh([
+		'pr',
+		'view',
+		prNumber,
+		'--json',
+		'number,state,mergedAt,baseRefName,author,body',
+	]);
 	const data = JSON.parse(json);
 	const body = String(data.body ?? '');
 	const eol = body.includes('\r\n') ? '\r\n' : '\n';
@@ -107,10 +137,18 @@ function fetchPr(prArg) {
  */
 function gh(args) {
 	try {
-		return execFileSync('gh', args, { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] });
+		return execFileSync('gh', args, {
+			encoding: 'utf8',
+			stdio: ['ignore', 'pipe', 'pipe'],
+		});
 	} catch (error) {
-		const stderr = error && typeof error === 'object' && 'stderr' in error ? String(error.stderr).trim() : '';
-		throw new Error(`gh ${args.slice(0, 3).join(' ')} failed${stderr ? `: ${stderr.split('\n')[0]}` : ''}`);
+		const stderr =
+			error && typeof error === 'object' && 'stderr' in error
+				? String(error.stderr).trim()
+				: '';
+		throw new Error(
+			`gh ${args.slice(0, 3).join(' ')} failed${stderr ? `: ${stderr.split('\n')[0]}` : ''}`,
+		);
 	}
 }
 
@@ -119,12 +157,11 @@ function gh(args) {
  * column 0 and owns the indented lines that follow it (continuation lines,
  * nested bullets); a column-0 line that is not a bullet ends it. Lines inside
  * a fenced code block neither start a bullet nor end the section.
- *
  * @param {string[]} lines
  * @returns {{ found: boolean, bullets: { end: number, text: string }[], otherText: boolean }}
  */
 function section(lines) {
-	const headingAt = lines.findIndex(line => SECTION_HEADING.test(line));
+	const headingAt = lines.findIndex((line) => SECTION_HEADING.test(line));
 	if (headingAt === -1) {
 		return { found: false, bullets: [], otherText: false };
 	}
@@ -153,14 +190,20 @@ function section(lines) {
 			}
 		}
 	}
-	return { found: true, bullets: bullets.map(b => ({ end: b.end, text: b.parts.join(' ') })), otherText };
+	return {
+		found: true,
+		bullets: bullets.map((b) => ({ end: b.end, text: b.parts.join(' ') })),
+		otherText,
+	};
 }
 
 /**
  * @param {ReturnType<typeof fetchPr>} data
  */
 function unfiled(data) {
-	return section(data.lines).bullets.filter(item => !MARKED_LAST_LINE.test(data.lines[item.end]));
+	return section(data.lines).bullets.filter(
+		(item) => !MARKED_LAST_LINE.test(data.lines[item.end].trimEnd()),
+	);
 }
 
 /**
@@ -173,7 +216,7 @@ function status(data) {
 	const items = unfiled(data);
 	const list = items.map((item, i) => `${i + 1}. ${item.text}`).join('\n');
 	if (parsed.bullets.length === 0 && parsed.otherText) {
-		return `${head}\nUnfiled leftovers:\nwarning: the "## 対象外" / "## Not covered here" section has text but no bullet the script reads; read the section yourself`;
+		return `${head}\nUnfiled leftovers:\nwarning: the "## 対象外" section has text but no bullet the script reads; read the section yourself`;
 	}
 	if (items.length === 0) {
 		return `${head}\nUnfiled leftovers:\n(none)`;
@@ -211,9 +254,9 @@ function mark(prArg, indexArg, markerArg, dryRun) {
 	if (dryRun) {
 		return `dry-run: body not written\n${body}`;
 	}
-	const dir = mkdtempSync(join(tmpdir(), 'leftovers-'));
+	const dir = mkdtempSync(path.join(tmpdir(), 'leftovers-'));
 	try {
-		const file = join(dir, 'body.md');
+		const file = path.join(dir, 'body.md');
 		writeFileSync(file, body);
 		gh(['pr', 'edit', data.prNumber, '--body-file', file]);
 	} finally {

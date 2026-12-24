@@ -15,6 +15,14 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 * **deps:** update dependency parse5-html-rewriting-stream to v8.1.1 ([f45e2b4](https://github.com/d-zero-dev/frontend-env/commit/f45e2b4fa7eef3a3b2d99b159a8fabc50d3940ef))
 
 
+# [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
+
+**Note:** Version bump only for package @d-zero/site-migrator
+
+
+
+
+
 ## [5.4.2](https://github.com/d-zero-dev/frontend-env/compare/v5.4.1...v5.4.2) (2026-11-09)
 
 ### Bug Fixes
