@@ -27,7 +27,8 @@ jobs:
         with:
           fetch-depth: 0
       # A queue entry builds a merge commit per pull request ("Merge pull request #N from ..."):
-      # the Full CI runs when one of them carries the release label.
+      # the Full CI runs when one of them carries the release label. --first-parent leaves out
+      # the merge commits that a pull request brings along, such as the past Release PRs of dev.
       - id: scope
         env:
           GH_TOKEN: ${{ github.token }}
@@ -44,7 +45,7 @@ jobs:
               full=true
             fi
           elif [ "$EVENT" = merge_group ]; then
-            for number in $(git log --merges --format=%s "$BASE_SHA..$HEAD_SHA" | grep -oE '^Merge pull request #[0-9]+' | grep -oE '[0-9]+'); do
+            for number in $(git log --first-parent --merges --format=%s "$BASE_SHA..$HEAD_SHA" | grep -oE '^Merge pull request #[0-9]+' | grep -oE '[0-9]+'); do
               if gh pr view "$number" --json labels --jq '.labels[].name' | grep -qx release; then
                 full=true
               fi
