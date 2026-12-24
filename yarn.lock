@@ -1673,7 +1673,7 @@ __metadata:
     npm-run-all2: "npm:9.1.0"
     oxfmt: "npm:0.83.0"
     oxlint: "npm:1.98.0"
-    skills: "npm:1.11.0"
+    skills: "npm:1.12.1"
     tslib: "npm:2.9.1"
     typescript: "npm:7.1.2"
     vitest: "npm:4.1.12"
@@ -14013,9 +14013,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"skills@npm:1.11.0":
-  version: 1.11.0
-  resolution: "skills@npm:1.11.0"
+"skills@npm:1.12.1":
+  version: 1.12.1
+  resolution: "skills@npm:1.12.1"
   dependencies:
     nostics: "npm:^1.4.0"
     tar: "npm:^8.1.5"
@@ -14023,7 +14023,7 @@ __metadata:
   bin:
     add-skill: bin/cli.mjs
     skills: bin/cli.mjs
-  checksum: 10c0/cdca428280f829deb89b637cd70606f5fb089ab77a2252247abc199b4d1a73e5a91e25f852f1929b72442e268bb6a9308ebccd69aa748c4a8aadd12f8f1cf2c5
+  checksum: 10c0/a00287dd4ab38a93912567352171aa7f4a682dd7ee2c2c9c7ee6161a2ebd7cdaa4995b925f6a06cd7d6bdbe91df830b1a0d88b6f0f68388419c51e1ee14c263e
   languageName: node
   linkType: hard
 
