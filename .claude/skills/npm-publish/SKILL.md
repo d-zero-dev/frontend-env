@@ -60,6 +60,15 @@ gh pr checks <number> --repo d-zero-dev/frontend-env
 
 ユーザーに示すもの：バージョン、変更履歴、利用者に影響する変更の一覧、`full-ci-ok` と `release-pr-verified` の結果。
 
+- 前回のバージョン（Release PR の差分で、`lerna.json` の変更前のバージョン）より後の、破壊的変更マーカーと `Behavior change` の段落を集め、リリース内容の一部として示す（`git` スキルの「破壊的変更と振る舞いの変更」）。`Behavior change` は、Release PR の本文と変更履歴には出ない
+
+  ```bash
+  git fetch origin release/<branch> tag v<前回のバージョン>
+  git log v<前回のバージョン>..origin/release/<branch> --format=%s | grep -E '^[a-z]+(\([^)]*\))?!:'
+  git log v<前回のバージョン>..origin/release/<branch> --format=%B | grep -iE '^(\* +)?BREAKING[ -]CHANGE:'
+  git log v<前回のバージョン>..origin/release/<branch> --grep='^Behavior change'
+  ```
+
 - Release PR には push しない
 - 利用者に届く変更（`feat`・`fix`、公開パッケージの `dependencies` の変更）か、`@d-zero/release-automation` の版が変われば、未承認の Release PR は自動で作り直される。CI の設定や lint の設定など、利用者に届かない変更だけでは作り直されない（判断は `up-to-date`）。作り直したいときは、その Release PR を閉じて、手動起動する
 - 承認済み（1件でも Approve がある）Release PR は凍結されている。後続の変更は次の Release PR に入る
