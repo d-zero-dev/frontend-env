@@ -1426,7 +1426,7 @@ __metadata:
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.18"
     meow: "npm:14.1.0"
-    minimatch: "npm:11.0.19"
+    minimatch: "npm:11.0.20"
     oxfmt: "npm:0.83.0"
     plop: "npm:4.0.4"
   bin:
@@ -11291,13 +11291,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.19, minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
-  version: 11.0.19
-  resolution: "minimatch@npm:11.0.19"
+"minimatch@npm:11.0.20":
+  version: 11.0.20
+  resolution: "minimatch@npm:11.0.20"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/1af3f2a65a4cf938ce5b27c93c7dbcdf9ad8725031486809b2313af0ec0c1ea50e3bae3f0b48b61b670eb9c1d5807975f8e6f86194a45f00d8eba6042fe9e76d
+  checksum: 10c0/5dd7207895d94ba36e14f704d8e4429cdaebaccb6f924172d1eb0c0d4e6593cae7215a012070b1feb716b2983bdc7de93fcb016918cac1b420e532146ab9ba2f
   languageName: node
   linkType: hard
 
@@ -11317,6 +11317,16 @@ __metadata:
   dependencies:
     brace-expansion: "npm:^5.0.8"
   checksum: 10c0/4559a836243b98bd4d17ea9f7edae698717c76399eea7be374f3737f33164e4907f19e9726891ddeb122f750a5a7fa80d2ac43e851d6e5984dc4ff42ec127d3a
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
+  version: 11.0.19
+  resolution: "minimatch@npm:11.0.19"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/1af3f2a65a4cf938ce5b27c93c7dbcdf9ad8725031486809b2313af0ec0c1ea50e3bae3f0b48b61b670eb9c1d5807975f8e6f86194a45f00d8eba6042fe9e76d
   languageName: node
   linkType: hard
 
