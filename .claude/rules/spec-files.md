@@ -1,6 +1,7 @@
 ---
 paths:
   - '**/*.spec.ts'
+  - '**/*.spec.js'
   - '**/__snapshots__/**'
 ---
 
