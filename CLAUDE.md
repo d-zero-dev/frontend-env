@@ -10,7 +10,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 
 作業前に以下のファイルを確認し、プロジェクトの状態を把握すること:
 
-- `package.json` — scripts、devDependencies、Volta（Node 24/Yarn 4）
+- `package.json` — scripts、devDependencies、Volta（Node 26/Yarn 4）
 - `lerna.json` — fixed バージョンモード、`packages/@d-zero/*`
 - `README.md` — リポジトリ概要
 - `tsconfig.json` — TypeScript 設定
@@ -21,7 +21,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 - `yarn build` — `@d-zero/check-frontend-env`、`@d-zero/custom-components`、`@d-zero/site-migrator`のみビルド（lerna run build --scope）
 - `yarn dev` — `lerna run dev`
 - `yarn test` — Vitest でテスト（test-timeout 60000）
-- `yarn lint` — oxlint/oxfmt/textlint/cspell を直列実行（検査のみ）。自動修正は`yarn lint:fix`
+- `yarn lint` — oxlint/oxfmt/textlint/cspell と、scaffold のテンプレートの検査（`lint:scaffold`。markuplint/stylelint/tsc/textlint）を直列実行（検査のみ）。自動修正は`yarn lint:fix`
 - `yarn storybook` — `@d-zero/custom-components`の Storybook を起動
 - リリースのコマンドはない。リリースは Release PR のマージで行う（`lerna version`・`npm publish`・タグの作成は手動で実行しない）。手順は`.claude/skills/npm-publish/SKILL.md`参照
 

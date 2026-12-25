@@ -10,7 +10,8 @@
 		"directory": "packages/@d-zero/create-frontend"
 	},
 	"bin": {
-		"create-dzero-frontend": "./index.js"
+		"create-dzero-frontend": "./index.js",
+		"create-frontend": "./index.js"
 	},
 	"type": "module",
 	"publishConfig": {
@@ -31,7 +32,7 @@
 	"devDependencies": {
 		"@burger-editor/css": "3.6.0",
 		"@burger-editor/runtime": "3.6.0",
-		"@types/node": "25.9.13",
+		"@types/node": "26.6.12",
 		"execa": "10.2.1"
 	}
 }

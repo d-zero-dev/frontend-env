@@ -14,7 +14,7 @@
 		"dev": "lerna run dev",
 		"test": "vitest run --test-timeout 60000",
 		"test:update": "lerna run test:update",
-		"lint": "run-s lint:oxlint lint:oxfmt lint:textlint lint:cspell",
+		"lint": "run-s lint:oxlint lint:oxfmt lint:textlint lint:cspell lint:scaffold",
 		"lint:fix": "run-s lint:oxlint:fix lint:oxfmt:fix lint:textlint:fix",
 		"lint:cspell": "npx cspell --no-progress --show-suggestions \"**\"",
 		"lint:oxlint": "oxlint .",
@@ -23,6 +23,11 @@
 		"lint:oxfmt:fix": "oxfmt --write \"{*,**/*}.{md,mdc,json,js,cjs,mjs,jsx,ts,cts,mts,tsx,yml,yaml,css,scss,html}\" \"!**/{dist,storybook-static}/**\" \"!**/CHANGELOG.md\"",
 		"lint:textlint": "npx textlint \"{*,./**/*}.{md,mdc}\"",
 		"lint:textlint:fix": "npx textlint --fix \"{*,./**/*}.{md,mdc}\"",
+		"lint:scaffold": "run-s \"lint:scaffold:*\"",
+		"lint:scaffold:html": "yarn workspace @d-zero/scaffold lint:html",
+		"lint:scaffold:css": "npx stylelint \"packages/@d-zero/scaffold/__assets/**/*.css\"",
+		"lint:scaffold:ts": "yarn workspace @d-zero/scaffold lint:ts",
+		"lint:scaffold:text": "yarn workspace @d-zero/scaffold lint:text",
 		"storybook": "lerna run storybook --scope=@d-zero/custom-components",
 		"postinstall": "husky",
 		"commit": "npx cz",
@@ -30,13 +35,13 @@
 		"update": "yarn upgrade-interactive"
 	},
 	"devDependencies": {
-		"@d-zero/commitlint-config": "6.0.0-alpha.4",
-		"@d-zero/cspell-config": "6.0.0-alpha.4",
-		"@d-zero/lint-staged-config": "6.0.0-alpha.4",
-		"@d-zero/oxlint-config": "6.0.0-alpha.3",
-		"@d-zero/oxlint-plugin": "6.0.0-alpha.3",
+		"@d-zero/commitlint-config": "6.0.0-alpha.6",
+		"@d-zero/cspell-config": "6.0.0-alpha.6",
+		"@d-zero/lint-staged-config": "6.0.0-alpha.6",
+		"@d-zero/oxlint-config": "6.0.0-alpha.6",
+		"@d-zero/oxlint-plugin": "6.0.0-alpha.6",
 		"@d-zero/release-automation": "0.2.0",
-		"@d-zero/textlint-config": "6.0.0-alpha.4",
+		"@d-zero/textlint-config": "6.0.0-alpha.6",
 		"@d-zero/tsconfig": "2.0.1",
 		"husky": "9.1.7",
 		"lerna": "10.1.3",
@@ -45,9 +50,6 @@
 		"oxlint": "1.99.0",
 		"typescript": "7.1.2",
 		"vitest": "4.1.12"
-	},
-	"resolutions": {
-		"nx/undici": "8.14.1"
 	},
 	"config": {
 		"commitizen": {
@@ -58,7 +60,7 @@
 		}
 	},
 	"volta": {
-		"node": "24.24.0",
+		"node": "26.15.1",
 		"yarn": "4.19.0"
 	},
 	"packageManager": "yarn@4.19.0"

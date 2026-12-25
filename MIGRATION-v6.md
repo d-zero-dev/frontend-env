@@ -19,7 +19,7 @@ kamado のガイドは v2 から v3 への手順で、設定の名前も v2 の�
 
 ## 0. 始める前に
 
-- プロジェクトには Node.js 24.11 以上が要ります（kamado v3 の要件。Markuplint v5 は 24 以上）
+- プロジェクトには Node.js 26 以上が要ります（linters v6 の要件）。`package.json`の`volta.node`と、`flake.nix`の`nodejs_24`を 26 に上げます
 - 移す前に、今の構成で`yarn build`を実行し、`htdocs`を別の場所にコピーしておきます。移したあとの出力と比べる基準になります（§6）
 - v6 の scaffold を手元に用意すると、ファイルの中身をそのまま参考にできます。`--type`は、移すプロジェクトと同じ種類にします。baserCMS 向けの書き換え（`kamado.config.jsonc`の`devServer.startPath`と`dir.output`、`meta.tsx`、`100_sub.tsx`）は、種類によって変わるためです
 
@@ -57,15 +57,16 @@ textlint は TSX を読めないので、TSX に書いた文章は検査され�
 
 v6 の scaffold に合わせます。
 
-| v5                                                 | v6                                                                                                                                                                          |
-| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `kamado.config.ts`                                 | `kamado.config.jsonc`（下の対応と、kamado のガイドの §2）                                                                                                                   |
-| `eslint.config.js`                                 | `oxlint.config.mts`                                                                                                                                                         |
-| `.prettierrc.mjs`、`.prettierignore`               | `.oxfmtrc.json`（無視するファイルは`ignorePatterns`に書く）                                                                                                                 |
-| `.pug-lintrc`                                      | 削除                                                                                                                                                                        |
-| `.postcssrc.js`                                    | 削除                                                                                                                                                                        |
-| `.stylelintrc`                                     | v6 の scaffold に合わせる（`at-rule-prelude-no-invalid`と`declaration-property-value-no-unknown`を無効にし、`c-content-main`の`files`を`**/c-content-main/**/*.css`にする） |
-| `.vscode/extensions.json`、`.vscode/settings.json` | v6 の scaffold に合わせる（Prettier・ESLint・puglint の拡張を、oxc の拡張（`oxc.oxc-vscode`）にする。`[typescriptreact]`も oxc で整形する）                                 |
+| v5                                                 | v6                                                                                                                                                                                                                               |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `kamado.config.ts`                                 | `kamado.config.jsonc`（下の対応と、kamado のガイドの §2）                                                                                                                                                                        |
+| `eslint.config.js`                                 | `oxlint.config.mts`                                                                                                                                                                                                              |
+| `.prettierrc.mjs`、`.prettierignore`               | `.oxfmtrc.json`（無視するファイルは`ignorePatterns`に書く）                                                                                                                                                                      |
+| `.pug-lintrc`                                      | 削除                                                                                                                                                                                                                             |
+| `.postcssrc.js`                                    | 削除                                                                                                                                                                                                                             |
+| `.stylelintrc`                                     | v6 の scaffold に合わせる（`at-rule-prelude-no-invalid`と`declaration-property-value-no-unknown`を無効にし、`c-content-main`の`files`を`**/c-content-main/**/*.css`にし、廃止された`allowMultipleSelectors`の`overrides`を消す） |
+| `.yarnrc.yml`                                      | TypeScript 7 にするなら、v6 の scaffold と同じ`packageExtensions`を足す（`@markuplint/jsx-parser`にだけ TypeScript 6 を渡す。ないと、`.tsx`の検査が`Parser module "@markuplint/jsx-parser" is not found.`で失敗する）            |
+| `.vscode/extensions.json`、`.vscode/settings.json` | v6 の scaffold に合わせる（Prettier・ESLint・puglint の拡張を、oxc の拡張（`oxc.oxc-vscode`）にする。`[typescriptreact]`も oxc で整形する）                                                                                      |
 
 `kamado.config.ts`（kamado v1）の設定は、`kamado.config.jsonc`で次のように書きます。
 

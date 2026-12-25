@@ -69,6 +69,60 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
   the check in WSL2 instead.
 
 
+## [5.5.2](https://github.com/d-zero-dev/frontend-env/compare/v5.5.1...v5.5.2) (2026-12-24)
+
+### Bug Fixes
+
+* **scaffold:** let a new project install the versions it pins ([4812012](https://github.com/d-zero-dev/frontend-env/commit/4812012c1867f0d15c9a083249fe87f2b7d4ce6c))
+* **scaffold:** split lint:format glob so it does not scan every root folder ([d5e3a6c](https://github.com/d-zero-dev/frontend-env/commit/d5e3a6cabcba7511c52e1e8313cedbbcdcacda3f))
+
+
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-24)
+
+### Bug Fixes
+
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.80 ([469d93f](https://github.com/d-zero-dev/frontend-env/commit/469d93f29f6c36415e9ab1190dac1b70bd31216c))
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.81 ([1c09135](https://github.com/d-zero-dev/frontend-env/commit/1c091357f5fb8d9f6c43794c198dbb8e71fe9a38))
+* **deps:** update dependency @d-zero/dealer to v1.14.2 ([1e34108](https://github.com/d-zero-dev/frontend-env/commit/1e34108556298f583919c0b7454817b4304f658a))
+* **deps:** update dependency @d-zero/prettier-config to v5.1.4 ([806bab7](https://github.com/d-zero-dev/frontend-env/commit/806bab75d673c21e83a38b23f8578dcdd34b8c8d))
+* **deps:** update dependency @d-zero/shared to v0.23.2 ([4d854fa](https://github.com/d-zero-dev/frontend-env/commit/4d854fa325f9c3ef43549260de43b7416b5cf395))
+* **deps:** update dependency @nitpicker/query to v0.25.2 ([ed9cb97](https://github.com/d-zero-dev/frontend-env/commit/ed9cb9797bdfa637afad6a9efcadf55e10f7f872))
+* **deps:** update dependency autoprefixer to v10.7.1 ([be817da](https://github.com/d-zero-dev/frontend-env/commit/be817da98dfab689db4a1b92c71f47a42d40d8e6))
+* **deps:** update dependency ignore to v7.0.17 ([24e5cb7](https://github.com/d-zero-dev/frontend-env/commit/24e5cb781253b7f2ad5e6b663fee995add608853))
+* **deps:** update dependency ignore to v7.0.18 ([f9cc64a](https://github.com/d-zero-dev/frontend-env/commit/f9cc64aef4ee37a3c51077ace2336aae6d2f81bf))
+* **deps:** update dependency invokers-polyfill to v1.0.5 ([5e61534](https://github.com/d-zero-dev/frontend-env/commit/5e61534d74ba385a6bd1b49b1aee2ebfb7acdd8f))
+* **deps:** update dependency js-yaml to v5.5.1 ([34bf570](https://github.com/d-zero-dev/frontend-env/commit/34bf57044ba37334a6cd3ac935a22b95bbbed649))
+* **deps:** update dependency js-yaml to v5.6.0 ([8fdc7cf](https://github.com/d-zero-dev/frontend-env/commit/8fdc7cff2d9b953a283ee6c307324560c2609f99))
+* **deps:** update dependency js-yaml to v5.6.1 ([f654e9d](https://github.com/d-zero-dev/frontend-env/commit/f654e9dd2e5fa1c3e4d123463b6f589fc3c9ff3b))
+* **deps:** update dependency jsdom to v31 ([f9c4ebf](https://github.com/d-zero-dev/frontend-env/commit/f9c4ebf0a9e2b568cdb529a3ccfd4965d4c8a18d))
+* **deps:** update dependency jsdom to v31.1.0 ([63038fe](https://github.com/d-zero-dev/frontend-env/commit/63038fe6e3576188539bd8656168f483ff562808))
+* **deps:** update dependency jsdom to v31.2.0 ([cf42326](https://github.com/d-zero-dev/frontend-env/commit/cf4232665cdf6dc1d66d463269561177846c7baa))
+* **deps:** update dependency jsdom to v31.3.0 ([510a812](https://github.com/d-zero-dev/frontend-env/commit/510a812fb95a1b0b740d4e142b562a51c94b9c56))
+* **deps:** update dependency kiso.css to v1.2.5 ([3036d3d](https://github.com/d-zero-dev/frontend-env/commit/3036d3d0ec425057b04652545835fe4724e70d28))
+* **deps:** update dependency minimatch to v11.0.10 ([762c986](https://github.com/d-zero-dev/frontend-env/commit/762c9868a04d81f37921350bd97ba08a98cadade))
+* **deps:** update dependency minimatch to v11.0.11 ([0d9e56f](https://github.com/d-zero-dev/frontend-env/commit/0d9e56fbd204b1102abfbc5992348659f7e46f58))
+* **deps:** update dependency minimatch to v11.0.12 ([3740c05](https://github.com/d-zero-dev/frontend-env/commit/3740c055eaa9f08b2fbcade60ceabc23331acd0e))
+* **deps:** update dependency minimatch to v11.0.13 ([0f1d7bf](https://github.com/d-zero-dev/frontend-env/commit/0f1d7bf2ffb5f88431267f6336c02a1795a4b0bd))
+* **deps:** update dependency minimatch to v11.0.17 ([67eacce](https://github.com/d-zero-dev/frontend-env/commit/67eacce546f92011178ac755e11dd06ef5525240))
+* **deps:** update dependency minimatch to v11.0.18 ([4046d9d](https://github.com/d-zero-dev/frontend-env/commit/4046d9deae5df4b983ffe454683a4ae568ee673f))
+* **deps:** update dependency minimatch to v11.0.19 ([abee8d5](https://github.com/d-zero-dev/frontend-env/commit/abee8d5a969da0f5f079901a2859e322bafc34b3))
+* **deps:** update dependency minimatch to v11.0.20 ([3605663](https://github.com/d-zero-dev/frontend-env/commit/3605663d3b2e3be2bf04bb5d1cd216830ce98807))
+* **deps:** update dependency parse5 to v8.1.1 ([a485e19](https://github.com/d-zero-dev/frontend-env/commit/a485e19a670068c1657709c8aad5eb77ba149a4e))
+* **deps:** update dependency parse5-html-rewriting-stream to v8.1.1 ([2141ac9](https://github.com/d-zero-dev/frontend-env/commit/2141ac9faf5db170838e03b20f28ff6d57652fb6))
+* **deps:** update dependency postcss to v8.5.34 ([d9c2337](https://github.com/d-zero-dev/frontend-env/commit/d9c23378acac3ab40a55743194c5522c81cd3856))
+* **deps:** update dependency postcss to v8.5.35 ([803d80b](https://github.com/d-zero-dev/frontend-env/commit/803d80bdae7992e3780400af8f99fb8a9b8c9849))
+* **deps:** update dependency postcss-calc to v11.3.0 ([a163070](https://github.com/d-zero-dev/frontend-env/commit/a1630708444a410f4b2b3a161aaa355d81546d08))
+* **deps:** update dependency postcss-calc to v11.3.1 ([9fdf232](https://github.com/d-zero-dev/frontend-env/commit/9fdf2323f8845778e78306e93acd098f7b8167ef))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([f4cdcab](https://github.com/d-zero-dev/frontend-env/commit/f4cdcab2abec2912e99599cccee9bb6bfecce151))
+* **deps:** update dependency prettier to v3.10.2 ([5db1e1c](https://github.com/d-zero-dev/frontend-env/commit/5db1e1c4b436ee2762ab2125989a1496613d2762))
+* **deps:** update dependency prettier to v3.10.3 ([f203f57](https://github.com/d-zero-dev/frontend-env/commit/f203f572b7b4583d3b5d7e047b715aca4402394d))
+* **deps:** update the d-zero linter configs to v5.1.5 ([9f8ff1d](https://github.com/d-zero-dev/frontend-env/commit/9f8ff1d1821e32d2ef33645ea32813ae9744ab8b))
+* **github:** enable corepack before the Storybook page installs its packages ([38917a8](https://github.com/d-zero-dev/frontend-env/commit/38917a81a5027708db2331b25e5f0abdf1da6e4d))
+* **github:** fail ci-ok unless every job it needs succeeded ([a3752bb](https://github.com/d-zero-dev/frontend-env/commit/a3752bb14b58d3e46e0c7cd831e2392455055970)), closes [d-zero-dev/kamado#633](https://github.com/d-zero-dev/kamado/issues/633)
+* **github:** make full-ci-ok read the result of every job of the run ([f12278f](https://github.com/d-zero-dev/frontend-env/commit/f12278f60aa8d0fa0578d739ebed68e9fefbe338))
+* **github:** run the lines step of the Nightly without the Yarn 1 option ([bb9d43d](https://github.com/d-zero-dev/frontend-env/commit/bb9d43d44978fd4109fa3d747a716a0ac39fd22d))
+
+
 # [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
 
 ### Bug Fixes
