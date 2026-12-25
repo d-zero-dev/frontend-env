@@ -10,7 +10,7 @@ D-ZERO 株式会社のフロントエンド開発環境パッケージ群（`@d-
 
 作業前に以下のファイルを確認し、プロジェクトの状態を把握すること:
 
-- `package.json` — scripts、devDependencies、Volta（Node 24/Yarn 4）
+- `package.json` — scripts、devDependencies、Volta（Node 26/Yarn 4）
 - `lerna.json` — fixed バージョンモード、`packages/@d-zero/*`
 - `README.md` — リポジトリ概要
 - `tsconfig.json` — TypeScript 設定

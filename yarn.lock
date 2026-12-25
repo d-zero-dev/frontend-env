@@ -1437,7 +1437,7 @@ __metadata:
     "@burger-editor/css": "npm:3.6.0"
     "@burger-editor/runtime": "npm:3.6.0"
     "@d-zero/scaffold": "npm:6.0.0-alpha.1"
-    "@types/node": "npm:25.9.13"
+    "@types/node": "npm:26.6.12"
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.18"
@@ -1737,7 +1737,7 @@ __metadata:
     "@d-zero/shared": "npm:0.23.2"
     "@nitpicker/query": "npm:0.25.2"
     "@types/jsdom": "npm:30.0.0"
-    "@types/node": "npm:25.9.13"
+    "@types/node": "npm:26.6.12"
     js-yaml: "npm:5.6.1"
     jsdom: "npm:31.3.0"
     parse5: "npm:8.1.1"
@@ -5705,7 +5705,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*, @types/node@npm:>=20.0.0":
+"@types/node@npm:*, @types/node@npm:26.6.12, @types/node@npm:>=20.0.0":
   version: 26.6.12
   resolution: "@types/node@npm:26.6.12"
   dependencies:
