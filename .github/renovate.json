@@ -135,7 +135,7 @@
 			]
 		},
 		{
-			"description": "Rule 57: @d-zero/scaffold puts these CSS and JS dependencies into the projects it generates (__assets/htdocs/css/style.css, bge_style.css, js/script.ts), and no test or build loads them; the pull request of a major update says so",
+			"description": "Rule 57: @d-zero/scaffold puts these CSS and JS dependencies into the projects it generates (__assets/htdocs/css/style.css, bge_style.css, js/script.ts), and no check of a pull request loads them, only the Full CI does; the pull request of a major update says so",
 			"matchFileNames": ["packages/@d-zero/scaffold/package.json"],
 			"matchPackageNames": [
 				"kiso.css",
@@ -145,7 +145,7 @@
 			],
 			"matchUpdateTypes": ["major"],
 			"prBodyNotes": [
-				"**CI が確かめていない更新です。** `@d-zero/scaffold` が生成する案件に入る CSS と JS です。これらを読み込むテストもビルドもありません。承認する前に、手元で動かして確かめてください。"
+				"**この PR の CI が確かめていない更新です。** `@d-zero/scaffold` が生成する案件に入る CSS と JS です。これらを読み込むのは、Release PR と Nightly の Full CI だけです。表示や動作は、Full CI も確かめません。承認する前に、手元で動かして確かめてください。"
 			]
 		},
 		{

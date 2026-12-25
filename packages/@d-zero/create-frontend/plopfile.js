@@ -8,7 +8,7 @@ import meow from 'meow';
 import { minimatch } from 'minimatch';
 import { format as oxfmtFormat } from 'oxfmt';
 
-import { command } from './command.js';
+import { findProjectYarn } from './find-project-yarn.js';
 import { t } from './locale.js';
 import { readFileSafe } from './read-file-safe.js';
 import { voltaInstallNode } from './volta-install-node.js';
@@ -196,11 +196,10 @@ export default async function (plop) {
 
 	plop.setActionType('Install dependencies', async (answers) => {
 		const { dest, doInstall } = answerToConfig(answers);
-		if (doInstall) {
-			await installDependencies(dest);
-			return 'success';
+		if (!doInstall) {
+			return 'skipped';
 		}
-		return 'skipped';
+		return await installDependencies(dest);
 	});
 
 	plop.setActionType('Install agent skills', async (answers) => {
@@ -439,17 +438,31 @@ function answerToConfig(answers) {
 }
 
 /**
- *
- * @param dest
+ * @param {string} dest
+ * @returns {Promise<string>}
  */
 async function installDependencies(dest) {
 	await voltaInstallNode();
-	await command('yarn', ['install'], {
-		cwd: path.resolve(process.cwd(), dest),
-		stdio: 'inherit',
-	}).catch(() => {
+	const projectDir = path.resolve(process.cwd(), dest);
+	const yarn = await findProjectYarn(projectDir);
+	if (!yarn) {
+		return 'skipped (the Yarn version of the project is not available; set up Volta or Corepack, then run `yarn install` and `yarn skills:sync` in the project)';
+	}
+	// Yarn 4 は、上のフォルダーに別のプロジェクトがあると、その一部でないフォルダーでのインストールを断る。
+	// `yarn init`と同じように、空の`yarn.lock`を置いて、独立したプロジェクトにする。
+	// ワークスペースの名前の重複など、ほかのエラーでは置かない。次の`yarn install`が、そのエラーを表示する
+	const workspaces = await yarn(
+		['workspaces', 'list', '--json'],
+		['ignore', 'pipe', 'ignore'],
+	);
+	if (workspaces.includes("doesn't seem to be part of the project")) {
+		fs.writeFileSync(path.join(projectDir, 'yarn.lock'), '');
+	}
+	// CI では、Yarn 4 が`yarn.lock`の作成を断る設定になる
+	await yarn(['install', '--no-immutable']).catch(() => {
 		throw new Error('Failed to install dependencies');
 	});
+	return 'success';
 }
 
 /**
@@ -461,10 +474,12 @@ async function installDependencies(dest) {
  */
 async function installAgentSkills(dest) {
 	try {
-		await command('yarn', ['skills:sync'], {
-			cwd: path.resolve(process.cwd(), dest),
-			stdio: 'inherit',
-		});
+		const yarn = await findProjectYarn(path.resolve(process.cwd(), dest));
+		if (!yarn) {
+			// 後で実行するコマンドは、依存関係のインストールの結果に表示している
+			return 'skipped';
+		}
+		await yarn(['skills:sync']);
 		return 'success';
 	} catch {
 		// オフライン等で失敗しても生成自体は継続する（後から yarn skills:sync で導入できる）
