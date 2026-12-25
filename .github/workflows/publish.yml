@@ -3,8 +3,8 @@ name: Publish
 # Rule 65: the merge of a Release PR into main (or into v6, the next major line)
 # publishes it. The command checks the Release PR, tags the merge commit as the
 # Publish App, publishes with OIDC Trusted Publishing, verifies the registry, and
-# brings main back to dev. A push that is not the merge of a Release PR publishes
-# nothing. Tag pushes start nothing.
+# brings main back to dev. A push publishes nothing when the latest Release PR is
+# already published. Tag pushes start nothing.
 on:
   push:
     branches: [main, v6]
@@ -33,6 +33,18 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+      # The publish command publishes the checked out commit, but the merge of a Release PR
+      # is not always the pushed commit: the merge queue pushes it together with later
+      # merges, and a newer push cancels a run that waits for the concurrency group. So
+      # check out the latest merge of a Release PR when it has no tag yet, which the command
+      # makes before it publishes. A run started again checks it out even with the tag,
+      # because the first attempt may have stopped after making it.
+      - run: |
+          release=$(git log -1 --first-parent --merges --format=%H --extended-regexp \
+            --grep="^Merge pull request #[0-9]+ from $GITHUB_REPOSITORY_OWNER/release/(dev|v[0-9]+)$")
+          if [ -n "$release" ] && { [ "$GITHUB_RUN_ATTEMPT" -gt 1 ] || [ -z "$(git tag --points-at "$release")" ]; }; then
+            git checkout --detach "$release"
+          fi
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version-file: package.json
