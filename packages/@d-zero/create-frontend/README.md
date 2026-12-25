@@ -22,6 +22,8 @@ npx @d-zero/create-frontend
 | `--ignore-document-root` | -      | Document Root ファイルを`.gitignore`の追跡対象から外します。                   | `true`                    |
 | `--install`              | -      | スキャフォールディング後にyarnで依存関係をインストールします。                 | `true`                    |
 
+依存関係のインストールには、作成したプロジェクトに合わせて Yarn 4 を使います。Yarn 1 から`yarn create`を実行しても同じです。Yarn 4 を実行できない環境（[Volta](https://volta.sh/)も[Corepack](https://github.com/nodejs/corepack)もない場合など）では、インストールせずに作成を終えます。
+
 #### プロジェクトタイプ
 
 ##### `static` - 静的サイト
