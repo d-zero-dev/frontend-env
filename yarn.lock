@@ -97,7 +97,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^7.29.7, @babel/parser@npm:^7.29.9, @babel/parser@npm:^7.6.0, @babel/parser@npm:^7.9.6":
+"@babel/parser@npm:^7.29.21, @babel/parser@npm:^7.29.9, @babel/parser@npm:^7.6.0, @babel/parser@npm:^7.9.6":
   version: 7.29.21
   resolution: "@babel/parser@npm:7.29.21"
   dependencies:
@@ -115,7 +115,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/types@npm:^7.29.20, @babel/types@npm:^7.29.7, @babel/types@npm:^7.6.1, @babel/types@npm:^7.9.6":
+"@babel/types@npm:^7.29.20, @babel/types@npm:^7.6.1, @babel/types@npm:^7.9.6":
   version: 7.29.20
   resolution: "@babel/types@npm:7.29.20"
   dependencies:
@@ -1506,7 +1506,7 @@ __metadata:
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.18"
-    magicast: "npm:0.5.5"
+    magicast: "npm:0.6.0"
     meow: "npm:14.1.0"
     minimatch: "npm:11.0.21"
     plop: "npm:4.0.4"
@@ -12173,14 +12173,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magicast@npm:0.5.5":
-  version: 0.5.5
-  resolution: "magicast@npm:0.5.5"
+"magicast@npm:0.6.0":
+  version: 0.6.0
+  resolution: "magicast@npm:0.6.0"
   dependencies:
-    "@babel/parser": "npm:^7.29.7"
-    "@babel/types": "npm:^7.29.7"
-    source-map-js: "npm:^1.2.1"
-  checksum: 10c0/d27e94cd1e85f1736f97ab0c6e542170a818c7e573261722d056b3ec4a520e16d836ce4c6b0cd3dd215b1171d83592d48a3736f3da5997a55629a0de05f66e7d
+    "@babel/parser": "npm:^7.29.21"
+    "@babel/types": "npm:^7.29.20"
+    source-map-js: "npm:^1.3.0"
+  checksum: 10c0/4faceab960fbcc34cdf444000e115761cfa336df835a48c0c60191a76f5b878e682f979f54bbb74b442dea1123b918dd6e69518f84021fdd016e3ff558b12c8b
   languageName: node
   linkType: hard
 
