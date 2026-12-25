@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.4](https://github.com/d-zero-dev/frontend-env/compare/v5.5.3...v5.5.4) (2026-12-25)
+
+### Bug Fixes
+
+* **create-frontend:** install with the Yarn version of the project ([d52fda9](https://github.com/d-zero-dev/frontend-env/commit/d52fda9f6181dfc51655832cfb6649f236e992e0))
+
+
 ## [5.5.3](https://github.com/d-zero-dev/frontend-env/compare/v5.5.2...v5.5.3) (2026-12-25)
 
 ### Bug Fixes

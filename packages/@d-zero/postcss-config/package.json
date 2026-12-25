@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/postcss-config",
-	"version": "5.5.3",
+	"version": "5.5.4",
 	"description": "Configurations of PostCSS",
 	"repository": {
 		"type": "git",
