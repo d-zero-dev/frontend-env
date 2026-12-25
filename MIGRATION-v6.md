@@ -65,6 +65,7 @@ v6 の scaffold に合わせます。
 | `.pug-lintrc`                                      | 削除                                                                                                                                                                                                                             |
 | `.postcssrc.js`                                    | 削除                                                                                                                                                                                                                             |
 | `.stylelintrc`                                     | v6 の scaffold に合わせる（`at-rule-prelude-no-invalid`と`declaration-property-value-no-unknown`を無効にし、`c-content-main`の`files`を`**/c-content-main/**/*.css`にし、廃止された`allowMultipleSelectors`の`overrides`を消す） |
+| `.yarnrc.yml`                                      | TypeScript 7 にするなら、v6 の scaffold と同じ`packageExtensions`を足す（`@markuplint/jsx-parser`にだけ TypeScript 6 を渡す。ないと、`.tsx`の検査が`Parser module "@markuplint/jsx-parser" is not found.`で失敗する）            |
 | `.vscode/extensions.json`、`.vscode/settings.json` | v6 の scaffold に合わせる（Prettier・ESLint・puglint の拡張を、oxc の拡張（`oxc.oxc-vscode`）にする。`[typescriptreact]`も oxc で整形する）                                                                                      |
 
 `kamado.config.ts`（kamado v1）の設定は、`kamado.config.jsonc`で次のように書きます。
