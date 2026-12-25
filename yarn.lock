@@ -1502,7 +1502,7 @@ __metadata:
     "@burger-editor/runtime": "npm:3.6.0"
     "@d-zero/prettier-config": "npm:5.1.5"
     "@d-zero/scaffold": "npm:5.5.4"
-    "@types/node": "npm:25.9.13"
+    "@types/node": "npm:26.6.12"
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.18"
@@ -1783,7 +1783,7 @@ __metadata:
     "@kamado-io/script-compiler": "npm:1.3.2"
     "@kamado-io/style-compiler": "npm:1.3.2"
     "@prettier/plugin-pug": "npm:3.6.0"
-    "@types/node": "npm:25.9.13"
+    "@types/node": "npm:26.6.12"
     chrome-devtools-mcp: "npm:1.17.0"
     cross-env: "npm:10.1.0"
     dialog-toggle-events-polyfill: "npm:1.1.4"
@@ -1841,7 +1841,7 @@ __metadata:
     "@d-zero/shared": "npm:0.23.2"
     "@nitpicker/query": "npm:0.25.2"
     "@types/jsdom": "npm:30.0.0"
-    "@types/node": "npm:25.9.13"
+    "@types/node": "npm:26.6.12"
     js-yaml: "npm:5.6.1"
     jsdom: "npm:31.3.0"
     parse5: "npm:8.1.1"
@@ -5763,21 +5763,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/node@npm:*, @types/node@npm:>=20.0.0":
+"@types/node@npm:*, @types/node@npm:26.6.12, @types/node@npm:>=20.0.0":
   version: 26.6.12
   resolution: "@types/node@npm:26.6.12"
   dependencies:
     undici-types: "npm:~8.9.0"
   checksum: 10c0/b14bf7f9c70115e5fb5d908e59546ec1573a3f04b3df49d49f35e1f439871361e52f585c7e4cb1c4d49e4246aa06f6909bce2570b63803eee13ccfa555786d31
-  languageName: node
-  linkType: hard
-
-"@types/node@npm:25.9.13":
-  version: 25.9.13
-  resolution: "@types/node@npm:25.9.13"
-  dependencies:
-    undici-types: "npm:>=7.24.0 <7.24.7"
-  checksum: 10c0/a87a63d8edf3575f6a9f969e571b46f525c26a98fa37550da8072b1657bee4f9e05a006d6f5d416fbc22787aabba3b28a69b0f3bcabd9f14722c8be383d04ea5
   languageName: node
   linkType: hard
 
