@@ -19,6 +19,22 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
 
 
 
+## [5.5.4](https://github.com/d-zero-dev/frontend-env/compare/v5.5.3...v5.5.4) (2026-12-25)
+
+**Note:** Version bump only for package @d-zero/custom-components
+
+
+
+
+
+## [5.5.3](https://github.com/d-zero-dev/frontend-env/compare/v5.5.2...v5.5.3) (2026-12-25)
+
+**Note:** Version bump only for package @d-zero/custom-components
+
+
+
+
+
 ## [5.5.2](https://github.com/d-zero-dev/frontend-env/compare/v5.5.1...v5.5.2) (2026-12-24)
 
 **Note:** Version bump only for package @d-zero/custom-components

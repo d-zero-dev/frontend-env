@@ -84,6 +84,22 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
   pages without a title (the directory name before, now the page's own title) differ.
 
 
+## [5.5.4](https://github.com/d-zero-dev/frontend-env/compare/v5.5.3...v5.5.4) (2026-12-25)
+
+### Bug Fixes
+
+* **create-frontend:** install with the Yarn version of the project ([d52fda9](https://github.com/d-zero-dev/frontend-env/commit/d52fda9f6181dfc51655832cfb6649f236e992e0))
+
+
+## [5.5.3](https://github.com/d-zero-dev/frontend-env/compare/v5.5.2...v5.5.3) (2026-12-25)
+
+### Bug Fixes
+
+* **create-frontend:** run with yarn create on Yarn 1 ([dc5329b](https://github.com/d-zero-dev/frontend-env/commit/dc5329b1ef823b99eae810287dd4df421e525f76))
+* **deps:** update dependency magicast to v0.6.0 ([ede7aab](https://github.com/d-zero-dev/frontend-env/commit/ede7aab62cbd15bba182fa219f5746d3028c2d25))
+* **deps:** update dependency minimatch to v11.0.21 ([cbb93ad](https://github.com/d-zero-dev/frontend-env/commit/cbb93ad3fd3bc969e4e54248d103753b6db5c824))
+
+
 ## [5.5.2](https://github.com/d-zero-dev/frontend-env/compare/v5.5.1...v5.5.2) (2026-12-24)
 
 ### Bug Fixes
