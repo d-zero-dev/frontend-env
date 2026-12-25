@@ -1513,6 +1513,7 @@ __metadata:
     prettier: "npm:3.10.3"
   bin:
     create-dzero-frontend: ./index.js
+    create-frontend: ./index.js
   languageName: unknown
   linkType: soft
 

@@ -17,7 +17,8 @@
 	},
 	"type": "module",
 	"bin": {
-		"create-dzero-frontend": "./index.js"
+		"create-dzero-frontend": "./index.js",
+		"create-frontend": "./index.js"
 	},
 	"dependencies": {
 		"@d-zero/prettier-config": "5.1.5",

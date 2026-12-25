@@ -297,3 +297,13 @@ describe('CLI', () => {
 		});
 	});
 });
+
+describe('bin', () => {
+	// Yarn 1 の`yarn create @d-zero/frontend`は、パッケージ名から作った`create-frontend`というコマンドだけを探す
+	test('`yarn create`が探す名前のコマンドがある', () => {
+		const pkg = JSON.parse(
+			fs.readFileSync(path.resolve(import.meta.dirname, 'package.json'), 'utf8'),
+		);
+		expect(pkg.bin['create-frontend']).toBe('./index.js');
+	});
+});
