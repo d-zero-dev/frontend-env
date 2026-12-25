@@ -19,7 +19,7 @@ kamado のガイドは v2 から v3 への手順で、設定の名前も v2 の�
 
 ## 0. 始める前に
 
-- プロジェクトには Node.js 24.11 以上が要ります（kamado v3 の要件。Markuplint v5 は 24 以上）
+- プロジェクトには Node.js 26 以上が要ります（linters v6 の要件）。`package.json`の`volta.node`と、`flake.nix`の`nodejs_24`を 26 に上げます
 - 移す前に、今の構成で`yarn build`を実行し、`htdocs`を別の場所にコピーしておきます。移したあとの出力と比べる基準になります（§6）
 - v6 の scaffold を手元に用意すると、ファイルの中身をそのまま参考にできます。`--type`は、移すプロジェクトと同じ種類にします。baserCMS 向けの書き換え（`kamado.config.jsonc`の`devServer.startPath`と`dir.output`、`meta.tsx`、`100_sub.tsx`）は、種類によって変わるためです
 

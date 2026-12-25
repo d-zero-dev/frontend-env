@@ -13,7 +13,7 @@
       packages = forAllSystems (pkgs: {
         toolchain = pkgs.buildEnv {
           name = "toolchain";
-          paths = [ pkgs.nodejs_24 pkgs.yarn-berry_4 ];
+          paths = [ pkgs.nodejs_26 pkgs.yarn-berry_4 ];
         };
       });
     };
