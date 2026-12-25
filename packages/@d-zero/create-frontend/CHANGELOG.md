@@ -3,6 +3,46 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-25)
+
+### Bug Fixes
+
+* **create-frontend:** run with yarn create on Yarn 1 ([dc5329b](https://github.com/d-zero-dev/frontend-env/commit/dc5329b1ef823b99eae810287dd4df421e525f76))
+* **deps:** update dependency @d-zero/prettier-config to v5.1.4 ([806bab7](https://github.com/d-zero-dev/frontend-env/commit/806bab75d673c21e83a38b23f8578dcdd34b8c8d))
+* **deps:** update dependency ignore to v7.0.17 ([24e5cb7](https://github.com/d-zero-dev/frontend-env/commit/24e5cb781253b7f2ad5e6b663fee995add608853))
+* **deps:** update dependency ignore to v7.0.18 ([9a7ec2c](https://github.com/d-zero-dev/frontend-env/commit/9a7ec2c2b10313bedaffac358c3aec91daa829b1))
+* **deps:** update dependency ignore to v7.0.18 ([f9cc64a](https://github.com/d-zero-dev/frontend-env/commit/f9cc64aef4ee37a3c51077ace2336aae6d2f81bf))
+* **deps:** update dependency minimatch to v11.0.10 ([762c986](https://github.com/d-zero-dev/frontend-env/commit/762c9868a04d81f37921350bd97ba08a98cadade))
+* **deps:** update dependency minimatch to v11.0.10 [security] ([4cce5bb](https://github.com/d-zero-dev/frontend-env/commit/4cce5bbf8458ac7d683ab2a1f5296851e3f55919))
+* **deps:** update dependency minimatch to v11.0.11 ([e71c91e](https://github.com/d-zero-dev/frontend-env/commit/e71c91e2fe1439dcbc5d1d6ae39200057b2932c6))
+* **deps:** update dependency minimatch to v11.0.11 ([0d9e56f](https://github.com/d-zero-dev/frontend-env/commit/0d9e56fbd204b1102abfbc5992348659f7e46f58))
+* **deps:** update dependency minimatch to v11.0.12 ([8116051](https://github.com/d-zero-dev/frontend-env/commit/8116051724b9dce8c1152c7c6ae6947157d23204))
+* **deps:** update dependency minimatch to v11.0.12 ([3740c05](https://github.com/d-zero-dev/frontend-env/commit/3740c055eaa9f08b2fbcade60ceabc23331acd0e))
+* **deps:** update dependency minimatch to v11.0.13 ([68490ff](https://github.com/d-zero-dev/frontend-env/commit/68490ff9d3559a02a28448ceb942205923a080c4))
+* **deps:** update dependency minimatch to v11.0.13 ([0f1d7bf](https://github.com/d-zero-dev/frontend-env/commit/0f1d7bf2ffb5f88431267f6336c02a1795a4b0bd))
+* **deps:** update dependency minimatch to v11.0.17 ([6019ffa](https://github.com/d-zero-dev/frontend-env/commit/6019ffae811cc41a3439068314d1bb0cd77f7470))
+* **deps:** update dependency minimatch to v11.0.17 ([67eacce](https://github.com/d-zero-dev/frontend-env/commit/67eacce546f92011178ac755e11dd06ef5525240))
+* **deps:** update dependency minimatch to v11.0.18 ([33b4c8d](https://github.com/d-zero-dev/frontend-env/commit/33b4c8db7df175a5d2678c524e01098c589df8cb))
+* **deps:** update dependency minimatch to v11.0.18 ([4046d9d](https://github.com/d-zero-dev/frontend-env/commit/4046d9deae5df4b983ffe454683a4ae568ee673f))
+* **deps:** update dependency minimatch to v11.0.19 ([c10ad22](https://github.com/d-zero-dev/frontend-env/commit/c10ad22958c071b2b1234d06a913b9abcd728450))
+* **deps:** update dependency minimatch to v11.0.19 ([abee8d5](https://github.com/d-zero-dev/frontend-env/commit/abee8d5a969da0f5f079901a2859e322bafc34b3))
+* **deps:** update dependency minimatch to v11.0.20 ([41c7165](https://github.com/d-zero-dev/frontend-env/commit/41c7165ddeacae1dc7a6618880c64a391c170779))
+* **deps:** update dependency minimatch to v11.0.20 ([3605663](https://github.com/d-zero-dev/frontend-env/commit/3605663d3b2e3be2bf04bb5d1cd216830ce98807))
+* **deps:** update dependency minimatch to v11.0.21 ([4b6b6b9](https://github.com/d-zero-dev/frontend-env/commit/4b6b6b9ec0d94c349e2736a22d6218b933b74f5c))
+* **deps:** update dependency minimatch to v11.0.21 ([cbb93ad](https://github.com/d-zero-dev/frontend-env/commit/cbb93ad3fd3bc969e4e54248d103753b6db5c824))
+* **deps:** update dependency oxfmt to v0.82.0 ([9b02af5](https://github.com/d-zero-dev/frontend-env/commit/9b02af575551bbbc4f588829efc716b0ecaf15cd))
+* **deps:** update dependency oxfmt to v0.83.0 ([31ae900](https://github.com/d-zero-dev/frontend-env/commit/31ae90014df83a2010555f9ca22b31fdf85cf4ff))
+* **deps:** update dependency oxfmt to v0.84.0 ([7030474](https://github.com/d-zero-dev/frontend-env/commit/70304741871b35c81705350e241e119214c35a45))
+* **deps:** update dependency prettier to v3.10.2 ([5db1e1c](https://github.com/d-zero-dev/frontend-env/commit/5db1e1c4b436ee2762ab2125989a1496613d2762))
+* **deps:** update dependency prettier to v3.10.3 ([f203f57](https://github.com/d-zero-dev/frontend-env/commit/f203f572b7b4583d3b5d7e047b715aca4402394d))
+* **deps:** update the d-zero linter configs to v5.1.5 ([9f8ff1d](https://github.com/d-zero-dev/frontend-env/commit/9f8ff1d1821e32d2ef33645ea32813ae9744ab8b))
+* **scaffold:** let a new project install the versions it pins ([4812012](https://github.com/d-zero-dev/frontend-env/commit/4812012c1867f0d15c9a083249fe87f2b7d4ce6c))
+
+### Features
+
+* **create-frontend:** use BurgerEditor v3.5 css/runtime and drop jQuery for baserCMS types ([e1ff616](https://github.com/d-zero-dev/frontend-env/commit/e1ff616c34d975eb0bc97f1bfd72c6ae1e11be8c))
+
+
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
 * feat(scaffold)!: move the scaffold from Pug to TSX on kamado v3 ([78390d1](https://github.com/d-zero-dev/frontend-env/commit/78390d1d153b101dba3640a78827856f46ddf432))
