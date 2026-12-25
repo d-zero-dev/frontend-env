@@ -3,6 +3,24 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-25)
+
+### Bug Fixes
+
+* **deps:** update dependency autoprefixer to v10.7.1 ([8104841](https://github.com/d-zero-dev/frontend-env/commit/8104841696c75b3b81c676e0ffd466b90e72a5c7))
+* **deps:** update dependency autoprefixer to v10.7.1 ([be817da](https://github.com/d-zero-dev/frontend-env/commit/be817da98dfab689db4a1b92c71f47a42d40d8e6))
+* **deps:** update dependency postcss to v8.5.34 ([6d06037](https://github.com/d-zero-dev/frontend-env/commit/6d0603743defc0aee57b42c2c1565bcdad534d9a))
+* **deps:** update dependency postcss to v8.5.34 ([d9c2337](https://github.com/d-zero-dev/frontend-env/commit/d9c23378acac3ab40a55743194c5522c81cd3856))
+* **deps:** update dependency postcss to v8.5.35 ([8bca8c1](https://github.com/d-zero-dev/frontend-env/commit/8bca8c162d14d47d3a50344b0e89f1867246bc35))
+* **deps:** update dependency postcss to v8.5.35 ([803d80b](https://github.com/d-zero-dev/frontend-env/commit/803d80bdae7992e3780400af8f99fb8a9b8c9849))
+* **deps:** update dependency postcss-calc to v11.3.0 ([b432b89](https://github.com/d-zero-dev/frontend-env/commit/b432b89208c79c52343d95abcb32f4a38271619d))
+* **deps:** update dependency postcss-calc to v11.3.0 ([a163070](https://github.com/d-zero-dev/frontend-env/commit/a1630708444a410f4b2b3a161aaa355d81546d08))
+* **deps:** update dependency postcss-calc to v11.3.1 ([d14ef2c](https://github.com/d-zero-dev/frontend-env/commit/d14ef2cd0781f6354303464d5ce5a6fac98365da))
+* **deps:** update dependency postcss-calc to v11.3.1 ([9fdf232](https://github.com/d-zero-dev/frontend-env/commit/9fdf2323f8845778e78306e93acd098f7b8167ef))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([3aa9a26](https://github.com/d-zero-dev/frontend-env/commit/3aa9a26c01fdaef24770b3ef3bf47777a12f42be))
+* **deps:** update dependency postcss-custom-media to v12.0.4 ([f4cdcab](https://github.com/d-zero-dev/frontend-env/commit/f4cdcab2abec2912e99599cccee9bb6bfecce151))
+
+
 # [6.0.0-alpha.1](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v6.0.0-alpha.1) (2026-12-03)
 
 **Note:** Version bump only for package @d-zero/postcss-config

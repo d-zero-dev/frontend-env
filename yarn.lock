@@ -1473,7 +1473,7 @@ __metadata:
   dependencies:
     "@burger-editor/css": "npm:3.6.0"
     "@burger-editor/runtime": "npm:3.6.0"
-    "@d-zero/scaffold": "npm:6.0.0-alpha.1"
+    "@d-zero/scaffold": "npm:6.0.0-alpha.2"
     "@types/node": "npm:26.6.12"
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
@@ -1497,7 +1497,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/custom-components@npm:6.0.0-alpha.1, @d-zero/custom-components@workspace:packages/@d-zero/custom-components":
+"@d-zero/custom-components@npm:6.0.0-alpha.2, @d-zero/custom-components@workspace:packages/@d-zero/custom-components":
   version: 0.0.0-use.local
   resolution: "@d-zero/custom-components@workspace:packages/@d-zero/custom-components"
   dependencies:
@@ -1689,14 +1689,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/scaffold@npm:6.0.0-alpha.1, @d-zero/scaffold@workspace:packages/@d-zero/scaffold":
+"@d-zero/scaffold@npm:6.0.0-alpha.2, @d-zero/scaffold@workspace:packages/@d-zero/scaffold":
   version: 0.0.0-use.local
   resolution: "@d-zero/scaffold@workspace:packages/@d-zero/scaffold"
   dependencies:
     "@burger-editor/css": "npm:4.0.0-alpha.81"
     "@burger-editor/local": "npm:4.0.0-alpha.81"
     "@d-zero/cspell-config": "npm:6.0.0-alpha.6"
-    "@d-zero/custom-components": "npm:6.0.0-alpha.1"
+    "@d-zero/custom-components": "npm:6.0.0-alpha.2"
     "@d-zero/lint-staged-config": "npm:6.0.0-alpha.6"
     "@d-zero/markuplint-config": "npm:6.0.0-alpha.6"
     "@d-zero/oxlint-config": "npm:6.0.0-alpha.6"
