@@ -12,14 +12,6 @@
 	},
 	"overrides": [
 		{
-			"files": ["c-*.css"],
-			"rules": {
-				"@d-zero/component": {
-					"allowMultipleSelectors": true
-				}
-			}
-		},
-		{
 			"files": ["**/c-content-main/**/*.css"],
 			"rules": {
 				"selector-class-pattern": null,

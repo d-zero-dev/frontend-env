@@ -57,15 +57,15 @@ textlint は TSX を読めないので、TSX に書いた文章は検査され�
 
 v6 の scaffold に合わせます。
 
-| v5                                                 | v6                                                                                                                                                                          |
-| -------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `kamado.config.ts`                                 | `kamado.config.jsonc`（下の対応と、kamado のガイドの §2）                                                                                                                   |
-| `eslint.config.js`                                 | `oxlint.config.mts`                                                                                                                                                         |
-| `.prettierrc.mjs`、`.prettierignore`               | `.oxfmtrc.json`（無視するファイルは`ignorePatterns`に書く）                                                                                                                 |
-| `.pug-lintrc`                                      | 削除                                                                                                                                                                        |
-| `.postcssrc.js`                                    | 削除                                                                                                                                                                        |
-| `.stylelintrc`                                     | v6 の scaffold に合わせる（`at-rule-prelude-no-invalid`と`declaration-property-value-no-unknown`を無効にし、`c-content-main`の`files`を`**/c-content-main/**/*.css`にする） |
-| `.vscode/extensions.json`、`.vscode/settings.json` | v6 の scaffold に合わせる（Prettier・ESLint・puglint の拡張を、oxc の拡張（`oxc.oxc-vscode`）にする。`[typescriptreact]`も oxc で整形する）                                 |
+| v5                                                 | v6                                                                                                                                                                                                                               |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `kamado.config.ts`                                 | `kamado.config.jsonc`（下の対応と、kamado のガイドの §2）                                                                                                                                                                        |
+| `eslint.config.js`                                 | `oxlint.config.mts`                                                                                                                                                                                                              |
+| `.prettierrc.mjs`、`.prettierignore`               | `.oxfmtrc.json`（無視するファイルは`ignorePatterns`に書く）                                                                                                                                                                      |
+| `.pug-lintrc`                                      | 削除                                                                                                                                                                                                                             |
+| `.postcssrc.js`                                    | 削除                                                                                                                                                                                                                             |
+| `.stylelintrc`                                     | v6 の scaffold に合わせる（`at-rule-prelude-no-invalid`と`declaration-property-value-no-unknown`を無効にし、`c-content-main`の`files`を`**/c-content-main/**/*.css`にし、廃止された`allowMultipleSelectors`の`overrides`を消す） |
+| `.vscode/extensions.json`、`.vscode/settings.json` | v6 の scaffold に合わせる（Prettier・ESLint・puglint の拡張を、oxc の拡張（`oxc.oxc-vscode`）にする。`[typescriptreact]`も oxc で整形する）                                                                                      |
 
 `kamado.config.ts`（kamado v1）の設定は、`kamado.config.jsonc`で次のように書きます。
 
