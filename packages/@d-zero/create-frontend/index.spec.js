@@ -5,7 +5,7 @@ import path from 'node:path';
 
 import { execa } from 'execa';
 import nodePlop from 'node-plop';
-import { describe, test, expect, beforeEach } from 'vitest';
+import { afterEach, describe, test, expect, beforeEach, vi } from 'vitest';
 
 /**
  *
@@ -294,6 +294,126 @@ describe('CLI', () => {
 			);
 			expect(generated.match(ageGate)?.[0]).toBe(repository.match(ageGate)?.[0]);
 			expect(generated).toMatch(/^npmPreapprovedPackages:\n {2}- '@d-zero\/\*'$/m);
+		});
+	});
+});
+
+describe('依存関係のインストール', () => {
+	afterEach(() => {
+		vi.unstubAllEnvs();
+	});
+
+	/**
+	 * PATH を`commands`だけにして、依存関係のインストールまで実行する
+	 * @param {string} tmpDir
+	 * @param {Record<string, string>} commands コマンドの名前と、`--version`に返す版
+	 * @param {string} [workspaces] `yarn workspaces list --json`が出力する内容
+	 */
+	async function installTest(tmpDir, commands, workspaces = '{"location":"."}') {
+		const dir = path.join(tmpDir, 'project');
+		const binDir = path.join(tmpDir, 'bin');
+		const log = path.join(tmpDir, 'log');
+		fs.mkdirSync(binDir);
+		fs.writeFileSync(log, '');
+		for (const [name, version] of Object.entries(commands)) {
+			fs.writeFileSync(
+				path.join(binDir, name),
+				[
+					'#!/bin/sh',
+					'for last; do :; done',
+					`[ "$last" = -v ] && echo ${version} && exit`,
+					`[ "$last" = --version ] && echo ${version} && exit`,
+					`[ "$last" = --json ] && echo '${workspaces.replaceAll("'", String.raw`'\''`)}' && exit`,
+					`echo "${name} $*" >> "${log}"`,
+				].join('\n'),
+				{ mode: 0o755 },
+			);
+		}
+		vi.stubEnv('PATH', binDir);
+
+		const plop = await nodePlop(path.resolve(import.meta.dirname, 'plopfile.js'));
+		const { changes, failures } = await plop.getGenerator('basic').runActions({
+			'__d-zero_project_type__': 'static',
+			'__d-zero_scaffold_dest__': dir,
+			'__d-zero_scaffold_yarn_install__': true,
+		});
+		expect(failures).toStrictEqual([]);
+
+		return {
+			results: Object.fromEntries(
+				changes.map(({ type, path: result }) => [type, result]),
+			),
+			executed: fs.readFileSync(log, 'utf8').split('\n').filter(Boolean),
+			lockfile: path.join(dir, 'yarn.lock'),
+		};
+	}
+
+	test('起動元がYarn 1でも、プロジェクトの版のYarnで実行する', async ({ tmpDir }) => {
+		const { results, executed } = await installTest(tmpDir, {
+			node: 'v24.0.0',
+			yarn: '1.22.22',
+			corepack: '4.0.0',
+		});
+
+		expect(executed).toStrictEqual([
+			'corepack yarn install --no-immutable',
+			'corepack yarn skills:sync',
+		]);
+		expect(results).toMatchObject({
+			'Install dependencies': 'success',
+			'Install agent skills': 'success',
+			Finalize: 'finalized',
+		});
+	});
+
+	// 空の`yarn.lock`がないと、Yarn 4 は、上のフォルダーのプロジェクトの一部とみなしてインストールを断る
+	test('別のプロジェクトの下に作るときは、空のyarn.lockを置いてからインストールする', async ({
+		tmpDir,
+	}) => {
+		const { executed, lockfile } = await installTest(
+			tmpDir,
+			{ node: 'v24.0.0', yarn: '4.0.0' },
+			"Usage Error: The nearest package directory (/parent/project) doesn't seem to be part of the project declared in /parent.",
+		);
+
+		expect(fs.readFileSync(lockfile, 'utf8')).toBe('');
+		expect(executed).toStrictEqual(['yarn install --no-immutable', 'yarn skills:sync']);
+	});
+
+	test('別のプロジェクトの下でなければ、yarn.lockはYarnに作らせる', async ({
+		tmpDir,
+	}) => {
+		const { lockfile } = await installTest(tmpDir, { node: 'v24.0.0', yarn: '4.0.0' });
+
+		expect(fs.existsSync(lockfile)).toBe(false);
+	});
+
+	// 空の`yarn.lock`を置くと、エラーが出ないまま、上のフォルダーのモノレポから切り離される
+	test('ワークスペースの一覧をほかの理由で取得できないときは、yarn.lockを置かない', async ({
+		tmpDir,
+	}) => {
+		const { lockfile } = await installTest(
+			tmpDir,
+			{ node: 'v24.0.0', yarn: '4.0.0' },
+			'Internal Error: Duplicate workspace name project: /parent/other conflicts with /parent/project',
+		);
+
+		expect(fs.existsSync(lockfile)).toBe(false);
+	});
+
+	test('プロジェクトの版のYarnを実行できなければ、インストールせずに最後まで作成する', async ({
+		tmpDir,
+	}) => {
+		const { results, executed } = await installTest(tmpDir, {
+			node: 'v24.0.0',
+			yarn: '1.22.22',
+		});
+
+		expect(executed).toStrictEqual([]);
+		expect(results).toMatchObject({
+			'Install dependencies': expect.stringContaining('run `yarn install`'),
+			'Install agent skills': 'skipped',
+			Finalize: 'finalized',
 		});
 	});
 });
