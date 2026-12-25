@@ -10,7 +10,8 @@
 		"directory": "packages/@d-zero/create-frontend"
 	},
 	"bin": {
-		"create-dzero-frontend": "./index.js"
+		"create-dzero-frontend": "./index.js",
+		"create-frontend": "./index.js"
 	},
 	"type": "module",
 	"publishConfig": {

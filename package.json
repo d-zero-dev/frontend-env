@@ -51,9 +51,6 @@
 		"typescript": "7.1.2",
 		"vitest": "4.1.12"
 	},
-	"resolutions": {
-		"nx/undici": "8.14.1"
-	},
 	"config": {
 		"commitizen": {
 			"path": "./node_modules/cz-customizable"

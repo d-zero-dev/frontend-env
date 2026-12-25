@@ -48,6 +48,24 @@ See [Conventional Commits](https://conventionalcommits.org) for commit guideline
   whitespace between inline elements, the order of head elements, and the title of
   pages without a title (the directory name before, now the page's own title) differ.
 
+## [5.5.2](https://github.com/d-zero-dev/frontend-env/compare/v5.5.1...v5.5.2) (2026-12-24)
+
+### Bug Fixes
+
+- **scaffold:** let a new project install the versions it pins ([4812012](https://github.com/d-zero-dev/frontend-env/commit/4812012c1867f0d15c9a083249fe87f2b7d4ce6c))
+- **scaffold:** split lint:format glob so it does not scan every root folder ([d5e3a6c](https://github.com/d-zero-dev/frontend-env/commit/d5e3a6cabcba7511c52e1e8313cedbbcdcacda3f))
+
+## [5.5.1](https://github.com/d-zero-dev/frontend-env/compare/v5.5.0...v5.5.1) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** update dependency @burger-editor/css to v4.0.0-alpha.80 ([469d93f](https://github.com/d-zero-dev/frontend-env/commit/469d93f29f6c36415e9ab1190dac1b70bd31216c))
+- **deps:** update dependency @burger-editor/css to v4.0.0-alpha.81 ([1c09135](https://github.com/d-zero-dev/frontend-env/commit/1c091357f5fb8d9f6c43794c198dbb8e71fe9a38))
+- **deps:** update dependency @d-zero/prettier-config to v5.1.4 ([806bab7](https://github.com/d-zero-dev/frontend-env/commit/806bab75d673c21e83a38b23f8578dcdd34b8c8d))
+- **deps:** update dependency invokers-polyfill to v1.0.5 ([5e61534](https://github.com/d-zero-dev/frontend-env/commit/5e61534d74ba385a6bd1b49b1aee2ebfb7acdd8f))
+- **deps:** update dependency kiso.css to v1.2.5 ([3036d3d](https://github.com/d-zero-dev/frontend-env/commit/3036d3d0ec425057b04652545835fe4724e70d28))
+- **deps:** update the d-zero linter configs to v5.1.5 ([9f8ff1d](https://github.com/d-zero-dev/frontend-env/commit/9f8ff1d1821e32d2ef33645ea32813ae9744ab8b))
+
 # [5.5.0](https://github.com/d-zero-dev/frontend-env/compare/v5.4.2...v5.5.0) (2026-12-03)
 
 ### Bug Fixes

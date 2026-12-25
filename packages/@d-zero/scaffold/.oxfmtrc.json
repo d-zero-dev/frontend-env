@@ -14,7 +14,11 @@
 		"htdocs/**",
 		"__assets/_libs/data/*.html",
 		"skills-lock.json",
-		".claude/skills/**"
+		".claude/skills/**",
+		".dzenv/**",
+		".github/copilot-instructions.md",
+		"AGENTS.md",
+		"CLAUDE.md"
 	],
 	"overrides": [
 		{
