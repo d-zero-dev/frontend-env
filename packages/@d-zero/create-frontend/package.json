@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/create-frontend",
-	"version": "5.5.2",
+	"version": "5.5.3",
 	"description": "Create a new frontend project from a scaffolding template",
 	"repository": {
 		"type": "git",
@@ -17,16 +17,17 @@
 	},
 	"type": "module",
 	"bin": {
-		"create-dzero-frontend": "./index.js"
+		"create-dzero-frontend": "./index.js",
+		"create-frontend": "./index.js"
 	},
 	"dependencies": {
 		"@d-zero/prettier-config": "5.1.5",
-		"@d-zero/scaffold": "5.5.2",
+		"@d-zero/scaffold": "5.5.3",
 		"i18n-js": "4.5.4",
 		"ignore": "7.0.18",
-		"magicast": "0.5.5",
+		"magicast": "0.6.0",
 		"meow": "14.1.0",
-		"minimatch": "11.0.20",
+		"minimatch": "11.0.21",
 		"plop": "4.0.4",
 		"prettier": "3.10.3"
 	},

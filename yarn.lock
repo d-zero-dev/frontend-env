@@ -97,7 +97,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/parser@npm:^7.29.7, @babel/parser@npm:^7.29.9, @babel/parser@npm:^7.6.0, @babel/parser@npm:^7.9.6":
+"@babel/parser@npm:^7.29.21, @babel/parser@npm:^7.29.9, @babel/parser@npm:^7.6.0, @babel/parser@npm:^7.9.6":
   version: 7.29.21
   resolution: "@babel/parser@npm:7.29.21"
   dependencies:
@@ -115,7 +115,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/types@npm:^7.29.20, @babel/types@npm:^7.29.7, @babel/types@npm:^7.6.1, @babel/types@npm:^7.9.6":
+"@babel/types@npm:^7.29.20, @babel/types@npm:^7.6.1, @babel/types@npm:^7.9.6":
   version: 7.29.20
   resolution: "@babel/types@npm:7.29.20"
   dependencies:
@@ -1501,18 +1501,19 @@ __metadata:
     "@burger-editor/css": "npm:3.6.0"
     "@burger-editor/runtime": "npm:3.6.0"
     "@d-zero/prettier-config": "npm:5.1.5"
-    "@d-zero/scaffold": "npm:5.5.2"
+    "@d-zero/scaffold": "npm:5.5.3"
     "@types/node": "npm:25.9.13"
     execa: "npm:10.2.1"
     i18n-js: "npm:4.5.4"
     ignore: "npm:7.0.18"
-    magicast: "npm:0.5.5"
+    magicast: "npm:0.6.0"
     meow: "npm:14.1.0"
-    minimatch: "npm:11.0.20"
+    minimatch: "npm:11.0.21"
     plop: "npm:4.0.4"
     prettier: "npm:3.10.3"
   bin:
     create-dzero-frontend: ./index.js
+    create-frontend: ./index.js
   languageName: unknown
   linkType: soft
 
@@ -1534,7 +1535,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/custom-components@npm:5.5.2, @d-zero/custom-components@workspace:packages/@d-zero/custom-components":
+"@d-zero/custom-components@npm:5.5.3, @d-zero/custom-components@workspace:packages/@d-zero/custom-components":
   version: 0.0.0-use.local
   resolution: "@d-zero/custom-components@workspace:packages/@d-zero/custom-components"
   dependencies:
@@ -1618,7 +1619,7 @@ __metadata:
     "@d-zero/eslint-config": "npm:5.1.5"
     "@d-zero/lint-staged-config": "npm:5.1.5"
     "@d-zero/prettier-config": "npm:5.1.5"
-    "@d-zero/release-automation": "npm:0.2.0"
+    "@d-zero/release-automation": "npm:0.2.3"
     "@d-zero/textlint-config": "npm:5.1.5"
     "@d-zero/tsconfig": "npm:2.0.1"
     husky: "npm:9.1.7"
@@ -1658,7 +1659,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/postcss-config@npm:5.5.2, @d-zero/postcss-config@workspace:packages/@d-zero/postcss-config":
+"@d-zero/postcss-config@npm:5.5.3, @d-zero/postcss-config@workspace:packages/@d-zero/postcss-config":
   version: 0.0.0-use.local
   resolution: "@d-zero/postcss-config@workspace:packages/@d-zero/postcss-config"
   dependencies:
@@ -1730,14 +1731,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/release-automation@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@d-zero/release-automation@npm:0.2.0"
+"@d-zero/release-automation@npm:0.2.3":
+  version: 0.2.3
+  resolution: "@d-zero/release-automation@npm:0.2.3"
   dependencies:
     yaml: "npm:2.9.1"
   bin:
     release-automation: dist/cli.js
-  checksum: 10c0/574247c8849f1977f63adbac1f61cef187be32e10d2b4b1dd29d771cec8e92d4c96fb8592678d6259cd65d9a48fbbe4dd80df48d19e53f5827f18461ee0dda48
+  checksum: 10c0/52497b343497c7390f2e94b7a2e2cf4d4a2092ba9e720e70a8b00e2e2eaf7f9ba73c528de490046d01d53a835a25f9da49e6f1cf8e75bd056ccdf4dfc69d43c9
   languageName: node
   linkType: hard
 
@@ -1760,18 +1761,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@d-zero/scaffold@npm:5.5.2, @d-zero/scaffold@workspace:packages/@d-zero/scaffold":
+"@d-zero/scaffold@npm:5.5.3, @d-zero/scaffold@workspace:packages/@d-zero/scaffold":
   version: 0.0.0-use.local
   resolution: "@d-zero/scaffold@workspace:packages/@d-zero/scaffold"
   dependencies:
     "@burger-editor/css": "npm:4.0.0-alpha.81"
     "@burger-editor/local": "npm:4.0.0-alpha.81"
     "@d-zero/cspell-config": "npm:5.1.5"
-    "@d-zero/custom-components": "npm:5.5.2"
+    "@d-zero/custom-components": "npm:5.5.3"
     "@d-zero/eslint-config": "npm:5.1.5"
     "@d-zero/lint-staged-config": "npm:5.1.5"
     "@d-zero/markuplint-config": "npm:5.1.5"
-    "@d-zero/postcss-config": "npm:5.5.2"
+    "@d-zero/postcss-config": "npm:5.5.3"
     "@d-zero/prettier-config": "npm:5.1.5"
     "@d-zero/pug-lint-config": "npm:5.1.5"
     "@d-zero/stylelint-config": "npm:5.1.5"
@@ -1792,7 +1793,7 @@ __metadata:
     kamado: "npm:1.3.2"
     kiso.css: "npm:1.2.5"
     npm-run-all2: "npm:9.1.0"
-    skills: "npm:1.12.1"
+    skills: "npm:1.12.2"
     tslib: "npm:2.9.1"
     typescript: "npm:5.9.3"
     vitest: "npm:4.1.12"
@@ -12172,14 +12173,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"magicast@npm:0.5.5":
-  version: 0.5.5
-  resolution: "magicast@npm:0.5.5"
+"magicast@npm:0.6.0":
+  version: 0.6.0
+  resolution: "magicast@npm:0.6.0"
   dependencies:
-    "@babel/parser": "npm:^7.29.7"
-    "@babel/types": "npm:^7.29.7"
-    source-map-js: "npm:^1.2.1"
-  checksum: 10c0/d27e94cd1e85f1736f97ab0c6e542170a818c7e573261722d056b3ec4a520e16d836ce4c6b0cd3dd215b1171d83592d48a3736f3da5997a55629a0de05f66e7d
+    "@babel/parser": "npm:^7.29.21"
+    "@babel/types": "npm:^7.29.20"
+    source-map-js: "npm:^1.3.0"
+  checksum: 10c0/4faceab960fbcc34cdf444000e115761cfa336df835a48c0c60191a76f5b878e682f979f54bbb74b442dea1123b918dd6e69518f84021fdd016e3ff558b12c8b
   languageName: node
   linkType: hard
 
@@ -12430,13 +12431,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.20, minimatch@npm:^9.0.9 || ^10.2.6 || ^11.0.12":
-  version: 11.0.20
-  resolution: "minimatch@npm:11.0.20"
+"minimatch@npm:11.0.21":
+  version: 11.0.21
+  resolution: "minimatch@npm:11.0.21"
   dependencies:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
     brace-expansion: "npm:^5.0.12"
-  checksum: 10c0/5dd7207895d94ba36e14f704d8e4429cdaebaccb6f924172d1eb0c0d4e6593cae7215a012070b1feb716b2983bdc7de93fcb016918cac1b420e532146ab9ba2f
+  checksum: 10c0/c4a486fc942231a6d7e5de37449db38bcbe850a4a9479ac73485095a303163b0f59494f008e17e8b46bfaa823279add13a430f0f8ad6492def3f8e7e4a48126e
   languageName: node
   linkType: hard
 
@@ -12466,6 +12467,16 @@ __metadata:
   dependencies:
     brace-expansion: "npm:^1.1.7"
   checksum: 10c0/2ecbdc0d33f07bddb0315a8b5afbcb761307a8778b48f0b312418ccbced99f104a2d17d8aca7573433c70e8ccd1c56823a441897a45e384ea76ef401a26ace70
+  languageName: node
+  linkType: hard
+
+"minimatch@npm:^9.0.9 || ^10.2.6 || ^11.0.12":
+  version: 11.0.20
+  resolution: "minimatch@npm:11.0.20"
+  dependencies:
+    "@isaacs/nonrecursive-glob-match": "npm:^1.1.8"
+    brace-expansion: "npm:^5.0.12"
+  checksum: 10c0/5dd7207895d94ba36e14f704d8e4429cdaebaccb6f924172d1eb0c0d4e6593cae7215a012070b1feb716b2983bdc7de93fcb016918cac1b420e532146ab9ba2f
   languageName: node
   linkType: hard
 
@@ -15783,9 +15794,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"skills@npm:1.12.1":
-  version: 1.12.1
-  resolution: "skills@npm:1.12.1"
+"skills@npm:1.12.2":
+  version: 1.12.2
+  resolution: "skills@npm:1.12.2"
   dependencies:
     nostics: "npm:^1.4.0"
     tar: "npm:^8.1.5"
@@ -15793,7 +15804,7 @@ __metadata:
   bin:
     add-skill: bin/cli.mjs
     skills: bin/cli.mjs
-  checksum: 10c0/a00287dd4ab38a93912567352171aa7f4a682dd7ee2c2c9c7ee6161a2ebd7cdaa4995b925f6a06cd7d6bdbe91df830b1a0d88b6f0f68388419c51e1ee14c263e
+  checksum: 10c0/368a438a8f8bf7c2fa6a5c510dc0734c9b3c5334a71c32c5bf25e876ab1e9de15619d0878d673b6aa67e833c8e3e66c9f91b58c5b6e140fdabae70adc6f4821c
   languageName: node
   linkType: hard
 
