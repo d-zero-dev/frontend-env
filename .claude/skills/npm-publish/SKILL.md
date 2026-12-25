@@ -107,6 +107,7 @@ npm view <package> dist-tags
 | 公開（3回試しても失敗）                                       | 原因（npm の障害、認証、E422 等）を調べてユーザーに示す。直ったら `gh run rerun <run-id> --failed`。公開済みのパッケージは飛ばされる                                                        |
 | `dev` への反映（競合・`ci-ok` の失敗）                        | 原因を直して `Publish` を再実行する。`dev` へ手で push しない                                                                                                                               |
 | Release PR の `test`・`full` が整形の検査か textlint で落ちる | 生成ファイル（`CHANGELOG.md`。メジャーの最初の正式版では `.github/renovate.json` も）が検査の対象に入っている。除外を確かめ、修正を `dev`（または `v6`）に入れてから、Release PR を作り直す |
+| `created-project` が落ちる                                    | 作った直後のプロジェクトが動かない。依存を毎回解決し直すので、変更がなくても落ちる。通信の失敗なら再実行する。それ以外は、原因を直して `dev`（または `v6`）に入れ、Release PR を作り直す    |
 | macOS のジョブが `ECANCELED`（SSL 接続の切断）などで落ちる    | ランナーの一時的な通信の問題。失敗したジョブを再実行する（`gh run rerun <run-id> --failed`）                                                                                                |
 
 恒久的に公開できないバージョンは、ユーザーの明示の指示があれば欠番にできる。その場合も、次のバージョンは Release PR で出す。
