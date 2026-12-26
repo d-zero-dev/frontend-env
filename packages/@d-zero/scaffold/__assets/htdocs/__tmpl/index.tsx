@@ -87,6 +87,21 @@ export default function Index() {
 							<div className="list-group-item">
 								<a href="302_form_complete.html">メールフォーム完了ページ</a>
 							</div>
+							<div className="list-group-item">
+								<a href="300_form_input_v2.html">
+									メールフォーム入力ページ（新デザイン）
+								</a>
+							</div>
+							<div className="list-group-item">
+								<a href="301_form_confirm_v2.html">
+									メールフォーム確認ページ（新デザイン）
+								</a>
+							</div>
+							<div className="list-group-item">
+								<a href="302_form_complete_v2.html">
+									メールフォーム完了ページ（新デザイン）
+								</a>
+							</div>
 							{html('<!-- その他は400番台-->')}
 						</div>
 						<div className="list-group mt-5">
