@@ -32,7 +32,7 @@
 		"storybook": "storybook build"
 	},
 	"devDependencies": {
-		"@chromatic-com/storybook": "5.6.1",
+		"@chromatic-com/storybook": "5.6.2",
 		"@storybook/addon-docs": "10.6.11",
 		"@storybook/experimental-addon-test": "8.6.20",
 		"@storybook/test": "8.6.15",
