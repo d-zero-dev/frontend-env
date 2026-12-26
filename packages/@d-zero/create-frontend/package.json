@@ -28,7 +28,7 @@
 		"magicast": "0.6.0",
 		"meow": "14.1.0",
 		"minimatch": "11.0.22",
-		"plop": "4.0.4",
+		"plop": "4.0.5",
 		"prettier": "3.10.3"
 	},
 	"devDependencies": {
