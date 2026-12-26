@@ -59,7 +59,7 @@
 2. sidecar: ページと同じディレクトリの、同じ名前の`.json`（`about.tsx`に対する`about.json`）
 3. ページのファイルの中: `.tsx`は`export const meta = { … }`、`.html`は先頭の YAML front matter
 
-- scaffold の構成では、`title`と`layout`を sidecar に書く
+- scaffold の構成では、`title`と`layout`をページのファイルの中に書く
 - `export const meta`に書けるのはリテラルだけ。変数、関数呼び出し、スプレッドはビルドエラーになる
 - sidecar が不正な JSON だと、ビルドエラーになる
 - メタのキーは`__assets/_libs/types/kamado.ts`で、`kamado/jsx`の`PageMeta`を拡張して宣言してある。キーを足すときは、そこにも足す
@@ -105,7 +105,7 @@
 - 移したファイルを`import`している、ほかのモジュール
 - `kamado.config.jsonc`の`html.rules`などに書いた、ページを選ぶ glob
 
-sidecar を一緒に移さないと、移したページは`title`と`layout`を失う。置いていった`.json`は、あとから同じ場所に同じ名前で来たページの sidecar として読まれる。
+sidecar があるページで sidecar を一緒に移さないと、移したページは sidecar に書いた`title`と`layout`を失う。置いていった`.json`は、あとから同じ場所に同じ名前で来たページの sidecar として読まれる。
 
 ## ビルドと dev server
 
@@ -118,7 +118,7 @@ sidecar を一緒に移さないと、移したページは`title`と`layout`を
 
 `yarn dir`の画面で URL やファイルの場所を変えると、kamado は次のことをする。ユーザーが画面で移したあとの状態を調べるときの手がかりになる。
 
-- ページのファイルと sidecar を移す
+- ページのファイルと、あれば sidecar を移す
 - 移した`.tsx`の、相対パスの`import`を書き換える
 - 空になった元のディレクトリを消す
 - ほかのページのリンク、ナビ、移したファイルを`import`しているモジュールは、書き換えない
@@ -126,7 +126,7 @@ sidecar を一緒に移さないと、移したページは`title`と`layout`を
 ページを追加・削除したときは、次のようになる。
 
 - 追加: `inputPath`の場所に、空のページ（`.tsx`は`export default function Page() { return null; }`だけのファイル）を作る。`title`と`layout`は入らない。sidecar も作らない
-- 削除: ページのファイルと sidecar を消す。ページの本文も一緒に消え、画面からは戻せない（コミットしていれば Git から戻せる）。リンクなどの参照は書き換えない
+- 削除: ページのファイルと、あれば sidecar を消す。ページの本文も一緒に消え、画面からは戻せない（コミットしていれば Git から戻せる）。リンクなどの参照は書き換えない
 - 仮想ページ（ファイルが無く、URL とメタだけがあるページ）にするには、`pages.overrides`が要る。scaffold は設定していないので、使えない
 
 ユーザーが画面で追加・削除したあとの状態を引き継ぐときは、`git status`で消えたファイルを確かめ、そのページへのリンクが残っていないかを手順 5 で検証する。
