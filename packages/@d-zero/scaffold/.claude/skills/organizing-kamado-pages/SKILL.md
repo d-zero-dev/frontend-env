@@ -8,11 +8,11 @@ description: kamado のサイトでページの追加・移動・改名・削除
 ## 常に守ること
 
 - ビルドの出力先（`kamado.config.jsonc`の`dir.output`。`htdocs/`か`htdocs/webroot/`）は、移動も編集もしない。ページのソースは`__assets/htdocs/`
-- ページのファイル（`.tsx`/`.html`）と、同じ名前の`.json`（sidecar）は、常に一緒に移す。`.json`を置いていくと、ページはタイトルとレイアウトを失い、あとから同じ場所に来たページがその`.json`を自分のものとして読む
+- ページのファイル（`.tsx`/`.html`）に同じ名前の`.json`（sidecar）があれば、常に一緒に移す。`.json`を置いていくと、ページは`.json`に書いたタイトルとレイアウトを失い、あとから同じ場所に来たページがその`.json`を自分のものとして読む
 - URL が変わる変更と削除は、実行する前に計画の表を見せて承認を得る
 - 承認された計画に無いページを動かさない
 - `yarn dir`（Kamado UI）は人が使う画面。起動しない。ユーザーが Kamado UI で作業しているあいだは、同じファイルを編集しない
-- `pages.overrides`を`kamado.config.jsonc`に足さない。メタは`.json`（sidecar）に書く
+- `pages.overrides`を`kamado.config.jsonc`に足さない。メタはページのファイルの中（`.tsx`は`export const meta`、`.html`は先頭の YAML front matter）に書く
 - 同じ場所に、同じ名前の`.tsx`と`.html`を置かない。出力先が重なり、片方が警告だけで消える
 
 規則の詳細は[kamado-rules.md](kamado-rules.md)にある。URL の決まり方、メタの優先順位、移動で自動では直らないものを確かめるときに読む。
@@ -69,16 +69,18 @@ yarn kamado pages --out .tmp/pages-before.json
 **移動・改名**
 
 1. 移し先のディレクトリが無ければ、先に作る（`mkdir -p`）。`git mv`はディレクトリを作らない
-2. ページのファイルと sidecar を移す（1回の実行で1ファイル）。Git が追跡しているファイルは`git mv`、追跡していないファイル（作ったばかりのページ）は`mv`を使う
+2. ページのファイルと、あれば sidecar を移す（1回の実行で1ファイル）。Git が追跡しているファイルは`git mv`、追跡していないファイル（作ったばかりのページ）は`mv`を使う
 3. 移した`.tsx`の相対パスの`import`を、新しい場所から同じファイルを指すように直す。`@/`で始まる`import`は直さない
 4. 移したページの本文にある相対パスのリンクと参照（`href="detail.html"`、`src="img/pict.png"`など）を、新しい場所から同じものを指すように直す
 
 **追加**
 
-1. ページのファイルと sidecar を作る。`__assets/htdocs/__tmpl/100_sub.tsx`と`100_sub.json`があれば、それを写す。無ければ、次の2つを作る
+1. ページのファイルを作る。`__assets/htdocs/__tmpl/100_sub.tsx`があれば、それを写す。無ければ、次のファイルを作る
 
    ```tsx
    // __assets/htdocs/about/history.tsx
+   export const meta = { layout: 'l-sub', title: '沿革' };
+
    export default function PageAboutHistory() {
    	return (
    		<div className="p-sub-default">
@@ -92,19 +94,12 @@ yarn kamado pages --out .tmp/pages-before.json
    }
    ```
 
-   ```json
-   {
-   	"layout": "l-sub",
-   	"title": "沿革"
-   }
-   ```
-
 2. `layout`は`__assets/_libs/layouts/`にあるファイルの名前（拡張子なし）から選ぶ。`title`は必ず書く
-3. 新しい階層を作るときは、その階層の`index.tsx`と`index.json`も作る。パンくずと`<title>`は、祖先の`index`ページの`title`から組み立てられる
+3. 新しい階層を作るときは、その階層の`index.tsx`も作り、`export const meta`に`title`を書く。パンくずと`<title>`は、祖先の`index`ページの`title`から組み立てられる
 
 **削除**
 
-1. 承認を得てから、ページのファイルと sidecar を`git rm`する
+1. 承認を得てから、ページのファイルと、あれば sidecar を`git rm`する
 
 **`__tmpl/`の中**
 

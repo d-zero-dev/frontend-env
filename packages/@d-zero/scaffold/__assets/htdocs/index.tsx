@@ -1,3 +1,5 @@
+export const meta = { layout: 'l-home', title: 'トップページ' };
+
 export default function Index() {
 	return (
 		<>

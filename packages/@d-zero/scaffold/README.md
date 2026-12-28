@@ -38,14 +38,18 @@
 | `__assets/htdocs/about/index.tsx`   | `/about/`             |
 | `__assets/htdocs/about/history.tsx` | `/about/history.html` |
 
-ページのタイトルとレイアウトは、ページと同じ名前の`.json`に書きます（`history.tsx`に対する`history.json`）。ページを移すときは、この`.json`も一緒に移します。
+ページのタイトルとレイアウトは、ページのファイルの`export const meta`に書きます。書けるのは、文字列や数値などのリテラルだけです。
 
-```json
-{
-	"layout": "l-sub",
-	"title": "沿革"
+```tsx
+// __assets/htdocs/about/history.tsx
+export const meta = { layout: 'l-sub', title: '沿革' };
+
+export default function PageAboutHistory() {
+	// …
 }
 ```
+
+ページと同じ名前の`.json`（`history.tsx`に対する`history.json`）があるページでは、同じキーは`.json`の値が使われます。`.json`があるページを移すときは、`.json`も一緒に移します。
 
 タイトルや URL は、[Kamado UI](./docs/kamado-ui.md)（`yarn dir`）の表でも書き換えられます。
 

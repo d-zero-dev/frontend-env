@@ -1,3 +1,5 @@
+export const meta = { layout: 'l-sub', title: 'メールフォーム完了ページ' };
+
 export default function Page302FormComplete() {
 	return (
 		<div className="p-form">

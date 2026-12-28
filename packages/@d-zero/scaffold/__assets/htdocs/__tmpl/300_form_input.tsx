@@ -1,5 +1,7 @@
 import { html } from 'kamado/jsx';
 
+export const meta = { layout: 'l-sub', title: 'メールフォーム入力ページ' };
+
 export default function Page300FormInput() {
 	return (
 		<div className="p-form">
