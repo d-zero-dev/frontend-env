@@ -267,10 +267,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@burger-editor/css@npm:4.0.0-alpha.81":
-  version: 4.0.0-alpha.81
-  resolution: "@burger-editor/css@npm:4.0.0-alpha.81"
-  checksum: 10c0/ed707e11994651a059fe11473204cdb20ad938629212057790e40108eb865c6a0151d6186c560005efe50deb3e62d4c8dedbf18df44c3daec4597fc44a3b1e86
+"@burger-editor/css@npm:4.0.0-alpha.82":
+  version: 4.0.0-alpha.82
+  resolution: "@burger-editor/css@npm:4.0.0-alpha.82"
+  checksum: 10c0/f3229da019d89c52bde4cf13f62412ce78d0578dd1f64f5787cd74a0ff5641b907db47ea26e2504670f442863edaba411983f7b61d5d616abd1cc80f9c8f1b4a
   languageName: node
   linkType: hard
 
@@ -1693,7 +1693,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@d-zero/scaffold@workspace:packages/@d-zero/scaffold"
   dependencies:
-    "@burger-editor/css": "npm:4.0.0-alpha.81"
+    "@burger-editor/css": "npm:4.0.0-alpha.82"
     "@burger-editor/local": "npm:4.0.0-alpha.82"
     "@d-zero/cspell-config": "npm:6.0.0-alpha.6"
     "@d-zero/custom-components": "npm:6.0.0-alpha.2"
