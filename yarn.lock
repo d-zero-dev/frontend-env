@@ -1782,7 +1782,7 @@ __metadata:
     "@nitpicker/query": "npm:0.26.0"
     "@types/jsdom": "npm:30.0.0"
     "@types/node": "npm:26.6.12"
-    js-yaml: "npm:5.6.1"
+    js-yaml: "npm:5.6.2"
     jsdom: "npm:31.3.0"
     parse5: "npm:8.1.1"
     parse5-html-rewriting-stream: "npm:8.1.1"
@@ -10057,14 +10057,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:5.6.1, js-yaml@npm:^5.4.1, js-yaml@npm:^5.5.0, js-yaml@npm:^5.6.1":
-  version: 5.6.1
-  resolution: "js-yaml@npm:5.6.1"
+"js-yaml@npm:5.6.2":
+  version: 5.6.2
+  resolution: "js-yaml@npm:5.6.2"
   dependencies:
     argparse: "npm:^3.0.3"
   bin:
     js-yaml: bin/js-yaml.mjs
-  checksum: 10c0/6b73683797aa43b6cc2aacbf6ab1fb1e3e59d9731ebf83d516921ccb2c5b05f19d4ccd296be8b2d3a70d517182cf68acb69a995bc1925cdf284442b16da36fc9
+  checksum: 10c0/46cdc8ccc80f8670d071e1a598a37a4a524db3a8b00ce9aacb3062ba8c6718aa3377171988ffd3f3cfd35e1e4840e6ae6c2ff2c306449d69bb82581636fce569
   languageName: node
   linkType: hard
 
@@ -10088,6 +10088,17 @@ __metadata:
   bin:
     js-yaml: bin/js-yaml.js
   checksum: 10c0/263e4a8fbb922b005e4a5bd171b5695e3fb3e1f689b9cb63cbf07a004289a37ce4dcdd3e5b2a414fbf00d29d2be5734484598dfb4c50235622d71b08b9bc0894
+  languageName: node
+  linkType: hard
+
+"js-yaml@npm:^5.4.1, js-yaml@npm:^5.5.0, js-yaml@npm:^5.6.1":
+  version: 5.6.1
+  resolution: "js-yaml@npm:5.6.1"
+  dependencies:
+    argparse: "npm:^3.0.3"
+  bin:
+    js-yaml: bin/js-yaml.mjs
+  checksum: 10c0/6b73683797aa43b6cc2aacbf6ab1fb1e3e59d9731ebf83d516921ccb2c5b05f19d4ccd296be8b2d3a70d517182cf68acb69a995bc1925cdf284442b16da36fc9
   languageName: node
   linkType: hard
 
