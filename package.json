@@ -54,7 +54,7 @@
 	},
 	"packageManager": "yarn@4.19.0",
 	"volta": {
-		"node": "24.24.0",
+		"node": "26.15.1",
 		"yarn": "4.19.0"
 	}
 }
