@@ -61,7 +61,7 @@
 		"husky": "9.1.7",
 		"kamado": "3.0.0-alpha.9",
 		"npm-run-all2": "9.1.0",
-		"oxfmt": "0.84.0",
+		"oxfmt": "0.85.0",
 		"oxlint": "1.100.0",
 		"skills": "1.12.2",
 		"typescript": "7.1.2",
