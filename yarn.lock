@@ -2462,14 +2462,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@isaacs/nonrecursive-glob-match@npm:^1.1.0, @isaacs/nonrecursive-glob-match@npm:^1.1.13":
-  version: 1.1.13
-  resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.13"
-  checksum: 10c0/624c1af528535551a41afb877e677a2068e492fb65ed1209479d03bca11141ab7dc7a19fd567d9dc25332cdc142a8ef80dca9dec61c5c6bf8565667c2e758227
-  languageName: node
-  linkType: hard
-
-"@isaacs/nonrecursive-glob-match@npm:^1.1.14":
+"@isaacs/nonrecursive-glob-match@npm:^1.1.0, @isaacs/nonrecursive-glob-match@npm:^1.1.14":
   version: 1.1.14
   resolution: "@isaacs/nonrecursive-glob-match@npm:1.1.14"
   checksum: 10c0/34808cc6563d1768c67ee57347c6dc49cbc62c27d7e436282c33b825ea25e13cccf31eb40b655cae99ed821da43d3d9d05bbb4b247ddeae4ecfb10df73d33aa9
@@ -4514,13 +4507,13 @@ __metadata:
   linkType: hard
 
 "@tabler/icons-react@npm:^3.61.0":
-  version: 3.63.0
-  resolution: "@tabler/icons-react@npm:3.63.0"
+  version: 3.64.0
+  resolution: "@tabler/icons-react@npm:3.64.0"
   dependencies:
-    "@tabler/icons": "npm:3.63.0"
+    "@tabler/icons": "npm:3.64.0"
   peerDependencies:
     react: ">= 16"
-  checksum: 10c0/29caa1f0cf79471432a80bab33aed86790d1695673f567d64c8b7822225ded1253764697453386a46bb95e2813456933e67bb2cac40e6d25d0d134dd2db7bfef
+  checksum: 10c0/ec06d0ce4e6831385bca04bb10384237486913ece6f9e020d43c98662251ef1c52ce8694aa167ae5851f488994e65eba439a859c792beec441adf9b8a92beff1
   languageName: node
   linkType: hard
 
@@ -4531,10 +4524,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@tabler/icons@npm:3.63.0, @tabler/icons@npm:^3.61.0":
-  version: 3.63.0
-  resolution: "@tabler/icons@npm:3.63.0"
-  checksum: 10c0/5a96749fed9fa65d22fc5867787380b8e6619bceaf151aefe543500f06d8e9d0d2e9b30a95cf3b88c55ca4e3fdb2ef6a0fa3775a7b9ae151c32d760b9e0b9a43
+"@tabler/icons@npm:3.64.0, @tabler/icons@npm:^3.61.0":
+  version: 3.64.0
+  resolution: "@tabler/icons@npm:3.64.0"
+  checksum: 10c0/af84145cafc77a42e0f62d1717ac5df9010aa95d7da217642463e83c2bc22fef1c5ffd11445c771cbc3384698be9b4dd7ceccd762e3fdcaac3091d366381f56c
   languageName: node
   linkType: hard
 
@@ -5774,11 +5767,11 @@ __metadata:
   linkType: hard
 
 "@typescript-eslint/tsconfig-utils@npm:^8.75.0":
-  version: 8.78.0
-  resolution: "@typescript-eslint/tsconfig-utils@npm:8.78.0"
+  version: 8.79.0
+  resolution: "@typescript-eslint/tsconfig-utils@npm:8.79.0"
   peerDependencies:
     typescript: ">=4.8.4 <6.1.0"
-  checksum: 10c0/5e7d9423650b82f2a9551ee8580a660f726c2b769bc13c83bed3b77c14479dde72d997e867d96da92e381e9062bb52feab6c564196c1e43271cecce140829004
+  checksum: 10c0/e9fefbe67aedfae96745baac9b506e03c0dd9ac1fa9c8ae17efbfdd5ad709e33f576566a36869ca1e82e5b5c530f6bcee1aff8b5bf92c329021e7e63a0513ec1
   languageName: node
   linkType: hard
 
@@ -5790,9 +5783,9 @@ __metadata:
   linkType: hard
 
 "@typescript-eslint/types@npm:^8.75.0":
-  version: 8.78.0
-  resolution: "@typescript-eslint/types@npm:8.78.0"
-  checksum: 10c0/d694cc9577818026609b062d8fde73f8097b19d9bec9b980cf251fe18e5d3d28aba7713d923e214e1f4604ef848c6645d13270dbb9c323f659019b4479991bf1
+  version: 8.79.0
+  resolution: "@typescript-eslint/types@npm:8.79.0"
+  checksum: 10c0/b4bd2e7a346f2897dac4c16802cfd0439b079e4ff3f76ae814c77ce5dd95c20083653e42e974d6a6abf782a448394aacef9c549c08942882eb4e9e5630f6df94
   languageName: node
   linkType: hard
 
@@ -9402,23 +9395,23 @@ __metadata:
   linkType: hard
 
 "https-proxy-agent@npm:^7.0.6":
-  version: 7.0.6
-  resolution: "https-proxy-agent@npm:7.0.6"
+  version: 7.0.7
+  resolution: "https-proxy-agent@npm:7.0.7"
   dependencies:
     agent-base: "npm:^7.1.2"
     debug: "npm:4"
-  checksum: 10c0/f729219bc735edb621fa30e6e84e60ee5d00802b8247aac0d7b79b0bd6d4b3294737a337b93b86a0bd9e68099d031858a39260c976dc14cdbba238ba1f8779ac
+  checksum: 10c0/b70ea3098269807f5a37910c42f5d67458570fcfbe2ea5ab402364491a7728fd6ea2de00927055c2cc8051c3bf108b65212f9893ffc0073c059844ccfd43cd4c
   languageName: node
   linkType: hard
 
 "https-proxy-agent@npm:^9.0.0":
-  version: 9.1.1
-  resolution: "https-proxy-agent@npm:9.1.1"
+  version: 9.1.2
+  resolution: "https-proxy-agent@npm:9.1.2"
   dependencies:
     agent-base: "npm:9.0.1"
     debug: "npm:^4.3.4"
     proxy-agent-negotiate: "npm:1.1.1"
-  checksum: 10c0/042dd26fbc51d3eb84c09201e92e4480d6f97a9e70aa0a29947fccb17a0f3569b486a07f5e434f99fe929e1b57d09f289f58ac67482919a387809419c61d4627
+  checksum: 10c0/0f2e8467ea2c5fbd8e63f3cf5ae7cbaf3f6dd1daff611365e0b16e90a23309de6c45426aea34f4964d109ec719dd597ba1bf33d4683c7b2a0e8c382c85b623db
   languageName: node
   linkType: hard
 
@@ -9450,20 +9443,20 @@ __metadata:
   linkType: hard
 
 "iconv-lite@npm:^0.4.24":
-  version: 0.4.24
-  resolution: "iconv-lite@npm:0.4.24"
+  version: 0.4.25
+  resolution: "iconv-lite@npm:0.4.25"
   dependencies:
     safer-buffer: "npm:>= 2.1.2 < 3"
-  checksum: 10c0/c6886a24cc00f2a059767440ec1bc00d334a89f250db8e0f7feb4961c8727118457e27c495ba94d082e51d3baca378726cd110aaf7ded8b9bbfd6a44760cf1d4
+  checksum: 10c0/320a5d32d326e158ac5ff2ea82eaede86cee23e4a2ca797dc2dfd9cd644f40770fb55fc3fa7f8a642ff61ad4773b828733084137616049094a04f89ed5ea27ea
   languageName: node
   linkType: hard
 
 "iconv-lite@npm:^0.7.0, iconv-lite@npm:^0.7.2":
-  version: 0.7.3
-  resolution: "iconv-lite@npm:0.7.3"
+  version: 0.7.4
+  resolution: "iconv-lite@npm:0.7.4"
   dependencies:
     safer-buffer: "npm:>= 2.1.2 < 3.0.0"
-  checksum: 10c0/be2fd2414f7e94be3a63063fa0ad5919c16bc7b6e00c77eea0765ced6db405739f38dd51016583058fba25cc1d0106ba30b83fbb7a7e32f824d4db76f23d8d33
+  checksum: 10c0/1bfcc4fcede87d8d786796ee8de8ee75084f405314200d33f3a5dca6214a1ca5c0ec241e410151f639799d55eb3ba9b7eb65f4b067132dec92dfdff5b02a0aa7
   languageName: node
   linkType: hard
 
@@ -10883,11 +10876,11 @@ __metadata:
   linkType: hard
 
 "marked@npm:^18.4.4":
-  version: 18.4.4
-  resolution: "marked@npm:18.4.4"
+  version: 18.4.5
+  resolution: "marked@npm:18.4.5"
   bin:
     marked: bin/marked.js
-  checksum: 10c0/5601f49a977871485f63e164c7742d1ffbe266ac776981e4e7afcc8df50b8458d68f4cb049070171322f687a4f3d2bf4f6b4cdad60d33243fc61095f41ffaafa
+  checksum: 10c0/72147b4dd35c41fcabe00f5254cfe374baafec26a007e87a5c20ead14e151e53b0f8e76ae56d5bf073ce2272e7679b594b568f865e5d7f663e7a3237139166fc
   languageName: node
   linkType: hard
 
@@ -11033,7 +11026,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.30":
+"minimatch@npm:11.0.30, minimatch@npm:^11.0.1, minimatch@npm:^11.0.12, minimatch@npm:^11.0.2, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
   version: 11.0.30
   resolution: "minimatch@npm:11.0.30"
   dependencies:
@@ -11059,16 +11052,6 @@ __metadata:
   dependencies:
     brace-expansion: "npm:^5.0.8"
   checksum: 10c0/4559a836243b98bd4d17ea9f7edae698717c76399eea7be374f3737f33164e4907f19e9726891ddeb122f750a5a7fa80d2ac43e851d6e5984dc4ff42ec127d3a
-  languageName: node
-  linkType: hard
-
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.12, minimatch@npm:^11.0.2, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9":
-  version: 11.0.28
-  resolution: "minimatch@npm:11.0.28"
-  dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.13"
-    brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/5b1e8c8c5452ad1f437a9140a45a91d57ad7252947aff1799ee99b9e998ff0da32c4547a9f1649233c0bc37333472f440f397a5dcb15bf14c3e0f46b01732f6b
   languageName: node
   linkType: hard
 
