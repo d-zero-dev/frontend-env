@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.3](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.2...v6.0.0-alpha.3) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency postcss-calc to v11.3.2 ([7dcbcc3](https://github.com/d-zero-dev/frontend-env/commit/7dcbcc30f81eb15a3ed9652168bf7e638504f11e))
+* **deps:** update dependency postcss-calc to v11.3.3 ([88c8e60](https://github.com/d-zero-dev/frontend-env/commit/88c8e60f0121827fb45e3ac8f4ac435353083a53))
+
+
 # [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-25)
 
 ### Bug Fixes
