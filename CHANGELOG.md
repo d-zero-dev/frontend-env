@@ -3,6 +3,28 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.3](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.2...v6.0.0-alpha.3) (2027-01-02)
+
+### Bug Fixes
+
+* **create-frontend:** install with the Yarn version of the project ([d52fda9](https://github.com/d-zero-dev/frontend-env/commit/d52fda9f6181dfc51655832cfb6649f236e992e0))
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.82 ([dd607a3](https://github.com/d-zero-dev/frontend-env/commit/dd607a316bef3e98b22b898f7aa7d1f9e4f8e781))
+* **deps:** update dependency @d-zero/dealer to v1.14.3 ([36c782c](https://github.com/d-zero-dev/frontend-env/commit/36c782c92365df80893e20933825d131e9927aae))
+* **deps:** update dependency @nitpicker/query to v0.26.0 ([a91d5a0](https://github.com/d-zero-dev/frontend-env/commit/a91d5a0152e4dadade1ea6dabf6cd3e8ec776161))
+* **deps:** update dependency js-yaml to v5.6.2 ([3fa200f](https://github.com/d-zero-dev/frontend-env/commit/3fa200f66fa44359662cad25db6f6dab204a47c3))
+* **deps:** update dependency magicast to v0.6.0 ([ede7aab](https://github.com/d-zero-dev/frontend-env/commit/ede7aab62cbd15bba182fa219f5746d3028c2d25))
+* **deps:** update dependency minimatch to v11.0.22 ([1ed7028](https://github.com/d-zero-dev/frontend-env/commit/1ed7028e571c194723b5119a28d72040aedb10b2))
+* **deps:** update dependency minimatch to v11.0.23 ([e384798](https://github.com/d-zero-dev/frontend-env/commit/e3847987e66cf8e771d5156e528a6de54d8206f7))
+* **deps:** update dependency minimatch to v11.0.26 ([8a72b93](https://github.com/d-zero-dev/frontend-env/commit/8a72b93244e45884fd4a3aac9c5423c67586f8f4))
+* **deps:** update dependency minimatch to v11.0.27 ([918c2d2](https://github.com/d-zero-dev/frontend-env/commit/918c2d25a74b74206b539ab8372fbf260dac3963))
+* **deps:** update dependency minimatch to v11.0.28 ([2fa78af](https://github.com/d-zero-dev/frontend-env/commit/2fa78af161c8f26ea2b117be59fa685cb36a35cb))
+* **deps:** update dependency minimatch to v11.0.30 ([afd450f](https://github.com/d-zero-dev/frontend-env/commit/afd450f40782629c67e1780d5301cebc214e50b9))
+* **deps:** update dependency minimatch to v11.0.31 ([7e5a2e6](https://github.com/d-zero-dev/frontend-env/commit/7e5a2e6ed1df0354ec3be6f9c55d6d19cfb2d473))
+* **deps:** update dependency oxfmt to v0.85.0 ([4ee98a8](https://github.com/d-zero-dev/frontend-env/commit/4ee98a8329d5ff30ba1c5a8ebc46150d9c9f2ee3))
+* **deps:** update dependency postcss-calc to v11.3.2 ([7dcbcc3](https://github.com/d-zero-dev/frontend-env/commit/7dcbcc30f81eb15a3ed9652168bf7e638504f11e))
+* **deps:** update dependency postcss-calc to v11.3.3 ([88c8e60](https://github.com/d-zero-dev/frontend-env/commit/88c8e60f0121827fb45e3ac8f4ac435353083a53))
+
+
 # [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-25)
 
 * feat(scaffold)!: use Node.js 26 in new projects ([5d2ea46](https://github.com/d-zero-dev/frontend-env/commit/5d2ea46c2791607dcfba837b572d5ff5f2c210a5))

@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.3](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.2...v6.0.0-alpha.3) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.82 ([dd607a3](https://github.com/d-zero-dev/frontend-env/commit/dd607a316bef3e98b22b898f7aa7d1f9e4f8e781))
+* **deps:** update dependency oxfmt to v0.85.0 ([4ee98a8](https://github.com/d-zero-dev/frontend-env/commit/4ee98a8329d5ff30ba1c5a8ebc46150d9c9f2ee3))
+
+
 # [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-25)
 
 - feat(scaffold)!: use Node.js 26 in new projects ([5d2ea46](https://github.com/d-zero-dev/frontend-env/commit/5d2ea46c2791607dcfba837b572d5ff5f2c210a5))

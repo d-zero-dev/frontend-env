@@ -3,6 +3,15 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+# [6.0.0-alpha.3](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.2...v6.0.0-alpha.3) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency @d-zero/dealer to v1.14.3 ([36c782c](https://github.com/d-zero-dev/frontend-env/commit/36c782c92365df80893e20933825d131e9927aae))
+* **deps:** update dependency @nitpicker/query to v0.26.0 ([a91d5a0](https://github.com/d-zero-dev/frontend-env/commit/a91d5a0152e4dadade1ea6dabf6cd3e8ec776161))
+* **deps:** update dependency js-yaml to v5.6.2 ([3fa200f](https://github.com/d-zero-dev/frontend-env/commit/3fa200f66fa44359662cad25db6f6dab204a47c3))
+
+
 # [6.0.0-alpha.2](https://github.com/d-zero-dev/frontend-env/compare/v6.0.0-alpha.1...v6.0.0-alpha.2) (2026-12-25)
 
 ### Bug Fixes
