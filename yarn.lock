@@ -3207,14 +3207,14 @@ __metadata:
   linkType: hard
 
 "@mdx-js/react@npm:^3.0.0":
-  version: 3.1.1
-  resolution: "@mdx-js/react@npm:3.1.1"
+  version: 3.2.0
+  resolution: "@mdx-js/react@npm:3.2.0"
   dependencies:
     "@types/mdx": "npm:^2.0.0"
   peerDependencies:
     "@types/react": ">=16"
     react: ">=16"
-  checksum: 10c0/34ca98bc2a0f969894ea144dc5c8a5294690505458cd24965cd9be854d779c193ad9192bf9143c4c18438fafd1902e100d99067e045c69319288562d497558c6
+  checksum: 10c0/96b257444a58e8709be176a79d9bddd7a2057c52956ea17a7373ff9ef01ecc85f9b2489b3d6a3d2caef290417d8c66da6c89102f0590ffd9d038f1ed67ca46ff
   languageName: node
   linkType: hard
 
@@ -4737,9 +4737,9 @@ __metadata:
   linkType: hard
 
 "@textlint/ast-node-types@npm:^16.1.2":
-  version: 16.2.4
-  resolution: "@textlint/ast-node-types@npm:16.2.4"
-  checksum: 10c0/c0b174f4a89063b0110ab23c973f065243eaa3863b5d4166f18c7e25b5f9fc4b1c584df562272ccb756bd47a42e01f0131225e6a8e8127c9a8d1af54ccd652fe
+  version: 16.2.6
+  resolution: "@textlint/ast-node-types@npm:16.2.6"
+  checksum: 10c0/0d853bddc771fcd0e30b82de49e52bc02a4dc2bdb4ab40a98a5bedfe23c6b7328e2f775439f7aeb340619828bb21b712d983fe784cdbd302006141dd6e5c6e10
   languageName: node
   linkType: hard
 
@@ -4843,9 +4843,9 @@ __metadata:
   linkType: hard
 
 "@textlint/module-interop@npm:^16.1.2":
-  version: 16.2.4
-  resolution: "@textlint/module-interop@npm:16.2.4"
-  checksum: 10c0/31f9813aed86f7d6e9a4fd467e196f2db0124c39bd154710f055112350c738fb78b491bda3005585d8baa7c3cdea988789e4c9e5f36844278ab84fa785a96de1
+  version: 16.2.6
+  resolution: "@textlint/module-interop@npm:16.2.6"
+  checksum: 10c0/8cbed1b9a9ac79cc770ba67848d5c7e053d90d9231a4002152f4627fe90bbbbd234423a85e397657e298315f0b558ec01488286e80bfc3cbb21fbadf98202469
   languageName: node
   linkType: hard
 
@@ -6998,8 +6998,8 @@ __metadata:
   linkType: hard
 
 "bare-stream@npm:^2.6.4":
-  version: 2.13.4
-  resolution: "bare-stream@npm:2.13.4"
+  version: 2.13.5
+  resolution: "bare-stream@npm:2.13.5"
   dependencies:
     b4a: "npm:^1.8.1"
     streamx: "npm:^2.25.0"
@@ -7015,7 +7015,7 @@ __metadata:
       optional: true
     bare-events:
       optional: true
-  checksum: 10c0/df8e4567cb6721b2e743762e82d4a15f0a1c28c0f0ace3b0fd1e9cc835ffee29880e624dcc0f3a32bcaa629d2a4edfad44dd15abbe514dae5511cb194df8f8d7
+  checksum: 10c0/7fb53682cfc0d04047fc3f37afaffb4bae7920f8a2a8aaa01632fd49b94268293aa2ee74ab42288f40b61678b69899135d831333a3842441ff599ec7cbba2eba
   languageName: node
   linkType: hard
 
@@ -7091,9 +7091,9 @@ __metadata:
   linkType: hard
 
 "bignumber.js@npm:*":
-  version: 11.1.5
-  resolution: "bignumber.js@npm:11.1.5"
-  checksum: 10c0/8e829402c6c190d92becb2495d62581c66f170deae99f43ae859e54cdc586d4375c752131d07f60fcc709b84c9ca4c362623c97f3703629e69792c7bb1def00c
+  version: 11.2.0
+  resolution: "bignumber.js@npm:11.2.0"
+  checksum: 10c0/f96e60ddb62508182764302c3489824eb976bf3927e257dadff19bbe49aff23665a13953ed683363914555788671343b9f02b80dfc91a3e3bb1b7b601e43f5d3
   languageName: node
   linkType: hard
 
@@ -8921,9 +8921,9 @@ __metadata:
   linkType: hard
 
 "electron-to-chromium@npm:^1.5.513":
-  version: 1.5.515
-  resolution: "electron-to-chromium@npm:1.5.515"
-  checksum: 10c0/545ffb14cb1e6f2f4f595ca0f8d949a12f18b71a74d68e2650636a7ccca0f8ff0648c63305cebbd541a07a4c302679b026f5b67effc28e9916e3064a0f65f45f
+  version: 1.5.516
+  resolution: "electron-to-chromium@npm:1.5.516"
+  checksum: 10c0/69c74b0d892655dfdcaffe7ff8832a4144792039e9625307bc2253fce2def78d77b1ebadf646ad34d76d49ee3c1576d09337924e34a678ba5960a93ba000a42a
   languageName: node
   linkType: hard
 
@@ -10542,9 +10542,9 @@ __metadata:
   linkType: hard
 
 "hono@npm:^5.0.5":
-  version: 5.0.6
-  resolution: "hono@npm:5.0.6"
-  checksum: 10c0/12d510cc046cd4229b1018e5595ac01dc5e681435879c6155f886608ca0b09bbf204bfa5d239e7908d7cb47f0331c4c89f8a5479afa8c268141b222eeb41ae0f
+  version: 5.0.7
+  resolution: "hono@npm:5.0.7"
+  checksum: 10c0/518301efc8e5bfa9164a11ebfa8d8159e8b0883c0f3be081604cd24517ebde2eacb9dc537d50bdca1c98cb3df08554d5eaef1361df5c66d102ae69061518ec77
   languageName: node
   linkType: hard
 
@@ -11592,9 +11592,9 @@ __metadata:
   linkType: hard
 
 "json-schema-traverse@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "json-schema-traverse@npm:1.0.0"
-  checksum: 10c0/71e30015d7f3d6dc1c316d6298047c8ef98a06d31ad064919976583eb61e1018a60a0067338f0f79cabc00d84af3fcc489bd48ce8a46ea165d9541ba17fb30c6
+  version: 1.1.0
+  resolution: "json-schema-traverse@npm:1.1.0"
+  checksum: 10c0/cc5dc816406788cb835f3edc7d5c9a0763e96e14290618f56f5921789d422dc2c0adeb0ee930e3d32eb20b962ae5a28ade6d221dc86d3a2e0b8fe327e88e3133
   languageName: node
   linkType: hard
 
@@ -12538,7 +12538,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimatch@npm:11.0.31":
+"minimatch@npm:11.0.31, minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9, minimatch@npm:^9.0.9 || ^10.2.6 || ^11.0.12":
   version: 11.0.31
   resolution: "minimatch@npm:11.0.31"
   dependencies:
@@ -12555,16 +12555,6 @@ __metadata:
     "@isaacs/nonrecursive-glob-match": "npm:^1.1.0"
     brace-expansion: "npm:^5.0.12"
   checksum: 10c0/9f4cfaa792adbd78f3aed1fec74ff9af94bfed6832f31a4f5fa36cf9bb928b2f8fdacbeccc2ea6617e9ec09ce5f5d386eb3efb59b29915b43a1884fc689749c5
-  languageName: node
-  linkType: hard
-
-"minimatch@npm:^11.0.1, minimatch@npm:^11.0.2, minimatch@npm:^11.0.8, minimatch@npm:^11.0.9, minimatch@npm:^9.0.9 || ^10.2.6 || ^11.0.12":
-  version: 11.0.30
-  resolution: "minimatch@npm:11.0.30"
-  dependencies:
-    "@isaacs/nonrecursive-glob-match": "npm:^1.1.14"
-    brace-expansion: "npm:^5.1.6"
-  checksum: 10c0/c4618190164a5f9c1286ce41ac41eaf0ba109a4e870d7ffe79f0e3dbb95c3cdb12edd2ce766bd105422c6436b82a3286328d90c05a2d594770be1baf56b5045c
   languageName: node
   linkType: hard
 
