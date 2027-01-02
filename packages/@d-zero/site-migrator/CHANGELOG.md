@@ -3,6 +3,16 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.5](https://github.com/d-zero-dev/frontend-env/compare/v5.5.4...v5.5.5) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency @d-zero/dealer to v1.14.3 ([d314335](https://github.com/d-zero-dev/frontend-env/commit/d31433509897d90dfc4935f5cc55efec14f31047))
+* **deps:** update dependency @d-zero/shared to v0.23.3 ([5b9d258](https://github.com/d-zero-dev/frontend-env/commit/5b9d258a9bc0adc45c1e1aaa7a16bb1f027c1333))
+* **deps:** update dependency @nitpicker/query to v0.26.0 ([065520c](https://github.com/d-zero-dev/frontend-env/commit/065520c2f096e2827ae94be6a9d48b8e4c3cf20a))
+* **deps:** update dependency js-yaml to v5.6.2 ([f5fd143](https://github.com/d-zero-dev/frontend-env/commit/f5fd1431c40ad6e3d8a067930965435896817cd7))
+
+
 ## [5.5.4](https://github.com/d-zero-dev/frontend-env/compare/v5.5.3...v5.5.4) (2026-12-25)
 
 **Note:** Version bump only for package @d-zero/site-migrator

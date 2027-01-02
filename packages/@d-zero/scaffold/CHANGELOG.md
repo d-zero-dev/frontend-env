@@ -3,6 +3,13 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.5](https://github.com/d-zero-dev/frontend-env/compare/v5.5.4...v5.5.5) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency @burger-editor/css to v4.0.0-alpha.82 ([7749b40](https://github.com/d-zero-dev/frontend-env/commit/7749b40bbc1f2e0448cfab63168995538f68274c))
+
+
 ## [5.5.4](https://github.com/d-zero-dev/frontend-env/compare/v5.5.3...v5.5.4) (2026-12-25)
 
 **Note:** Version bump only for package @d-zero/scaffold
