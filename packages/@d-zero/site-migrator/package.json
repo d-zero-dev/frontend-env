@@ -1,6 +1,6 @@
 {
 	"name": "@d-zero/site-migrator",
-	"version": "5.5.4",
+	"version": "5.5.5",
 	"description": "Website migration toolkit driven by a .nitpicker archive",
 	"repository": {
 		"type": "git",
@@ -37,10 +37,10 @@
 		"@burger-editor/blocks": "4.0.0-alpha.77",
 		"@burger-editor/core": "4.0.0-alpha.77",
 		"@d-zero/anatomist": "0.3.8",
-		"@d-zero/dealer": "1.14.2",
-		"@d-zero/shared": "0.23.2",
-		"@nitpicker/query": "0.25.2",
-		"js-yaml": "5.6.1",
+		"@d-zero/dealer": "1.14.3",
+		"@d-zero/shared": "0.23.3",
+		"@nitpicker/query": "0.26.0",
+		"js-yaml": "5.6.2",
 		"jsdom": "31.3.0",
 		"parse5": "8.1.1",
 		"parse5-html-rewriting-stream": "8.1.1",

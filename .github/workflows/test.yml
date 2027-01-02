@@ -2,7 +2,7 @@ name: Test
 
 # The Minimum CI (rule 32). Required checks: ci-ok and lines-check.
 # sync/** carries the merge of a release back to dev, tested before dev moves (rule 25).
-# The wider checks (macOS) run in the Full CI (full-ci.yml).
+# The wider checks (macOS, created projects) run in the Full CI (full-ci.yml).
 on:
   pull_request:
     branches: [dev, v6, main]

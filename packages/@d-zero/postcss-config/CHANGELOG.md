@@ -3,6 +3,14 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [5.5.5](https://github.com/d-zero-dev/frontend-env/compare/v5.5.4...v5.5.5) (2027-01-02)
+
+### Bug Fixes
+
+* **deps:** update dependency postcss-calc to v11.3.2 ([dbca9f1](https://github.com/d-zero-dev/frontend-env/commit/dbca9f11723eefe025a8f5c697d4344f03bbccaf))
+* **deps:** update dependency postcss-calc to v11.3.3 ([cc46ed0](https://github.com/d-zero-dev/frontend-env/commit/cc46ed010a2b61be42ffcca8d10067cf5a780519))
+
+
 ## [5.5.4](https://github.com/d-zero-dev/frontend-env/compare/v5.5.3...v5.5.4) (2026-12-25)
 
 **Note:** Version bump only for package @d-zero/postcss-config

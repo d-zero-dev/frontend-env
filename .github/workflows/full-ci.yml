@@ -1,7 +1,7 @@
 name: Full CI
 
 # The Full CI (rule 32): on Release PRs (from a release/ branch) and on the Nightly
-# (workflow_dispatch). Other pull requests skip the job, and full-ci-ok passes.
+# (workflow_dispatch). Other pull requests skip the jobs, and full-ci-ok passes.
 # The release label does not tell a Release PR here. It is added after the pull request
 # is opened, so `labeled` would start a second run of the same commit, and the first run
 # could miss the label and pass full-ci-ok before anything is checked.
@@ -38,9 +38,97 @@ jobs:
       - run: yarn lint:check
       - run: yarn test
 
+  # A project as `yarn create @d-zero/frontend` makes it in an empty repository, up to its
+  # first commit. It is made from the packed packages, so a file that the release would
+  # leave out is missing here too.
+  # It can fail without a change here: the project resolves its dependencies anew, and
+  # fetches the skills of frontend-guidelines.
+  created-project:
+    if: github.event_name != 'pull_request' || startsWith(github.head_ref, 'release/')
+    # The job runs packages that yarn.lock does not pin, so it gets no more than it needs
+    permissions:
+      contents: read
+    cache-mode: none
+    strategy:
+      fail-fast: false
+      matrix:
+        # The types of create-frontend (plopfile.js)
+        type: [static, basercms4, basercms5]
+    runs-on: ubuntu-latest
+    env:
+      # npx would fetch a command that the project does not depend on, and the job would pass
+      npm_config_yes: 'false'
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: package.json
+      - run: npm install --global corepack@0.37.0
+      - run: corepack enable
+      - run: yarn install --immutable
+      - run: yarn build
+      # A Release PR pins versions that are not on npm yet, so `resolutions` point the
+      # project at the packed files. The age gate does not apply to a file: index.spec.js of
+      # create-frontend checks that the gate of the project lets `@d-zero/*` through.
+      - name: Let the project use the packages of this commit
+        working-directory: packages/@d-zero/scaffold
+        run: |
+          for dir in ../*/; do
+            name=$(basename "$dir")
+            npm pkg set "resolutions.@d-zero/$name=file:$RUNNER_TEMP/$name.tgz"
+          done
+      # The same files as lerna publishes. `yarn pack` leaves out .gitignore and .yarnrc.yml,
+      # and `npm pack` inside a package applies the .gitignore of the root as well.
+      - name: Pack the packages
+        run: |
+          for dir in packages/@d-zero/*/; do
+            name=$(basename "$dir")
+            file=$(npm pack "./packages/@d-zero/$name" --pack-destination "$RUNNER_TEMP")
+            mv "$RUNNER_TEMP/$file" "$RUNNER_TEMP/$name.tgz"
+          done
+      # In an empty repository `yarn` is usually Yarn 1, which puts itself before the Yarn of
+      # the project in PATH.
+      - name: Create the project from Yarn 1
+        run: |
+          git init "$RUNNER_TEMP/project"
+          mkdir "$RUNNER_TEMP/launcher"
+          cd "$RUNNER_TEMP/launcher"
+          echo '{ "private": true, "packageManager": "yarn@1.22.22" }' > package.json
+          npm pkg set "dependencies.@d-zero/create-frontend=file:$RUNNER_TEMP/create-frontend.tgz"
+          for file in "$RUNNER_TEMP"/*.tgz; do
+            npm pkg set "resolutions.@d-zero/$(basename "$file" .tgz)=file:$file"
+          done
+          yarn install --ignore-scripts
+          yarn create-frontend --type ${{ matrix.type }} --dir "$RUNNER_TEMP/project"
+          # plop exits with 0 even if it could not load the plopfile
+          ls "$RUNNER_TEMP/project/yarn.lock"
+      # create-frontend has made a complete yarn.lock with the Yarn of the project: a yarn.lock
+      # that Yarn 1 made would have to change here.
+      - name: Install, lint and build the project
+        working-directory: ${{ runner.temp }}/project
+        run: |
+          yarn install --immutable
+          # @kamado-io/style-compiler builds without the PostCSS config if it cannot load it
+          node --eval "import('postcss-load-config').then((m) => m.default())"
+          yarn build
+      # Without the hook or the .gitignore the commit would pass all the same. Each check prints
+      # what it finds, so the log tells which one has failed.
+      - name: Make the first commit with the hooks
+        working-directory: ${{ runner.temp }}/project
+        run: |
+          git config core.hooksPath
+          grep . .husky/pre-commit
+          git check-ignore node_modules
+          git config user.name ci
+          git config user.email ci@example.com
+          git add --all
+          git commit --message 'chore: init'
+
   full-ci-ok:
     if: always()
-    needs: [full]
+    needs: [full, created-project]
     runs-on: ubuntu-latest
     steps:
       # `needs.*.result` of a matrix job misses a leg that was cancelled because no runner

@@ -116,7 +116,7 @@
 			"groupName": "site-migrator puppeteer stack"
 		},
 		{
-			"description": "Rule 57: @d-zero/postcss-config applies these plugins to the CSS of its users, and no test or build loads .postcssrc.js (packages/@d-zero/postcss-config/.postcssrc.js); the pull request of a major update says so",
+			"description": "Rule 57: @d-zero/postcss-config applies these plugins to the CSS of its users, and no check of a pull request loads .postcssrc.js (packages/@d-zero/postcss-config/.postcssrc.js), only the Full CI does; the pull request of a major update says so",
 			"matchFileNames": ["packages/@d-zero/postcss-config/package.json"],
 			"matchPackageNames": [
 				"autoprefixer",
@@ -131,11 +131,11 @@
 			],
 			"matchUpdateTypes": ["major"],
 			"prBodyNotes": [
-				"**CI が確かめていない更新です。** `@d-zero/postcss-config` は、これらのプラグインを利用者の CSS に適用します。`.postcssrc.js` を読み込むテストもビルドもありません。承認する前に、手元で動かして確かめてください。"
+				"**この PR の CI が確かめていない更新です。** `@d-zero/postcss-config` は、これらのプラグインを利用者の CSS に適用します。`.postcssrc.js` を読み込むのは、Release PR と Nightly の Full CI だけです。変換の結果は、Full CI も確かめません。承認する前に、手元で動かして確かめてください。"
 			]
 		},
 		{
-			"description": "Rule 57: @d-zero/scaffold puts these CSS and JS dependencies into the projects it generates (__assets/htdocs/css/style.css, bge_style.css, js/script.ts), and no test or build loads them; the pull request of a major update says so",
+			"description": "Rule 57: @d-zero/scaffold puts these CSS and JS dependencies into the projects it generates (__assets/htdocs/css/style.css, bge_style.css, js/script.ts), and no check of a pull request loads them, only the Full CI does; the pull request of a major update says so",
 			"matchFileNames": ["packages/@d-zero/scaffold/package.json"],
 			"matchPackageNames": [
 				"kiso.css",
@@ -145,7 +145,7 @@
 			],
 			"matchUpdateTypes": ["major"],
 			"prBodyNotes": [
-				"**CI が確かめていない更新です。** `@d-zero/scaffold` が生成する案件に入る CSS と JS です。これらを読み込むテストもビルドもありません。承認する前に、手元で動かして確かめてください。"
+				"**この PR の CI が確かめていない更新です。** `@d-zero/scaffold` が生成する案件に入る CSS と JS です。これらを読み込むのは、Release PR と Nightly の Full CI だけです。表示や動作は、Full CI も確かめません。承認する前に、手元で動かして確かめてください。"
 			]
 		},
 		{
